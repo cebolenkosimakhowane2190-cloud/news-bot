@@ -359,7 +359,9 @@
 "I’m a psychologist who studies couples: Stop saying ‘I’m sorry if that upset you’—how to apologize to your partner",
 "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
 "Polls close in Spain’s election that could pull Madrid closer to Trump’s Washington",
-"'Hunger Games' feasts at lackluster Thanksgiving box office"
+"'Hunger Games' feasts at lackluster Thanksgiving box office",
+"Why Friday's market rally, which even lifted Nvidia, looks like a turning point",
+"Spain's Sanchez concedes defeat in election that could pull Madrid closer to Trump’s Washington"
 ],
 "last_push": {
 "GOLD|0": "2026-11-26T09:52:49.367694+02:00",
@@ -382,5 +384,13 @@
 "2026-11-29-7",
 "2026-11-29-18"
 ],
-"digest": []
+"digest": [
+{
+"t": "2026-11-29T23:48:24.571184+02:00",
+"a": "NASDAQ",
+"net": 1,
+"h": "Why Friday's market rally, which even lifted Nvidia, looks like a turning point",
+"pushed": false
+}
+]
 }
