@@ -429,7 +429,11 @@
 "House intelligence panel leadership dropped from Huang interview",
 "This biotech’s stock rocketed 86% after lung-cancer drug outperforms Merck’s Keytruda",
 "New proposal ‘would fundamentally change Medicare as we now know it’",
-"What's behind the surge in cybersecurity stocks. Plus, chip names extend their rebound"
+"What's behind the surge in cybersecurity stocks. Plus, chip names extend their rebound",
+"Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties",
+"A SpaceX-Tesla merger would finally give Musk the control he seeks",
+"Bond traders are betting on more Fed rate hikes beyond December",
+"U.S. crude oil posts biggest monthly loss since March 2020"
 ],
 "last_push": {
 "GOLD|0": "2026-11-30T13:32:16.834045+02:00",
@@ -460,6 +464,27 @@
 "a": "NASDAQ",
 "net": 1,
 "h": "What's behind the surge in cybersecurity stocks. Plus, chip names extend their rebound",
+"pushed": false
+},
+{
+"t": "2026-11-30T22:08:33.487102+02:00",
+"a": "GOLD",
+"net": -1,
+"h": "Bond traders are betting on more Fed rate hikes beyond December",
+"pushed": false
+},
+{
+"t": "2026-11-30T22:08:33.487102+02:00",
+"a": "USDJPY",
+"net": 1,
+"h": "Bond traders are betting on more Fed rate hikes beyond December",
+"pushed": false
+},
+{
+"t": "2026-11-30T22:08:33.487102+02:00",
+"a": "NASDAQ",
+"net": -1,
+"h": "Bond traders are betting on more Fed rate hikes beyond December",
 "pushed": false
 }
 ]
