@@ -371,13 +371,18 @@
 "China's factory activity contracts for a second month in November as economy falters",
 "'Big Modi fan': Trump praises Indian prime minister for economy after calling it ‘dead’ last year",
 "Most Americans believe their finances will get better next year. Here’s how to make that happen.",
-"Asia FX muted, dollar drifts higher as Dec rate hike bets persist"
+"Asia FX muted, dollar drifts higher as Dec rate hike bets persist",
+"Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
+"Australian dollar set for worst month since 2013 on trade-weighted basis",
+"Dollar drifts higher, set for bumper Nov as rate hike bets persist",
+"Trump family-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
+"Nvidia-backed Sakana AI CEO says foundation models are among history’s fastest-depreciating assets"
 ],
 "last_push": {
-"GOLD|0": "2026-11-30T07:04:16.208567+02:00",
+"GOLD|0": "2026-11-30T09:00:07.802239+02:00",
 "GOLD|1": "2026-11-27T15:16:33.558646+02:00",
 "USDJPY|0": "2026-11-24T11:52:36.494617+02:00",
-"USDJPY|1": "2026-11-25T16:22:37.152392+02:00",
+"USDJPY|1": "2026-11-30T09:00:07.802239+02:00",
 "NASDAQ|0": "2026-11-25T16:22:37.152392+02:00"
 },
 "sent_summaries": [
@@ -395,5 +400,34 @@
 "2026-11-29-18",
 "2026-11-30-7"
 ],
-"digest": []
+"digest": [
+{
+"t": "2026-11-30T08:45:07.016199+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
+"pushed": false
+},
+{
+"t": "2026-11-30T09:00:07.802239+02:00",
+"a": "GOLD",
+"net": -2,
+"h": "Dollar drifts higher, set for bumper Nov as rate hike bets persist",
+"pushed": true
+},
+{
+"t": "2026-11-30T09:00:07.802239+02:00",
+"a": "USDJPY",
+"net": 2,
+"h": "Dollar drifts higher, set for bumper Nov as rate hike bets persist",
+"pushed": true
+},
+{
+"t": "2026-11-30T09:00:07.802239+02:00",
+"a": "NASDAQ",
+"net": -1,
+"h": "Dollar drifts higher, set for bumper Nov as rate hike bets persist",
+"pushed": false
+}
+]
 }
