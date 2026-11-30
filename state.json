@@ -362,7 +362,13 @@
 "'Hunger Games' feasts at lackluster Thanksgiving box office",
 "Why Friday's market rally, which even lifted Nvidia, looks like a turning point",
 "Spain's Sanchez concedes defeat in election that could pull Madrid closer to Trump’s Washington",
-"China-U.S. AI gap could widen as Washington cracks down on chip access"
+"China-U.S. AI gap could widen as Washington cracks down on chip access",
+"Bank of Japan flags monthly core inflation could exceed 3% in 2027",
+"China's factory activity expectedly contracts for a second month in November",
+"Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
+"Trump, Meloni hail Sánchez defeat as Spain's conservative party wins election",
+"North Korea’s Kim Jong Un to visit China at Xi’s invitation, state media report",
+"China's factory activity contracts for a second month in November as economy falters"
 ],
 "last_push": {
 "GOLD|0": "2026-11-26T09:52:49.367694+02:00",
@@ -391,6 +397,13 @@
 "a": "NASDAQ",
 "net": 1,
 "h": "Why Friday's market rally, which even lifted Nvidia, looks like a turning point",
+"pushed": false
+},
+{
+"t": "2026-11-30T04:15:55.405234+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "Bank of Japan flags monthly core inflation could exceed 3% in 2027",
 "pushed": false
 }
 ]
