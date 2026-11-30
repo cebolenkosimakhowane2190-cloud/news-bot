@@ -403,7 +403,14 @@
 "This biotech’s stock rocketed 69% after lung-cancer drug outperforms Merck’s Keytruda",
 "My wealthy brother and I split a $6,000 bill to host our parents for Christmas 50/50. Is that fair?",
 "FX options set to expire at New York cut on Nov. 30",
-"ECB’s measured approach leaves euro under pressure from dollar strength"
+"ECB’s measured approach leaves euro under pressure from dollar strength",
+"The workplace benefits Gen Z values more than older generations—'Pretty soon, they're going to be the managers in the room'",
+"Dads are using paternity leave to save their families thousands of dollars — but it’s still a ‘boss lottery’",
+"Before buying cheap tech stocks, consider this warning sign",
+"Anthropic delays next AI model pretraining until January, Amodei says in new safety post",
+"Chip stocks could be ‘stuck in limbo for a while.’ Here’s why.",
+"Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress",
+"Obamacare subsidies could return in 2027 as Democrats take Congress"
 ],
 "last_push": {
 "GOLD|0": "2026-11-30T13:32:16.834045+02:00",
@@ -425,64 +432,8 @@
 "2026-11-28-18",
 "2026-11-29-7",
 "2026-11-29-18",
-"2026-11-30-7"
+"2026-11-30-7",
+"2026-11-30-18"
 ],
-"digest": [
-{
-"t": "2026-11-30T08:45:07.016199+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
-"pushed": false
-},
-{
-"t": "2026-11-30T09:00:07.802239+02:00",
-"a": "GOLD",
-"net": -2,
-"h": "Dollar drifts higher, set for bumper Nov as rate hike bets persist",
-"pushed": true
-},
-{
-"t": "2026-11-30T09:00:07.802239+02:00",
-"a": "USDJPY",
-"net": 2,
-"h": "Dollar drifts higher, set for bumper Nov as rate hike bets persist",
-"pushed": true
-},
-{
-"t": "2026-11-30T09:00:07.802239+02:00",
-"a": "NASDAQ",
-"net": -1,
-"h": "Dollar drifts higher, set for bumper Nov as rate hike bets persist",
-"pushed": false
-},
-{
-"t": "2026-11-30T13:32:16.834045+02:00",
-"a": "GOLD",
-"net": -1,
-"h": "Dollar eyes third straight monthly gain as hawkish Fed risks loom",
-"pushed": true
-},
-{
-"t": "2026-11-30T13:32:16.834045+02:00",
-"a": "USDJPY",
-"net": 1,
-"h": "Dollar eyes third straight monthly gain as hawkish Fed risks loom",
-"pushed": false
-},
-{
-"t": "2026-11-30T13:32:16.834045+02:00",
-"a": "NASDAQ",
-"net": -1,
-"h": "Dollar eyes third straight monthly gain as hawkish Fed risks loom",
-"pushed": false
-},
-{
-"t": "2026-11-30T14:56:52.072866+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "U.S. yields pause near 1-week highs as markets lock in Fed hike",
-"pushed": false
-}
-]
+"digest": []
 }
