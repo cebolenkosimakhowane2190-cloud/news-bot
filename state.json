@@ -453,7 +453,10 @@
 "Nvidia names new compliance chief role reporting to Jensen Huang",
 "China restricts exports of humanoid robots — and underlying tech",
 "Jim Cramer says Anthropic's stock rebound 'changes everything' for the market",
-"Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates"
+"Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates",
+"Asia muted, dollar steady near 20-mth peak after strong Nov gains",
+"Firm blamed for U.S. air-traffic stoppage last month points to router failure",
+"Xpeng says its own chip now powers every car it sells — and eyes sales to rival robot, EV makers"
 ],
 "last_push": {
 "GOLD|0": "2026-11-30T13:32:16.834045+02:00",
@@ -476,78 +479,8 @@
 "2026-11-29-7",
 "2026-11-29-18",
 "2026-11-30-7",
-"2026-11-30-18"
+"2026-11-30-18",
+"2026-12-01-7"
 ],
-"digest": [
-{
-"t": "2026-11-30T21:40:44.957914+02:00",
-"a": "NASDAQ",
-"net": 1,
-"h": "What's behind the surge in cybersecurity stocks. Plus, chip names extend their rebound",
-"pushed": false
-},
-{
-"t": "2026-11-30T22:08:33.487102+02:00",
-"a": "GOLD",
-"net": -1,
-"h": "Bond traders are betting on more Fed rate hikes beyond December",
-"pushed": false
-},
-{
-"t": "2026-11-30T22:08:33.487102+02:00",
-"a": "USDJPY",
-"net": 1,
-"h": "Bond traders are betting on more Fed rate hikes beyond December",
-"pushed": false
-},
-{
-"t": "2026-11-30T22:08:33.487102+02:00",
-"a": "NASDAQ",
-"net": -1,
-"h": "Bond traders are betting on more Fed rate hikes beyond December",
-"pushed": false
-},
-{
-"t": "2026-12-01T00:21:39.758466+02:00",
-"a": "GOLD",
-"net": -1,
-"h": "Dollar posts strongest month since July 2025 as hawkish Fed risks loom",
-"pushed": false
-},
-{
-"t": "2026-12-01T00:21:39.758466+02:00",
-"a": "USDJPY",
-"net": 1,
-"h": "Dollar posts strongest month since July 2025 as hawkish Fed risks loom",
-"pushed": false
-},
-{
-"t": "2026-12-01T00:21:39.758466+02:00",
-"a": "NASDAQ",
-"net": -1,
-"h": "Dollar posts strongest month since July 2025 as hawkish Fed risks loom",
-"pushed": false
-},
-{
-"t": "2026-12-01T06:08:47.772243+02:00",
-"a": "GOLD",
-"net": 1,
-"h": "Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates",
-"pushed": false
-},
-{
-"t": "2026-12-01T06:08:47.772243+02:00",
-"a": "USDJPY",
-"net": -1,
-"h": "Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates",
-"pushed": false
-},
-{
-"t": "2026-12-01T06:08:47.772243+02:00",
-"a": "NASDAQ",
-"net": -1,
-"h": "Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates",
-"pushed": false
-}
-]
+"digest": []
 }
