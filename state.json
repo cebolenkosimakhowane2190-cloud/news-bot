@@ -456,7 +456,11 @@
 "Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates",
 "Asia muted, dollar steady near 20-mth peak after strong Nov gains",
 "Firm blamed for U.S. air-traffic stoppage last month points to router failure",
-"Xpeng says its own chip now powers every car it sells — and eyes sales to rival robot, EV makers"
+"Xpeng says its own chip now powers every car it sells — and eyes sales to rival robot, EV makers",
+"Dollar steady near 20-mth peak after strong Nov gains",
+"Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
+"Jaguar owner Tata Sons' board backs IPO plan, setting up clash with majority shareholder",
+"South Korea exports more than double in November as chip shipments surge 265%"
 ],
 "last_push": {
 "GOLD|0": "2026-11-30T13:32:16.834045+02:00",
@@ -482,5 +486,13 @@
 "2026-11-30-18",
 "2026-12-01-7"
 ],
-"digest": []
+"digest": [
+{
+"t": "2026-12-01T10:33:32.469409+02:00",
+"a": "NASDAQ",
+"net": 1,
+"h": "South Korea exports more than double in November as chip shipments surge 265%",
+"pushed": false
+}
+]
 }
