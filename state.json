@@ -460,10 +460,24 @@
 "Dollar steady near 20-mth peak after strong Nov gains",
 "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
 "Jaguar owner Tata Sons' board backs IPO plan, setting up clash with majority shareholder",
-"South Korea exports more than double in November as chip shipments surge 265%"
+"South Korea exports more than double in November as chip shipments surge 265%",
+"Nvidia announces Nemotron 4 with open model champion Huang back at the helm",
+"S&P 500 bear market, AI defeats inflation? A fund manager's most 'outrageous' 2027 predictions",
+"Euro zone inflation eases from three-year high — but rate hike still looms",
+"Stocks are caught in a ‘Fed put’ trap. Why the S&P 500’s rally may stall at 7,500.",
+"‘We lawyered up’: My sister emptied my parents’ $1.8 million estate. Here’s how she did it.",
+"Hugh Jackman finds a buyer for New York apartment listed for $29 million",
+"Dollar eases from 20-month peak after blistering November",
+"Sterling today: Pound edges up as dollar rally looks stretched",
+"UK manufacturers report strongest growth since May in PMI survey",
+"German bunds steady ahead of CPI; Spanish bonds ride election relief rally",
+"Jensen Huang faces a tightrope walk before Congress amid spy scandal",
+"NATO member Estonia closes road border with Russia, says other countries may follow",
+"One bank’s ‘outrageous’ 2027 bets include a Trump resignation, the S&P 500 falling into a bear market and a ban on human driving",
+"Stock-market rebounds are a trap, says strategist who warns the bull run has already peaked"
 ],
 "last_push": {
-"GOLD|0": "2026-11-30T13:32:16.834045+02:00",
+"GOLD|0": "2026-12-01T12:59:02.196492+02:00",
 "GOLD|1": "2026-11-27T15:16:33.558646+02:00",
 "USDJPY|0": "2026-11-24T11:52:36.494617+02:00",
 "USDJPY|1": "2026-11-30T09:00:07.802239+02:00",
@@ -492,6 +506,48 @@
 "a": "NASDAQ",
 "net": 1,
 "h": "South Korea exports more than double in November as chip shipments surge 265%",
+"pushed": false
+},
+{
+"t": "2026-12-01T12:59:02.027818+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "S&P 500 bear market, AI defeats inflation? A fund manager's most 'outrageous' 2027 predictions",
+"pushed": false
+},
+{
+"t": "2026-12-01T12:59:02.028659+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "Euro zone inflation eases from three-year high — but rate hike still looms",
+"pushed": false
+},
+{
+"t": "2026-12-01T12:59:02.136919+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "Stocks are caught in a ‘Fed put’ trap. Why the S&P 500’s rally may stall at 7,500.",
+"pushed": false
+},
+{
+"t": "2026-12-01T12:59:02.196492+02:00",
+"a": "GOLD",
+"net": -1,
+"h": "Sterling today: Pound edges up as dollar rally looks stretched",
+"pushed": true
+},
+{
+"t": "2026-12-01T12:59:02.196492+02:00",
+"a": "USDJPY",
+"net": 1,
+"h": "Sterling today: Pound edges up as dollar rally looks stretched",
+"pushed": false
+},
+{
+"t": "2026-12-01T12:59:02.246559+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "German bunds steady ahead of CPI; Spanish bonds ride election relief rally",
 "pushed": false
 }
 ]
