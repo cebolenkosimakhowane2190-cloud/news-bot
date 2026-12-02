@@ -594,7 +594,26 @@
 "U.S. yields pause above 5% after sharpest jump in nearly three weeks",
 "Social Security’s new name for age 62 comes with a warning —a ‘minimum’ claim could now lock in a 45% cut for life.",
 "ADP says businesses created mild 76,000 new jobs in November. Low-hire, low fire labor market isn’t going away.",
-"Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal"
+"Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal",
+"Jensen Huang makes surprise appearance at Nvidia’s GTC DC after Capitol Hill visit",
+"BlackRock unveils hybrid ETFs to expand access to private markets",
+"Here's why apartment rents heated up during the slowest month of the year",
+"Buffett warned the stock market was turning into a 'casino' in his final interviews",
+"Warren Buffett’s wisdom will long outlive him: ‘You’ll always get back more than you give away’",
+"Macy's stock drops despite six straight quarters of comparable sales growth",
+"JPMorgan's chief climate advisor: Investors are worried about 'events they've never seen before'",
+"High mortgage rates are hurting sales of engagement rings, major jeweler says",
+"Republican and Democratic lawmakers are frustrated with Jensen Huang’s evasiveness. Now they’re grilling Nvidia’s top lawyer.",
+"Is it rude to ask people to give me cash — and only cash — this Christmas?",
+"Berkshire Hathaway’s stock falls — why Buffett thought it would rise after his passing",
+"Social Security’s new name for age 62 comes with a warning — a ‘minimum’ claim could now lock in a 45% cut for life",
+"‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
+"Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
+"3 questions Salesforce must answer to get its stock moving higher again",
+"Berkshire Hathaway’s stock falls — why Buffett thought it would rise after his death",
+"Jim Cramer: This is the ultimate takeaway from Warren Buffett's investing legacy",
+"Why Warren Buffett thought Berkshire Hathaway’s stock would rise when he died",
+"Commerce Sec. Lutnick will sit for ‘transcribed interview’ before Senate banking on Dec. 17"
 ],
 "last_push": {
 "GOLD|0": "2026-12-02T13:43:08.220732+02:00",
@@ -620,70 +639,15 @@
 "2026-11-30-18",
 "2026-12-01-7",
 "2026-12-01-18",
-"2026-12-02-7"
+"2026-12-02-7",
+"2026-12-02-18"
 ],
 "digest": [
 {
-"t": "2026-12-02T09:06:29.605758+02:00",
-"a": "GOLD",
-"net": -1,
-"h": "Dollar steady at near 21-mth high on rate hike bets; yen at intervention levels",
-"pushed": true
-},
-{
-"t": "2026-12-02T09:06:29.605758+02:00",
-"a": "USDJPY",
-"net": 0,
-"h": "Dollar steady at near 21-mth high on rate hike bets; yen at intervention levels",
-"pushed": false
-},
-{
-"t": "2026-12-02T09:06:29.605758+02:00",
+"t": "2026-12-02T18:10:43.774367+02:00",
 "a": "NASDAQ",
 "net": -1,
-"h": "Dollar steady at near 21-mth high on rate hike bets; yen at intervention levels",
-"pushed": false
-},
-{
-"t": "2026-12-02T11:29:10.327557+02:00",
-"a": "GOLD",
-"net": -1,
-"h": "German bund yields pause after sharpest jump in over two months",
-"pushed": true
-},
-{
-"t": "2026-12-02T11:29:10.327557+02:00",
-"a": "USDJPY",
-"net": 1,
-"h": "German bund yields pause after sharpest jump in over two months",
-"pushed": false
-},
-{
-"t": "2026-12-02T11:29:10.327557+02:00",
-"a": "NASDAQ",
-"net": -1,
-"h": "German bund yields pause after sharpest jump in over two months",
-"pushed": false
-},
-{
-"t": "2026-12-02T13:43:08.220732+02:00",
-"a": "GOLD",
-"net": -1,
-"h": "Sticky inflation, an El Niño food shock and a yield-curve inversion: What could catch investors by surprise in 2027",
-"pushed": true
-},
-{
-"t": "2026-12-02T13:43:08.220732+02:00",
-"a": "USDJPY",
-"net": 1,
-"h": "Sticky inflation, an El Niño food shock and a yield-curve inversion: What could catch investors by surprise in 2027",
-"pushed": false
-},
-{
-"t": "2026-12-02T13:43:08.220732+02:00",
-"a": "NASDAQ",
-"net": -1,
-"h": "Sticky inflation, an El Niño food shock and a yield-curve inversion: What could catch investors by surprise in 2027",
+"h": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
 "pushed": false
 }
 ]
