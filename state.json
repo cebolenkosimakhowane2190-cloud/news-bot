@@ -556,10 +556,15 @@
 "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
 "Jensen Huang had ‘willful blindness’ on chips and national security, GOP Rep. says after Nvidia CEO testimony",
 "Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national security, Mast says",
-"Warren Buffett bet on Japan when few others would. It became a $20 billion triumph"
+"Warren Buffett bet on Japan when few others would. It became a $20 billion triumph",
+"MLB begins player lockout after failing to reach new labor deal",
+"Allegiant Air to install Amazon Leo Wi-Fi, the last major U.S. carrier to add in-flight internet",
+"Asia FX weakens with yen above 160; dollar steady as rate hike bets persist",
+"Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
+"Dollar steady at near 21-mth high on rate hike bets; yen at intervention levels"
 ],
 "last_push": {
-"GOLD|0": "2026-12-01T18:19:09.793366+02:00",
+"GOLD|0": "2026-12-02T09:06:29.605758+02:00",
 "GOLD|1": "2026-11-27T15:16:33.558646+02:00",
 "USDJPY|0": "2026-11-24T11:52:36.494617+02:00",
 "USDJPY|1": "2026-11-30T09:00:07.802239+02:00",
@@ -581,56 +586,29 @@
 "2026-11-30-7",
 "2026-11-30-18",
 "2026-12-01-7",
-"2026-12-01-18"
+"2026-12-01-18",
+"2026-12-02-7"
 ],
 "digest": [
 {
-"t": "2026-12-01T18:09:08.438098+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "Black Friday and Cyber Monday spending stays strong despite inflation",
-"pushed": false
-},
-{
-"t": "2026-12-01T18:19:09.793366+02:00",
+"t": "2026-12-02T09:06:29.605758+02:00",
 "a": "GOLD",
 "net": -1,
-"h": "Treasury yields above 5% as ISM data keeps Fed hike bets alive",
+"h": "Dollar steady at near 21-mth high on rate hike bets; yen at intervention levels",
 "pushed": true
 },
 {
-"t": "2026-12-01T18:19:09.793366+02:00",
+"t": "2026-12-02T09:06:29.605758+02:00",
 "a": "USDJPY",
-"net": 1,
-"h": "Treasury yields above 5% as ISM data keeps Fed hike bets alive",
+"net": 0,
+"h": "Dollar steady at near 21-mth high on rate hike bets; yen at intervention levels",
 "pushed": false
 },
 {
-"t": "2026-12-01T18:19:09.793366+02:00",
+"t": "2026-12-02T09:06:29.605758+02:00",
 "a": "NASDAQ",
 "net": -1,
-"h": "Treasury yields above 5% as ISM data keeps Fed hike bets alive",
-"pushed": false
-},
-{
-"t": "2026-12-02T01:34:34.306694+02:00",
-"a": "GOLD",
-"net": -1,
-"h": "U.S. Treasury yields jump, 10-year tops 5% after equity rally, hot economic data",
-"pushed": false
-},
-{
-"t": "2026-12-02T01:34:34.306694+02:00",
-"a": "USDJPY",
-"net": 1,
-"h": "U.S. Treasury yields jump, 10-year tops 5% after equity rally, hot economic data",
-"pushed": false
-},
-{
-"t": "2026-12-02T01:34:34.306694+02:00",
-"a": "NASDAQ",
-"net": -1,
-"h": "U.S. Treasury yields jump, 10-year tops 5% after equity rally, hot economic data",
+"h": "Dollar steady at near 21-mth high on rate hike bets; yen at intervention levels",
 "pushed": false
 }
 ]
