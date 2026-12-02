@@ -543,7 +543,14 @@
 "Dollar hits nearly 21-month high, extending gains after best month since July 2025",
 "Shares of neocloud companies are soaring amid promising news in the AI infrastructure space",
 "Trump Account 'Invest America Fund' will allow donors to pool funds",
-"Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy"
+"Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",
+"Warren Buffett, the billionaire sage of investing, dies at age 96",
+"House passes BAAJA permitting bill sought by energy, tech sectors",
+"GOP Sen. says he’d subpoena Lutnick if he refuses to testify on Nvidia",
+"Microsoft Outlook outage could cost nearly $500 million in lost revenue, exec says",
+"Warren Buffett, the world’s best-known investor and former chairman of Berkshire Hathaway, dies at 96",
+"All I want for Christmas is cash. How can I ask for money without sounding greedy?",
+"U.S. Treasury yields jump, 10-year tops 5% after equity rally, hot economic data"
 ],
 "last_push": {
 "GOLD|0": "2026-12-01T18:19:09.793366+02:00",
@@ -597,6 +604,27 @@
 "a": "NASDAQ",
 "net": -1,
 "h": "Treasury yields above 5% as ISM data keeps Fed hike bets alive",
+"pushed": false
+},
+{
+"t": "2026-12-02T01:34:34.306694+02:00",
+"a": "GOLD",
+"net": -1,
+"h": "U.S. Treasury yields jump, 10-year tops 5% after equity rally, hot economic data",
+"pushed": false
+},
+{
+"t": "2026-12-02T01:34:34.306694+02:00",
+"a": "USDJPY",
+"net": 1,
+"h": "U.S. Treasury yields jump, 10-year tops 5% after equity rally, hot economic data",
+"pushed": false
+},
+{
+"t": "2026-12-02T01:34:34.306694+02:00",
+"a": "NASDAQ",
+"net": -1,
+"h": "U.S. Treasury yields jump, 10-year tops 5% after equity rally, hot economic data",
 "pushed": false
 }
 ]
