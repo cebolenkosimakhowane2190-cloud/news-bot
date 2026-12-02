@@ -561,10 +561,16 @@
 "Allegiant Air to install Amazon Leo Wi-Fi, the last major U.S. carrier to add in-flight internet",
 "Asia FX weakens with yen above 160; dollar steady as rate hike bets persist",
 "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
-"Dollar steady at near 21-mth high on rate hike bets; yen at intervention levels"
+"Dollar steady at near 21-mth high on rate hike bets; yen at intervention levels",
+"North Korea vows to make China ties top foreign policy priority in historic meeting",
+"German bund yields pause after sharpest jump in over two months",
+"10-year Treasury yield holds above 5% as traders look ahead to jobs data",
+"What luxury real estate buyers want most, according to The Agency founder Mauricio Umansky",
+"Remembering Warren Buffett, from the bets that made him famous to his investment plan for his wife",
+"Sterling today: Pound steady as firm U.S. rates keep dollar bid"
 ],
 "last_push": {
-"GOLD|0": "2026-12-02T09:06:29.605758+02:00",
+"GOLD|0": "2026-12-02T11:29:10.327557+02:00",
 "GOLD|1": "2026-11-27T15:16:33.558646+02:00",
 "USDJPY|0": "2026-11-24T11:52:36.494617+02:00",
 "USDJPY|1": "2026-11-30T09:00:07.802239+02:00",
@@ -609,6 +615,27 @@
 "a": "NASDAQ",
 "net": -1,
 "h": "Dollar steady at near 21-mth high on rate hike bets; yen at intervention levels",
+"pushed": false
+},
+{
+"t": "2026-12-02T11:29:10.327557+02:00",
+"a": "GOLD",
+"net": -1,
+"h": "German bund yields pause after sharpest jump in over two months",
+"pushed": true
+},
+{
+"t": "2026-12-02T11:29:10.327557+02:00",
+"a": "USDJPY",
+"net": 1,
+"h": "German bund yields pause after sharpest jump in over two months",
+"pushed": false
+},
+{
+"t": "2026-12-02T11:29:10.327557+02:00",
+"a": "NASDAQ",
+"net": -1,
+"h": "German bund yields pause after sharpest jump in over two months",
 "pushed": false
 }
 ]
