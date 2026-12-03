@@ -699,11 +699,31 @@
 "Buffett's best advice for most individual investors",
 "The Fed is ready to raise interest rates. Could the November jobs report throw a curveball?",
 "Lockheed Martin unveils cheaper missile as wars strain weapons stockpiles",
-"U.S. yields ease off 2-week peaks as Tech fatigue draws safe-haven bids"
+"U.S. yields ease off 2-week peaks as Tech fatigue draws safe-haven bids",
+"Major crypto political donors lend Trump Media $450 million to help repay debt",
+"Toyota expects record RAV4 U.S. sales in 2027 after tough transition year",
+"AI and quantum computing raise encryption risks: What you need to know",
+"Gold jumps 2% as bitcoin slides on latest encryption panic",
+"Microsoft’s 60,000-worker buyout offer deadline is near. Corporate America is watching closely",
+"Warren Buffett mourned as far more than a great investor",
+"Our top 10 things to watch in the stock market Thursday",
+"My favorite end-of-year money move saved me $621—and it only takes 20 minutes",
+"They lined up at 3:45 a.m. for the  Jensen Huang hearing. ‘We’re here to watch Jensen get raked over the coals.’",
+"Micron’s stock is now a ‘buy’ — and more of Goldman Sachs’s new calls on the chip sector",
+"This is the most common move investors make when the stock markets swing",
+"AI, quantum computing and encryption security explained",
+"Michael Saylor’s Strategy plummets as security scare sends bitcoin far below company's purchase levels",
+"Victoria’s Secret to wind down operations of Adore Me brand",
+"Gold jumps almost 3% as bitcoin slides on latest encryption panic",
+"Tesla and SpaceX aiming to complete merger by Christmas, sources tell CNBC",
+"Bitcoin drops 8% as quantum security worries grow",
+"Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
+"Micron lands a big upgrade ahead of a key catalyst. Plus, Costco's monthly sales shine",
+"Why Big Tech’s encryption warning sent bitcoin down over 10%"
 ],
 "last_push": {
 "GOLD|0": "2026-12-03T15:59:11.009364+02:00",
-"GOLD|1": "2026-12-03T16:04:11.991544+02:00",
+"GOLD|1": "2026-12-03T18:18:23.687260+02:00",
 "USDJPY|0": "2026-12-03T16:04:11.991544+02:00",
 "USDJPY|1": "2026-11-30T09:00:07.802239+02:00",
 "NASDAQ|0": "2026-11-25T16:22:37.152392+02:00"
@@ -727,106 +747,16 @@
 "2026-12-01-18",
 "2026-12-02-7",
 "2026-12-02-18",
-"2026-12-03-7"
+"2026-12-03-7",
+"2026-12-03-18"
 ],
 "digest": [
 {
-"t": "2026-12-03T13:00:01.717498+02:00",
-"a": "NASDAQ",
-"net": -1,
-"h": "Cybersecurity stocks jump, bitcoin slumps, after Big Tech warns on encryption danger",
-"pushed": false
-},
-{
-"t": "2026-12-03T13:00:01.832413+02:00",
-"a": "USDJPY",
-"net": -1,
-"h": "Dollar sweeps to 21-month peak, as Tokyo sparks yen intervention alert",
-"pushed": false
-},
-{
-"t": "2026-12-03T13:00:01.833907+02:00",
+"t": "2026-12-03T18:18:23.687260+02:00",
 "a": "GOLD",
-"net": -1,
-"h": "Sterling today: Pound falls to lowest since April 2025 as dollar firms",
-"pushed": true
-},
-{
-"t": "2026-12-03T13:00:01.833907+02:00",
-"a": "USDJPY",
 "net": 1,
-"h": "Sterling today: Pound falls to lowest since April 2025 as dollar firms",
-"pushed": false
-},
-{
-"t": "2026-12-03T13:00:02.102095+02:00",
-"a": "GOLD",
-"net": -1,
-"h": "Euro yields steady near 2-week highs as hawkish signals lock in Dec hike",
-"pushed": false
-},
-{
-"t": "2026-12-03T13:00:02.102095+02:00",
-"a": "USDJPY",
-"net": 1,
-"h": "Euro yields steady near 2-week highs as hawkish signals lock in Dec hike",
-"pushed": false
-},
-{
-"t": "2026-12-03T13:00:02.102095+02:00",
-"a": "NASDAQ",
-"net": -1,
-"h": "Euro yields steady near 2-week highs as hawkish signals lock in Dec hike",
-"pushed": false
-},
-{
-"t": "2026-12-03T15:19:07.456319+02:00",
-"a": "NASDAQ",
-"net": -1,
-"h": "Cybersecurity stocks jump and bitcoin slumps after Big Tech warns of encryption dangers",
-"pushed": false
-},
-{
-"t": "2026-12-03T15:59:11.009364+02:00",
-"a": "GOLD",
-"net": -1,
-"h": "The Fed is ready to raise interest rates. Could the November jobs report throw a curveball?",
+"h": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
 "pushed": true
-},
-{
-"t": "2026-12-03T15:59:11.009364+02:00",
-"a": "USDJPY",
-"net": 1,
-"h": "The Fed is ready to raise interest rates. Could the November jobs report throw a curveball?",
-"pushed": false
-},
-{
-"t": "2026-12-03T15:59:11.009364+02:00",
-"a": "NASDAQ",
-"net": -1,
-"h": "The Fed is ready to raise interest rates. Could the November jobs report throw a curveball?",
-"pushed": false
-},
-{
-"t": "2026-12-03T16:04:11.991544+02:00",
-"a": "GOLD",
-"net": 2,
-"h": "U.S. yields ease off 2-week peaks as Tech fatigue draws safe-haven bids",
-"pushed": true
-},
-{
-"t": "2026-12-03T16:04:11.991544+02:00",
-"a": "USDJPY",
-"net": -2,
-"h": "U.S. yields ease off 2-week peaks as Tech fatigue draws safe-haven bids",
-"pushed": true
-},
-{
-"t": "2026-12-03T16:04:11.991544+02:00",
-"a": "NASDAQ",
-"net": 0,
-"h": "U.S. yields ease off 2-week peaks as Tech fatigue draws safe-haven bids",
-"pushed": false
 }
 ]
 }
