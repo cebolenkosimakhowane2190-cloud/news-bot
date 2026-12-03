@@ -739,7 +739,24 @@
 "Big Tech’s encryption warning is rattling crypto markets. Here’s what needs to happen before bitcoin gets back to $60,000.",
 "Nvidia’s Jensen Huang is battling to defend his stewardship over the AI ecosystem. And here’s how exposed the S&P 500 really is.",
 "Trump signs permit reform law that speeds up energy projects, streamlines environmental reviews",
-"Trump signs permit reform law to speed energy projects, streamline environmental reviews"
+"Trump signs permit reform law to speed energy projects, streamline environmental reviews",
+"Jensen Huang hearing takeaways: Nvidia CEO's interrogation shows probe ramping up",
+"Trump says he received phone call from Warsh ahead of Fed meeting",
+"AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
+"Anthropic rises 8%, closing above $111.50 debut price",
+"Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
+"The big November jobs report will be released Friday. Here's what to expect",
+"YouTube to pay $415 million to air the Oscars in a multiyear deal",
+"Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
+"Cyber stocks soar on new AI fears. How we view the moves in CrowdStrike and Palo Alto",
+"Bitcoin drops 12% as quantum security worries grow",
+"Belief in ‘buying the dip’ is near an all-time high. Why that’s a warning sign for stocks.",
+"Congress is fired up about Nvidia. Jensen Huang’s Washington problems are just beginning.",
+"How Warren Buffett’s stock-selection strategy can live forever",
+"Should you worry about AI cracking the encryption on your bank account? Here’s what to know.",
+"Dollar on five-day win streak, yen on watch after Bessent and Katayama call",
+"‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing",
+"Hackers could steal your data and unlock it years later — unless a Y2K-style tech overhaul happens"
 ],
 "last_push": {
 "GOLD|0": "2026-12-03T19:56:15.362283+02:00",
@@ -804,6 +821,27 @@
 "a": "GOLD",
 "net": 0,
 "h": "The economy is growing rapidly as the year comes to an end, but high inflation is an Achilles heel",
+"pushed": false
+},
+{
+"t": "2026-12-03T23:45:27.098490+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "Trump says he received phone call from Warsh ahead of Fed meeting",
+"pushed": false
+},
+{
+"t": "2026-12-03T23:45:27.308640+02:00",
+"a": "GOLD",
+"net": -1,
+"h": "Dollar on five-day win streak, yen on watch after Bessent and Katayama call",
+"pushed": false
+},
+{
+"t": "2026-12-03T23:45:27.308640+02:00",
+"a": "USDJPY",
+"net": 1,
+"h": "Dollar on five-day win streak, yen on watch after Bessent and Katayama call",
 "pushed": false
 }
 ]
