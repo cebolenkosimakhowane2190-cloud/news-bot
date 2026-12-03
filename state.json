@@ -660,10 +660,26 @@
 "Thanks to Warren Buffett, I found three ‘magic beans’ for my financial independence",
 "Dollar hits 20-mth high on rate hike bets; yen on intervention watch",
 "Walmart picks former BlackRock Asia head to lead its Indian ecommerce company",
-"Walmart picks former BlackRock Asia head to lead its Indian e-commerce company"
+"Walmart picks former BlackRock Asia head to lead its Indian e-commerce company",
+"Bitcoin plunges 11% as quantum security worries grow",
+"Russia urges foreign diplomats to leave Kyiv after strikes damage German embassy, UK envoy residence",
+"'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
+"Modi’s push to redraw India's electoral map gets parliamentary approval as rivals warn of power grab",
+"Warren Buffett’s most valuable money lessons, according to top financial advisors",
+"Billionaires plan to double down on moonshots and stocks: New UBS survey",
+"We’re cutting our Salesforce price target after good, but not perfect guidance",
+"Cybersecurity stocks jump, bitcoin slumps, after Big Tech warns on encryption danger",
+"Why Salesforce’s stock is falling hard in the wake of earnings",
+"‘The Hunting Wives’ star Malin Akerman on the private disco in her new Connecticut home",
+"Dollar sweeps to 21-month peak, as Tokyo sparks yen intervention alert",
+"Sterling today: Pound falls to lowest since April 2025 as dollar firms",
+"Euro yields steady near 2-week highs as hawkish signals lock in Dec hike",
+"Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
+"Disney's Super Bowl blitz",
+"Lockheed Martin unveils cheaper long-range strike missile as defense demand surges"
 ],
 "last_push": {
-"GOLD|0": "2026-12-03T07:48:24.041757+02:00",
+"GOLD|0": "2026-12-03T13:00:01.833907+02:00",
 "GOLD|1": "2026-11-27T15:16:33.558646+02:00",
 "USDJPY|0": "2026-11-24T11:52:36.494617+02:00",
 "USDJPY|1": "2026-11-30T09:00:07.802239+02:00",
@@ -690,5 +706,55 @@
 "2026-12-02-18",
 "2026-12-03-7"
 ],
-"digest": []
+"digest": [
+{
+"t": "2026-12-03T13:00:01.717498+02:00",
+"a": "NASDAQ",
+"net": -1,
+"h": "Cybersecurity stocks jump, bitcoin slumps, after Big Tech warns on encryption danger",
+"pushed": false
+},
+{
+"t": "2026-12-03T13:00:01.832413+02:00",
+"a": "USDJPY",
+"net": -1,
+"h": "Dollar sweeps to 21-month peak, as Tokyo sparks yen intervention alert",
+"pushed": false
+},
+{
+"t": "2026-12-03T13:00:01.833907+02:00",
+"a": "GOLD",
+"net": -1,
+"h": "Sterling today: Pound falls to lowest since April 2025 as dollar firms",
+"pushed": true
+},
+{
+"t": "2026-12-03T13:00:01.833907+02:00",
+"a": "USDJPY",
+"net": 1,
+"h": "Sterling today: Pound falls to lowest since April 2025 as dollar firms",
+"pushed": false
+},
+{
+"t": "2026-12-03T13:00:02.102095+02:00",
+"a": "GOLD",
+"net": -1,
+"h": "Euro yields steady near 2-week highs as hawkish signals lock in Dec hike",
+"pushed": false
+},
+{
+"t": "2026-12-03T13:00:02.102095+02:00",
+"a": "USDJPY",
+"net": 1,
+"h": "Euro yields steady near 2-week highs as hawkish signals lock in Dec hike",
+"pushed": false
+},
+{
+"t": "2026-12-03T13:00:02.102095+02:00",
+"a": "NASDAQ",
+"net": -1,
+"h": "Euro yields steady near 2-week highs as hawkish signals lock in Dec hike",
+"pushed": false
+}
+]
 }
