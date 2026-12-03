@@ -676,12 +676,35 @@
 "Euro yields steady near 2-week highs as hawkish signals lock in Dec hike",
 "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
 "Disney's Super Bowl blitz",
-"Lockheed Martin unveils cheaper long-range strike missile as defense demand surges"
+"Lockheed Martin unveils cheaper long-range strike missile as defense demand surges",
+"Bitcoin plunges 13% as quantum security worries grow",
+"Tech companies give markets a scare about encryption. What investors need to know",
+"Nobel Peace Prize chair removed after unprecedented snub by Norwegian government",
+"Russia urges foreign diplomats to leave Kyiv after strikes damage German Embassy, UK envoy residence",
+"What will happen to Warren Buffett’s $158 billion fortune?",
+"Bessent says Europe is doing ‘nothing’ on AI. This French minister spells out why he’s wrong",
+"Bitcoin vs. AI: Inside the high-stakes competition for capital",
+"‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
+"Stocks try to shrug off November’s AI scare — but bonds are still stressed out",
+"Will home prices and mortgage rates fall in 2027? This is your new real-estate playbook.",
+"Cybersecurity stocks jump and bitcoin slumps after Big Tech warns of encryption dangers",
+"Nvidia’s boardroom drama heads to the Senate. This time, the cameras are on.",
+"The S&P 500 faces a bumpy road to 8,300 next year — and cyclicals are ready to take the lead, says Citigroup",
+"ACA subsidy cliff could cost you thousands at tax time. Here's how to avoid it",
+"Social Security’s full retirement age is now 67 for everyone — and it may need to change again",
+"Warren Buffett found these three ‘magic beans’ to grow your wealth",
+"The S&P 500 faces a bumpy road to 8,300 next year — and cyclical stocks are ready to take the lead, says Citigroup",
+"Apple was one of Warren Buffett's best investments. Here's what made it special",
+"Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+"Buffett's best advice for most individual investors",
+"The Fed is ready to raise interest rates. Could the November jobs report throw a curveball?",
+"Lockheed Martin unveils cheaper missile as wars strain weapons stockpiles",
+"U.S. yields ease off 2-week peaks as Tech fatigue draws safe-haven bids"
 ],
 "last_push": {
-"GOLD|0": "2026-12-03T13:00:01.833907+02:00",
-"GOLD|1": "2026-11-27T15:16:33.558646+02:00",
-"USDJPY|0": "2026-11-24T11:52:36.494617+02:00",
+"GOLD|0": "2026-12-03T15:59:11.009364+02:00",
+"GOLD|1": "2026-12-03T16:04:11.991544+02:00",
+"USDJPY|0": "2026-12-03T16:04:11.991544+02:00",
 "USDJPY|1": "2026-11-30T09:00:07.802239+02:00",
 "NASDAQ|0": "2026-11-25T16:22:37.152392+02:00"
 },
@@ -754,6 +777,55 @@
 "a": "NASDAQ",
 "net": -1,
 "h": "Euro yields steady near 2-week highs as hawkish signals lock in Dec hike",
+"pushed": false
+},
+{
+"t": "2026-12-03T15:19:07.456319+02:00",
+"a": "NASDAQ",
+"net": -1,
+"h": "Cybersecurity stocks jump and bitcoin slumps after Big Tech warns of encryption dangers",
+"pushed": false
+},
+{
+"t": "2026-12-03T15:59:11.009364+02:00",
+"a": "GOLD",
+"net": -1,
+"h": "The Fed is ready to raise interest rates. Could the November jobs report throw a curveball?",
+"pushed": true
+},
+{
+"t": "2026-12-03T15:59:11.009364+02:00",
+"a": "USDJPY",
+"net": 1,
+"h": "The Fed is ready to raise interest rates. Could the November jobs report throw a curveball?",
+"pushed": false
+},
+{
+"t": "2026-12-03T15:59:11.009364+02:00",
+"a": "NASDAQ",
+"net": -1,
+"h": "The Fed is ready to raise interest rates. Could the November jobs report throw a curveball?",
+"pushed": false
+},
+{
+"t": "2026-12-03T16:04:11.991544+02:00",
+"a": "GOLD",
+"net": 2,
+"h": "U.S. yields ease off 2-week peaks as Tech fatigue draws safe-haven bids",
+"pushed": true
+},
+{
+"t": "2026-12-03T16:04:11.991544+02:00",
+"a": "USDJPY",
+"net": -2,
+"h": "U.S. yields ease off 2-week peaks as Tech fatigue draws safe-haven bids",
+"pushed": true
+},
+{
+"t": "2026-12-03T16:04:11.991544+02:00",
+"a": "NASDAQ",
+"net": 0,
+"h": "U.S. yields ease off 2-week peaks as Tech fatigue draws safe-haven bids",
 "pushed": false
 }
 ]
