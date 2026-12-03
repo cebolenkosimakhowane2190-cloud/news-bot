@@ -719,10 +719,21 @@
 "Bitcoin drops 8% as quantum security worries grow",
 "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
 "Micron lands a big upgrade ahead of a key catalyst. Plus, Costco's monthly sales shine",
-"Why Big Tech’s encryption warning sent bitcoin down over 10%"
+"Why Big Tech’s encryption warning sent bitcoin down over 10%",
+"Inside Wealth: Billionaire family offices bet on robotics startups outside the U.S.",
+"AI shopping agents surge in popularity, but Black Friday sales were largely a dud",
+"Bitcoin drops 10% as quantum security worries grow",
+"The internet has an encryption problem. These cybersecurity stocks could be the biggest winners.",
+"Stocks are bouncing — but bonds are still stressed out about the AI trade",
+"Why Schwab’s Liz Ann Sonders says the pace of Fed rate hikes could shape stock returns in 2027",
+"The economy is growing rapidly as the year comes to an end, but high inflation is an Achilles heel",
+"Don’t know how to respond to recent stock market swings? Here’s what most investors do.",
+"Anthropic shares reach a new high as cybersecurity fears spike",
+"Amazon buys 120 satellite launches with Bezos’ Blue Origin amid rocket capacity crunch",
+"Billionaire family offices bet on robotics startups outside the U.S."
 ],
 "last_push": {
-"GOLD|0": "2026-12-03T15:59:11.009364+02:00",
+"GOLD|0": "2026-12-03T19:56:15.362283+02:00",
 "GOLD|1": "2026-12-03T18:18:23.687260+02:00",
 "USDJPY|0": "2026-12-03T16:04:11.991544+02:00",
 "USDJPY|1": "2026-11-30T09:00:07.802239+02:00",
@@ -757,6 +768,34 @@
 "net": 1,
 "h": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
 "pushed": true
+},
+{
+"t": "2026-12-03T19:56:15.362283+02:00",
+"a": "GOLD",
+"net": -1,
+"h": "Why Schwab’s Liz Ann Sonders says the pace of Fed rate hikes could shape stock returns in 2027",
+"pushed": true
+},
+{
+"t": "2026-12-03T19:56:15.362283+02:00",
+"a": "USDJPY",
+"net": 1,
+"h": "Why Schwab’s Liz Ann Sonders says the pace of Fed rate hikes could shape stock returns in 2027",
+"pushed": false
+},
+{
+"t": "2026-12-03T19:56:15.362283+02:00",
+"a": "NASDAQ",
+"net": -1,
+"h": "Why Schwab’s Liz Ann Sonders says the pace of Fed rate hikes could shape stock returns in 2027",
+"pushed": false
+},
+{
+"t": "2026-12-03T19:56:15.534587+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "The economy is growing rapidly as the year comes to an end, but high inflation is an Achilles heel",
+"pushed": false
 }
 ]
 }
