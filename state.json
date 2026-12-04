@@ -862,7 +862,14 @@
 "AI isn’t coming for your job. It’s creating new ones instead.",
 "OpenAI tells employees it must ‘lean into the pressures’ of being public company",
 "CFTC finalizes rules for reviewing prediction-market event contracts",
-"The winners and losers of November’s job market, in 3 charts"
+"The winners and losers of November’s job market, in 3 charts",
+"Business leaders warn AI boom could be leaving Black Americans behind",
+"Nvidia says quarterly earnings filing will be delayed",
+"As bitcoin price falls, investors can get a tax break — but there are key things to know",
+"Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
+"My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
+"Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
+"Dollar retreats after US jobs data but gained for sixth straight week"
 ],
 "last_push": {
 "GOLD|0": "2026-12-04T14:30:34.819930+02:00",
@@ -913,6 +920,20 @@
 "a": "NASDAQ",
 "net": 1,
 "h": "10-year Treasury yield slides after unexpected November decline in jobs",
+"pushed": false
+},
+{
+"t": "2026-12-05T00:28:51.627485+02:00",
+"a": "GOLD",
+"net": 1,
+"h": "Dollar retreats after US jobs data but gained for sixth straight week",
+"pushed": false
+},
+{
+"t": "2026-12-05T00:28:51.627485+02:00",
+"a": "USDJPY",
+"net": -1,
+"h": "Dollar retreats after US jobs data but gained for sixth straight week",
 "pushed": false
 }
 ]
