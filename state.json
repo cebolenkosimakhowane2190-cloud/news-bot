@@ -784,7 +784,15 @@
 "Sterling today: Pound at 19-month low as risk-off lifts dollar, U.S. payrolls loom",
 "Treasury yields move lower as investors await jobs data",
 "Delta's Singapore return raises premium threat to Singapore Airlines, analysts say",
-"Dollar extends seven-day tear toward best week since May"
+"Dollar extends seven-day tear toward best week since May",
+"Why the Russian exclave of Kaliningrad is back in the spotlight as a NATO flashpoint",
+"CNBC’s Official Formula 1 Team Valuations 2026: Ferrari leads the pack at $10 billion, average team worth $5.4 billion",
+"Cybersecurity stock rallied on encryption warnings — but these analysts warn the revenue boost won’t follow",
+"Fortune 500 companies aren’t driving the AI boom, JPMorgan warns. Who’s actually buying is a red flag.",
+"Cybersecurity stocks rallied on encryption warnings — but these analysts warn the revenue boost won’t follow",
+"Bitcoin sell-off tests Trump Media’s new $200 million loan",
+"Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+"Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever"
 ],
 "last_push": {
 "GOLD|0": "2026-12-04T08:27:51.989400+02:00",
@@ -884,6 +892,13 @@
 "a": "NASDAQ",
 "net": 1,
 "h": "Treasury yields move lower as investors await jobs data",
+"pushed": false
+},
+{
+"t": "2026-12-04T13:55:12.483864+02:00",
+"a": "NASDAQ",
+"net": -1,
+"h": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
 "pushed": false
 }
 ]
