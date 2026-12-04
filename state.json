@@ -817,7 +817,16 @@
 "Deadline extended: Nominate a leader for the 2027 CNBC Changemakers list of women transforming business",
 "Our top 10 things to watch in the stock market Friday",
 "A new memory stock could soon be headed to the U.S. market",
-"There are now enough ‘buy’ signals to bet on a stock market rally — but there’s one problem"
+"There are now enough ‘buy’ signals to bet on a stock market rally — but there’s one problem",
+"Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+"Brian Sullivan: Why oil could fall to $60 a barrel next year",
+"Nvidia’s stock slides as report says the company may miss its 10-Q filing deadline",
+"'Pretty foolish': Elon Musk's 2026 election donations topped $500 million, FEC filings reveal",
+"Connecticut attorney general asks Yale to disclose prediction market ties",
+"Schwab, Fidelity tax-aware long-short account changes push some wealthy clients toward rivals",
+"We're ringing the register on our biggest winner this week",
+"Treasury yields are falling Friday, but don’t blame the ugly jobs report",
+"‘We have $4,000 a month in interest we don’t even touch’: I’m 66 and financially secure. Why is it so hard to spend money?"
 ],
 "last_push": {
 "GOLD|0": "2026-12-04T14:30:34.819930+02:00",
@@ -827,7 +836,6 @@
 "NASDAQ|0": "2026-12-04T08:27:51.989400+02:00"
 },
 "sent_summaries": [
-"2026-11-24-18",
 "2026-11-25-7",
 "2026-11-25-18",
 "2026-11-26-7",
@@ -846,183 +854,8 @@
 "2026-12-02-18",
 "2026-12-03-7",
 "2026-12-03-18",
-"2026-12-04-7"
+"2026-12-04-7",
+"2026-12-04-18"
 ],
-"digest": [
-{
-"t": "2026-12-04T07:30:24.636392+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
-"pushed": false
-},
-{
-"t": "2026-12-04T07:30:24.771408+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "Dollar at 20-mth high ahead of payrolls test; Asia FX falls on rate hike jitters",
-"pushed": false
-},
-{
-"t": "2026-12-04T08:27:51.989400+02:00",
-"a": "GOLD",
-"net": -2,
-"h": "Dollar at 20-mth high, set for strong week with payrolls, rate hike on the horizon",
-"pushed": true
-},
-{
-"t": "2026-12-04T08:27:51.989400+02:00",
-"a": "USDJPY",
-"net": 2,
-"h": "Dollar at 20-mth high, set for strong week with payrolls, rate hike on the horizon",
-"pushed": true
-},
-{
-"t": "2026-12-04T08:27:51.989400+02:00",
-"a": "NASDAQ",
-"net": -2,
-"h": "Dollar at 20-mth high, set for strong week with payrolls, rate hike on the horizon",
-"pushed": true
-},
-{
-"t": "2026-12-04T11:19:11.244669+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "German bunds rally toward 3rd weekly gain on AI selloff, payrolls caution",
-"pushed": false
-},
-{
-"t": "2026-12-04T12:06:08.450553+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "Sterling today: Pound at 19-month low as risk-off lifts dollar, U.S. payrolls loom",
-"pushed": false
-},
-{
-"t": "2026-12-04T12:16:09.081320+02:00",
-"a": "GOLD",
-"net": 1,
-"h": "Treasury yields move lower as investors await jobs data",
-"pushed": true
-},
-{
-"t": "2026-12-04T12:16:09.081320+02:00",
-"a": "USDJPY",
-"net": -1,
-"h": "Treasury yields move lower as investors await jobs data",
-"pushed": false
-},
-{
-"t": "2026-12-04T12:16:09.081320+02:00",
-"a": "NASDAQ",
-"net": 1,
-"h": "Treasury yields move lower as investors await jobs data",
-"pushed": false
-},
-{
-"t": "2026-12-04T13:55:12.483864+02:00",
-"a": "NASDAQ",
-"net": -1,
-"h": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
-"pushed": false
-},
-{
-"t": "2026-12-04T14:30:34.819930+02:00",
-"a": "GOLD",
-"net": -1,
-"h": "Jensen Huang was in the hot seat. Why a strong jobs report could make Wall Street sweat.",
-"pushed": true
-},
-{
-"t": "2026-12-04T14:30:34.819930+02:00",
-"a": "USDJPY",
-"net": 1,
-"h": "Jensen Huang was in the hot seat. Why a strong jobs report could make Wall Street sweat.",
-"pushed": false
-},
-{
-"t": "2026-12-04T14:30:34.819930+02:00",
-"a": "NASDAQ",
-"net": -1,
-"h": "Jensen Huang was in the hot seat. Why a strong jobs report could make Wall Street sweat.",
-"pushed": false
-},
-{
-"t": "2026-12-04T14:50:36.224846+02:00",
-"a": "GOLD",
-"net": -1,
-"h": "What the swarm of interest-rate hikes gathering on the horizon means for the stock market right now",
-"pushed": false
-},
-{
-"t": "2026-12-04T14:50:36.224846+02:00",
-"a": "USDJPY",
-"net": 1,
-"h": "What the swarm of interest-rate hikes gathering on the horizon means for the stock market right now",
-"pushed": false
-},
-{
-"t": "2026-12-04T14:50:36.224846+02:00",
-"a": "NASDAQ",
-"net": -1,
-"h": "What the swarm of interest-rate hikes gathering on the horizon means for the stock market right now",
-"pushed": false
-},
-{
-"t": "2026-12-04T16:05:51.631362+02:00",
-"a": "GOLD",
-"net": 1,
-"h": "U.S. Treasury yields fall after shock payrolls contraction",
-"pushed": true
-},
-{
-"t": "2026-12-04T16:05:51.631362+02:00",
-"a": "USDJPY",
-"net": -1,
-"h": "U.S. Treasury yields fall after shock payrolls contraction",
-"pushed": false
-},
-{
-"t": "2026-12-04T16:05:51.631362+02:00",
-"a": "NASDAQ",
-"net": 1,
-"h": "U.S. Treasury yields fall after shock payrolls contraction",
-"pushed": false
-},
-{
-"t": "2026-12-04T16:05:51.878612+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "What should forex traders watch as Fed and SNB decisions loom? UBS weighs in",
-"pushed": false
-},
-{
-"t": "2026-12-04T16:10:52.035842+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "Dollar retreats from 20-month high after US jobs data dents rate hike bets",
-"pushed": false
-},
-{
-"t": "2026-12-04T16:10:52.035842+02:00",
-"a": "USDJPY",
-"net": 0,
-"h": "Dollar retreats from 20-month high after US jobs data dents rate hike bets",
-"pushed": false
-},
-{
-"t": "2026-12-04T16:10:52.035842+02:00",
-"a": "NASDAQ",
-"net": -1,
-"h": "Dollar retreats from 20-month high after US jobs data dents rate hike bets",
-"pushed": false
-},
-{
-"t": "2026-12-04T16:15:52.093716+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "Jobs market hits the brakes with 6,000 drop in November, clouding the picture for the Fed",
-"pushed": false
-}
-]
+"digest": []
 }
