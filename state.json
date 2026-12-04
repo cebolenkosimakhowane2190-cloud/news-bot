@@ -779,11 +779,16 @@
 "Nvidia’s stock is ‘attractive,’ and SK Hynix isn’t headed for the collapse markets are pricing in, says early AI investor",
 "AI jitters are giving this 'Victorian' market an edge over U.S. stocks this year",
 "German bunds rally toward 3rd weekly gain on AI selloff, payrolls caution",
-"Neocloud stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness"
+"Neocloud stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+"Escaping mold, humidity and toxic metals: 6 celebrities  talk about moving to save their health",
+"Sterling today: Pound at 19-month low as risk-off lifts dollar, U.S. payrolls loom",
+"Treasury yields move lower as investors await jobs data",
+"Delta's Singapore return raises premium threat to Singapore Airlines, analysts say",
+"Dollar extends seven-day tear toward best week since May"
 ],
 "last_push": {
 "GOLD|0": "2026-12-04T08:27:51.989400+02:00",
-"GOLD|1": "2026-12-03T18:18:23.687260+02:00",
+"GOLD|1": "2026-12-04T12:16:09.081320+02:00",
 "USDJPY|0": "2026-12-03T16:04:11.991544+02:00",
 "USDJPY|1": "2026-12-04T08:27:51.989400+02:00",
 "NASDAQ|0": "2026-12-04T08:27:51.989400+02:00"
@@ -851,6 +856,34 @@
 "a": "GOLD",
 "net": 0,
 "h": "German bunds rally toward 3rd weekly gain on AI selloff, payrolls caution",
+"pushed": false
+},
+{
+"t": "2026-12-04T12:06:08.450553+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "Sterling today: Pound at 19-month low as risk-off lifts dollar, U.S. payrolls loom",
+"pushed": false
+},
+{
+"t": "2026-12-04T12:16:09.081320+02:00",
+"a": "GOLD",
+"net": 1,
+"h": "Treasury yields move lower as investors await jobs data",
+"pushed": true
+},
+{
+"t": "2026-12-04T12:16:09.081320+02:00",
+"a": "USDJPY",
+"net": -1,
+"h": "Treasury yields move lower as investors await jobs data",
+"pushed": false
+},
+{
+"t": "2026-12-04T12:16:09.081320+02:00",
+"a": "NASDAQ",
+"net": 1,
+"h": "Treasury yields move lower as investors await jobs data",
 "pushed": false
 }
 ]
