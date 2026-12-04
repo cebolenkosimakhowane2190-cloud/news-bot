@@ -801,11 +801,27 @@
 "What the swarm of interest-rate hikes gathering on the horizon means for the stock market right now",
 "Why this venture capitalist is betting on a token for U.S. home prices",
 "Read this before giving an AI agent access to your bank account. You’ll be on the hook if it misuses your money.",
-"Forex option expiries for the NY cut on Dec. 4, 2026"
+"Forex option expiries for the NY cut on Dec. 4, 2026",
+"Labor market slams on brakes as jobs fell by 6,000 in November; unemployment at 4%",
+"Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
+"Sen. Kevin Cramer says Nvidia CEO Jensen Huang is ‘too cozy’ with China",
+"The cyber industry’s 'open secret': AI attacks are overwhelming the firms meant to stop them",
+"Bond yields are flashing the warning that preceded the 2008 crash and Japan’s real-estate bust, says Bank of America strategist",
+"We have $4 million in a traditional 401(k) after 50 years of marriage. Do we face astronomical taxes?",
+"U.S. Treasury yields fall after shock payrolls contraction",
+"What should forex traders watch as Fed and SNB decisions loom? UBS weighs in",
+"Dollar retreats from 20-month high after US jobs data dents rate hike bets",
+"Jobs market hits the brakes with 6,000 drop in November, clouding the picture for the Fed",
+"World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
+"Pathstone launches private aviation advisory as wealth managers broaden services for the ultra-rich",
+"Deadline extended: Nominate a leader for the 2027 CNBC Changemakers list of women transforming business",
+"Our top 10 things to watch in the stock market Friday",
+"A new memory stock could soon be headed to the U.S. market",
+"There are now enough ‘buy’ signals to bet on a stock market rally — but there’s one problem"
 ],
 "last_push": {
 "GOLD|0": "2026-12-04T14:30:34.819930+02:00",
-"GOLD|1": "2026-12-04T12:16:09.081320+02:00",
+"GOLD|1": "2026-12-04T16:05:51.631362+02:00",
 "USDJPY|0": "2026-12-03T16:04:11.991544+02:00",
 "USDJPY|1": "2026-12-04T08:27:51.989400+02:00",
 "NASDAQ|0": "2026-12-04T08:27:51.989400+02:00"
@@ -950,6 +966,62 @@
 "a": "NASDAQ",
 "net": -1,
 "h": "What the swarm of interest-rate hikes gathering on the horizon means for the stock market right now",
+"pushed": false
+},
+{
+"t": "2026-12-04T16:05:51.631362+02:00",
+"a": "GOLD",
+"net": 1,
+"h": "U.S. Treasury yields fall after shock payrolls contraction",
+"pushed": true
+},
+{
+"t": "2026-12-04T16:05:51.631362+02:00",
+"a": "USDJPY",
+"net": -1,
+"h": "U.S. Treasury yields fall after shock payrolls contraction",
+"pushed": false
+},
+{
+"t": "2026-12-04T16:05:51.631362+02:00",
+"a": "NASDAQ",
+"net": 1,
+"h": "U.S. Treasury yields fall after shock payrolls contraction",
+"pushed": false
+},
+{
+"t": "2026-12-04T16:05:51.878612+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "What should forex traders watch as Fed and SNB decisions loom? UBS weighs in",
+"pushed": false
+},
+{
+"t": "2026-12-04T16:10:52.035842+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "Dollar retreats from 20-month high after US jobs data dents rate hike bets",
+"pushed": false
+},
+{
+"t": "2026-12-04T16:10:52.035842+02:00",
+"a": "USDJPY",
+"net": 0,
+"h": "Dollar retreats from 20-month high after US jobs data dents rate hike bets",
+"pushed": false
+},
+{
+"t": "2026-12-04T16:10:52.035842+02:00",
+"a": "NASDAQ",
+"net": -1,
+"h": "Dollar retreats from 20-month high after US jobs data dents rate hike bets",
+"pushed": false
+},
+{
+"t": "2026-12-04T16:15:52.093716+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "Jobs market hits the brakes with 6,000 drop in November, clouding the picture for the Fed",
 "pushed": false
 }
 ]
