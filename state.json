@@ -851,7 +851,15 @@
 "Tim Cook, Lisa Su join Trump for TSMC groundbreaking at next phase of Arizona chip campus",
 "Bitcoin faces a race against time to prepare for quantum threat",
 "Carl Icahn's stock tumbles nearly 20% on report creditors seeking action",
-"3 stocks of small-cap healthcare innovators selected by a five-star money manager"
+"3 stocks of small-cap healthcare innovators selected by a five-star money manager",
+"10-year Treasury yield slides after unexpected November decline in jobs",
+"These 3 stocks look like strong bets in the thriving healthcare sector, a fund manager says",
+"Are ‘zero-sugar’ foods actually healthier? What nutrition experts say",
+"AI stocks slide on OpenAI growth jitters. Plus, the latest on Salesforce",
+"TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
+"Oracle shares sink toward their worst year since 2001 as debt fears mount",
+"Housing costs aren’t just a Gen Z problem — their parents also pay a price when young adults buy homes",
+"AI isn’t coming for your job. It’s creating new ones instead."
 ],
 "last_push": {
 "GOLD|0": "2026-12-04T14:30:34.819930+02:00",
@@ -882,5 +890,27 @@
 "2026-12-04-7",
 "2026-12-04-18"
 ],
-"digest": []
+"digest": [
+{
+"t": "2026-12-04T22:00:03.406534+02:00",
+"a": "GOLD",
+"net": 1,
+"h": "10-year Treasury yield slides after unexpected November decline in jobs",
+"pushed": false
+},
+{
+"t": "2026-12-04T22:00:03.406534+02:00",
+"a": "USDJPY",
+"net": -1,
+"h": "10-year Treasury yield slides after unexpected November decline in jobs",
+"pushed": false
+},
+{
+"t": "2026-12-04T22:00:03.406534+02:00",
+"a": "NASDAQ",
+"net": 1,
+"h": "10-year Treasury yield slides after unexpected November decline in jobs",
+"pushed": false
+}
+]
 }
