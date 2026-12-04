@@ -792,10 +792,19 @@
 "Cybersecurity stocks rallied on encryption warnings — but these analysts warn the revenue boost won’t follow",
 "Bitcoin sell-off tests Trump Media’s new $200 million loan",
 "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
-"Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever"
+"Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever",
+"Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
+"Micron’s stock tends to look cheapest right before a bust. Is this time different?",
+"Nvidia, Oracle and other AI stocks fall as new questions emerge about OpenAI’s finances",
+"Will home prices and mortgage rates fall next year? This is your 2027 real-estate playbook.",
+"Jensen Huang was in the hot seat. Why a strong jobs report could make Wall Street sweat.",
+"What the swarm of interest-rate hikes gathering on the horizon means for the stock market right now",
+"Why this venture capitalist is betting on a token for U.S. home prices",
+"Read this before giving an AI agent access to your bank account. You’ll be on the hook if it misuses your money.",
+"Forex option expiries for the NY cut on Dec. 4, 2026"
 ],
 "last_push": {
-"GOLD|0": "2026-12-04T08:27:51.989400+02:00",
+"GOLD|0": "2026-12-04T14:30:34.819930+02:00",
 "GOLD|1": "2026-12-04T12:16:09.081320+02:00",
 "USDJPY|0": "2026-12-03T16:04:11.991544+02:00",
 "USDJPY|1": "2026-12-04T08:27:51.989400+02:00",
@@ -899,6 +908,48 @@
 "a": "NASDAQ",
 "net": -1,
 "h": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+"pushed": false
+},
+{
+"t": "2026-12-04T14:30:34.819930+02:00",
+"a": "GOLD",
+"net": -1,
+"h": "Jensen Huang was in the hot seat. Why a strong jobs report could make Wall Street sweat.",
+"pushed": true
+},
+{
+"t": "2026-12-04T14:30:34.819930+02:00",
+"a": "USDJPY",
+"net": 1,
+"h": "Jensen Huang was in the hot seat. Why a strong jobs report could make Wall Street sweat.",
+"pushed": false
+},
+{
+"t": "2026-12-04T14:30:34.819930+02:00",
+"a": "NASDAQ",
+"net": -1,
+"h": "Jensen Huang was in the hot seat. Why a strong jobs report could make Wall Street sweat.",
+"pushed": false
+},
+{
+"t": "2026-12-04T14:50:36.224846+02:00",
+"a": "GOLD",
+"net": -1,
+"h": "What the swarm of interest-rate hikes gathering on the horizon means for the stock market right now",
+"pushed": false
+},
+{
+"t": "2026-12-04T14:50:36.224846+02:00",
+"a": "USDJPY",
+"net": 1,
+"h": "What the swarm of interest-rate hikes gathering on the horizon means for the stock market right now",
+"pushed": false
+},
+{
+"t": "2026-12-04T14:50:36.224846+02:00",
+"a": "NASDAQ",
+"net": -1,
+"h": "What the swarm of interest-rate hikes gathering on the horizon means for the stock market right now",
 "pushed": false
 }
 ]
