@@ -776,7 +776,10 @@
 "Dollar at 20-mth high, set for strong week with payrolls, rate hike on the horizon",
 "U.S. soldiers' accounts reportedly dispute Army findings on deadly Iranian drone strike in Kuwait",
 "How much data is too much? Inside Max Verstappen's data-driven approach to Formula 1",
-"Nvidia’s stock is ‘attractive,’ and SK Hynix isn’t headed for the collapse markets are pricing in, says early AI investor"
+"Nvidia’s stock is ‘attractive,’ and SK Hynix isn’t headed for the collapse markets are pricing in, says early AI investor",
+"AI jitters are giving this 'Victorian' market an edge over U.S. stocks this year",
+"German bunds rally toward 3rd weekly gain on AI selloff, payrolls caution",
+"Neocloud stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness"
 ],
 "last_push": {
 "GOLD|0": "2026-12-04T08:27:51.989400+02:00",
@@ -842,6 +845,13 @@
 "net": -2,
 "h": "Dollar at 20-mth high, set for strong week with payrolls, rate hike on the horizon",
 "pushed": true
+},
+{
+"t": "2026-12-04T11:19:11.244669+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "German bunds rally toward 3rd weekly gain on AI selloff, payrolls caution",
+"pushed": false
 }
 ]
 }
