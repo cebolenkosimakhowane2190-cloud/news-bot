@@ -765,7 +765,12 @@
 "Nvidia’s Jensen Huang is under fire and AI volatility is rising. Here’s how exposed the S&P 500 really is.",
 "Jensen Huang testimony shows national security commitment, Nvidia says",
 "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut",
-"Moody's downgrades Nike on prolonged turnaround, weak cash flow"
+"Moody's downgrades Nike on prolonged turnaround, weak cash flow",
+"India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation bites",
+"Traders are placing multimillion-dollar bets on a year-end stock market melt-up, Susquehanna says",
+"Top Chinese golf courses shut abruptly in 'biggest scale' crackdown",
+"India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+"Dollar at 20-mth high ahead of payrolls test; Asia FX falls on rate hike jitters"
 ],
 "last_push": {
 "GOLD|0": "2026-12-03T19:56:15.362283+02:00",
@@ -775,7 +780,6 @@
 "NASDAQ|0": "2026-11-25T16:22:37.152392+02:00"
 },
 "sent_summaries": [
-"2026-11-24-7",
 "2026-11-24-18",
 "2026-11-25-7",
 "2026-11-25-18",
@@ -794,63 +798,22 @@
 "2026-12-02-7",
 "2026-12-02-18",
 "2026-12-03-7",
-"2026-12-03-18"
+"2026-12-03-18",
+"2026-12-04-7"
 ],
 "digest": [
 {
-"t": "2026-12-03T18:18:23.687260+02:00",
-"a": "GOLD",
-"net": 1,
-"h": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
-"pushed": true
-},
-{
-"t": "2026-12-03T19:56:15.362283+02:00",
-"a": "GOLD",
-"net": -1,
-"h": "Why Schwab’s Liz Ann Sonders says the pace of Fed rate hikes could shape stock returns in 2027",
-"pushed": true
-},
-{
-"t": "2026-12-03T19:56:15.362283+02:00",
-"a": "USDJPY",
-"net": 1,
-"h": "Why Schwab’s Liz Ann Sonders says the pace of Fed rate hikes could shape stock returns in 2027",
-"pushed": false
-},
-{
-"t": "2026-12-03T19:56:15.362283+02:00",
-"a": "NASDAQ",
-"net": -1,
-"h": "Why Schwab’s Liz Ann Sonders says the pace of Fed rate hikes could shape stock returns in 2027",
-"pushed": false
-},
-{
-"t": "2026-12-03T19:56:15.534587+02:00",
+"t": "2026-12-04T07:30:24.636392+02:00",
 "a": "GOLD",
 "net": 0,
-"h": "The economy is growing rapidly as the year comes to an end, but high inflation is an Achilles heel",
+"h": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
 "pushed": false
 },
 {
-"t": "2026-12-03T23:45:27.098490+02:00",
+"t": "2026-12-04T07:30:24.771408+02:00",
 "a": "GOLD",
 "net": 0,
-"h": "Trump says he received phone call from Warsh ahead of Fed meeting",
-"pushed": false
-},
-{
-"t": "2026-12-03T23:45:27.308640+02:00",
-"a": "GOLD",
-"net": -1,
-"h": "Dollar on five-day win streak, yen on watch after Bessent and Katayama call",
-"pushed": false
-},
-{
-"t": "2026-12-03T23:45:27.308640+02:00",
-"a": "USDJPY",
-"net": 1,
-"h": "Dollar on five-day win streak, yen on watch after Bessent and Katayama call",
+"h": "Dollar at 20-mth high ahead of payrolls test; Asia FX falls on rate hike jitters",
 "pushed": false
 }
 ]
