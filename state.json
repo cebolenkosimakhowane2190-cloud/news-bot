@@ -906,7 +906,6 @@
 "NASDAQ|0": "2026-12-04T08:27:51.989400+02:00"
 },
 "sent_summaries": [
-"2026-11-25-18",
 "2026-11-26-7",
 "2026-11-26-18",
 "2026-11-27-7",
@@ -925,29 +924,8 @@
 "2026-12-03-18",
 "2026-12-04-7",
 "2026-12-04-18",
-"2026-12-05-7"
+"2026-12-05-7",
+"2026-12-05-18"
 ],
-"digest": [
-{
-"t": "2026-12-05T14:35:12.211466+02:00",
-"a": "GOLD",
-"net": -1,
-"h": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
-"pushed": true
-},
-{
-"t": "2026-12-05T14:35:12.211466+02:00",
-"a": "USDJPY",
-"net": 1,
-"h": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
-"pushed": false
-},
-{
-"t": "2026-12-05T14:35:12.211466+02:00",
-"a": "NASDAQ",
-"net": -1,
-"h": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
-"pushed": false
-}
-]
+"digest": []
 }
