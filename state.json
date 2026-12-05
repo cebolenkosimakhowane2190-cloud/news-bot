@@ -885,7 +885,6 @@
 "NASDAQ|0": "2026-12-04T08:27:51.989400+02:00"
 },
 "sent_summaries": [
-"2026-11-25-7",
 "2026-11-25-18",
 "2026-11-26-7",
 "2026-11-26-18",
@@ -904,43 +903,8 @@
 "2026-12-03-7",
 "2026-12-03-18",
 "2026-12-04-7",
-"2026-12-04-18"
+"2026-12-04-18",
+"2026-12-05-7"
 ],
-"digest": [
-{
-"t": "2026-12-04T22:00:03.406534+02:00",
-"a": "GOLD",
-"net": 1,
-"h": "10-year Treasury yield slides after unexpected November decline in jobs",
-"pushed": false
-},
-{
-"t": "2026-12-04T22:00:03.406534+02:00",
-"a": "USDJPY",
-"net": -1,
-"h": "10-year Treasury yield slides after unexpected November decline in jobs",
-"pushed": false
-},
-{
-"t": "2026-12-04T22:00:03.406534+02:00",
-"a": "NASDAQ",
-"net": 1,
-"h": "10-year Treasury yield slides after unexpected November decline in jobs",
-"pushed": false
-},
-{
-"t": "2026-12-05T00:28:51.627485+02:00",
-"a": "GOLD",
-"net": 1,
-"h": "Dollar retreats after US jobs data but gained for sixth straight week",
-"pushed": false
-},
-{
-"t": "2026-12-05T00:28:51.627485+02:00",
-"a": "USDJPY",
-"net": -1,
-"h": "Dollar retreats after US jobs data but gained for sixth straight week",
-"pushed": false
-}
-]
+"digest": []
 }
