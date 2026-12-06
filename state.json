@@ -906,10 +906,16 @@
 "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
 "AI is changing engineering’s grunt work. Could that help solve its skills shortage?",
 "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
-"Analysts see record S&P 500 earnings next year. But history shows they tend to overestimate growth."
+"Analysts see record S&P 500 earnings next year. But history shows they tend to overestimate growth.",
+"U.S. dollar rally faces a major test as the Fed and a key inflation report loom",
+"30-year-old started a Jane Austen-themed bookstore in a landscaping trailer—now her events draw thousands of readers",
+"Opportunity Zone tax rules change in 2027: What wealthy investors need to know",
+"I've studied over 200 kids: 6 ways parents accidentally make school way more stressful—what to do instead",
+"Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates",
+"U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market"
 ],
 "last_push": {
-"GOLD|0": "2026-12-05T14:35:12.211466+02:00",
+"GOLD|0": "2026-12-06T15:30:32.471838+02:00",
 "GOLD|1": "2026-12-04T16:05:51.631362+02:00",
 "USDJPY|0": "2026-12-03T16:04:11.991544+02:00",
 "USDJPY|1": "2026-12-04T08:27:51.989400+02:00",
@@ -937,5 +943,27 @@
 "2026-12-05-18",
 "2026-12-06-7"
 ],
-"digest": []
+"digest": [
+{
+"t": "2026-12-06T15:30:32.471838+02:00",
+"a": "GOLD",
+"net": -1,
+"h": "U.S. dollar rally faces a major test as the Fed and a key inflation report loom",
+"pushed": true
+},
+{
+"t": "2026-12-06T15:30:32.471838+02:00",
+"a": "USDJPY",
+"net": 1,
+"h": "U.S. dollar rally faces a major test as the Fed and a key inflation report loom",
+"pushed": false
+},
+{
+"t": "2026-12-06T16:05:34.921922+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates",
+"pushed": false
+}
+]
 }
