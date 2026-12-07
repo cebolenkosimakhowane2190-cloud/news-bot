@@ -948,7 +948,15 @@
 "SpaceX and Tesla terminate merger talks",
 "Plus-size clothing sales are falling as GLP-1 use grows: ‘This is a real turning point.’",
 "The dollar is breaking out ahead of the Fed and key inflation data. Should the stock market worry?",
-"Tesla’s stock slides as SpaceX merger talks are called off"
+"Tesla’s stock slides as SpaceX merger talks are called off",
+"SpaceX and Tesla terminate merger talks after valuation clash",
+"Stock trading is moving toward 24/7. Here are the risks for retail investors",
+"TikTok's $300 million settlement reportedly used for Trump's DC makeover, NYT says",
+"Nvidia missed its filing deadline. Its next one falls on the day the Fed decides rates.",
+"What bitcoin’s worst two-day loss on record signals for the S&P 500’s next move",
+"Mercedes staff agree to work more without extra pay to keep German factories open",
+"Lilly’s newest weight-loss shot helped patients lose more weight than Zepbound",
+"Micron is ‘the canary in the AI coal mine,’ raising the stakes for next week’s earnings"
 ],
 "last_push": {
 "GOLD|0": "2026-12-06T15:30:32.471838+02:00",
@@ -999,6 +1007,13 @@
 "a": "GOLD",
 "net": 0,
 "h": "The dollar is breaking out ahead of the Fed and key inflation data. Should the stock market worry?",
+"pushed": false
+},
+{
+"t": "2026-12-07T14:57:20.986235+02:00",
+"a": "NASDAQ",
+"net": -1,
+"h": "Nvidia missed its filing deadline. Its next one falls on the day the Fed decides rates.",
 "pushed": false
 }
 ]
