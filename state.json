@@ -987,7 +987,17 @@
 "Kalshi traders caught holding ‘worthless’ Tesla-SpaceX merger tickets after deal talks fail",
 "Vance says Jensen Huang hearing shows Congress should strengthen export controls",
 "Two reasons CoreWeave and other neocloud stocks are falling on Monday",
-"Watch out: That letter warning you’re about to lose Medicare coverage may not be a scam"
+"Watch out: That letter warning you’re about to lose Medicare coverage may not be a scam",
+"Bitcoin is bottoming. Here's how Mike Khouw is playing it",
+"Bitcoin volatility surpasses FTX collapse turmoil",
+"New conditions, less frequent doses: Eli Lilly CEO tells CNBC how the drugmaker plans to build on rapid growth",
+"Eli Lilly makes its case for growth beyond obesity as cyclical fears hit AI stocks",
+"A growing share of retirees say they saved far too little — and rising costs are hitting hard",
+"Why Meta’s stock is bucking the tech sector’s weakness and charming investors",
+"My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
+"The Fed's looming interest rate increase is the easy part. What comes next will be harder",
+"Uncle Nearest whiskey founders charged in $250 million fraud",
+"Nvidia lawyer Tim Teter: ‘I don’t know what Jensen was thinking’"
 ],
 "last_push": {
 "GOLD|0": "2026-12-07T18:54:51.963957+02:00",
@@ -1038,6 +1048,13 @@
 "a": "NASDAQ",
 "net": -1,
 "h": "The Fed is likely to raise interest rates on Dec. 9 — here's what that means for borrowers",
+"pushed": false
+},
+{
+"t": "2026-12-07T22:49:33.765829+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
 "pushed": false
 }
 ]
