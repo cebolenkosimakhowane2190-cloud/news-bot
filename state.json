@@ -965,7 +965,16 @@
 "Our top 10 things to watch in the stock market Monday",
 "Blue Origin pulls in over $10 billion from Nvidia, OpenAI and others in bid to challenge SpaceX",
 "Use Warren Buffett’s powerful trick to explain complex ideas and project confidence, says expert",
-"We're cutting our position in this embattled stock by more than a third"
+"We're cutting our position in this embattled stock by more than a third",
+"BofA recommends selling AUD/NZD ahead of central bank meetings",
+"New York City Council to consider prediction market bills at Dec. 14 hearing",
+"Nvidia’s stock drops as 10-Q delay raises fresh questions for investors",
+"Moderate drinkers live longer than people who rarely drink, a new study shows. But it might have more to do with wealth than wine.",
+"Buy any dip following the Fed meeting: The market has already done the central bank’s job, analyst says",
+"DOJ investigates Alice Huang over potential foreign agent violations, CBS says",
+"Uncle Nearest whiskey founders charged in $250M fraud",
+"Michael Jordan donates $20 million to NBA Players Legacy Fund",
+"Will the U.S. government shut down this week? Here are the odds."
 ],
 "last_push": {
 "GOLD|0": "2026-12-07T16:24:28.889410+02:00",
@@ -975,7 +984,6 @@
 "NASDAQ|0": "2026-12-04T08:27:51.989400+02:00"
 },
 "sent_summaries": [
-"2026-11-27-18",
 "2026-11-28-7",
 "2026-11-28-18",
 "2026-11-29-7",
@@ -994,57 +1002,8 @@
 "2026-12-05-18",
 "2026-12-06-7",
 "2026-12-06-18",
-"2026-12-07-7"
+"2026-12-07-7",
+"2026-12-07-18"
 ],
-"digest": [
-{
-"t": "2026-12-07T12:05:08.573390+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "Treasury yields hold steady ahead of Fed decision and $119 billion in auctions",
-"pushed": false
-},
-{
-"t": "2026-12-07T12:50:10.840398+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "Sterling today: Pound edges up as dollar eases before Fed",
-"pushed": false
-},
-{
-"t": "2026-12-07T14:10:24.846231+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "The dollar is breaking out ahead of the Fed and key inflation data. Should the stock market worry?",
-"pushed": false
-},
-{
-"t": "2026-12-07T14:57:20.986235+02:00",
-"a": "NASDAQ",
-"net": -1,
-"h": "Nvidia missed its filing deadline. Its next one falls on the day the Fed decides rates.",
-"pushed": false
-},
-{
-"t": "2026-12-07T16:24:28.889410+02:00",
-"a": "GOLD",
-"net": -1,
-"h": "U.S. yields  steady after recent surge; braces for Fed and supply test",
-"pushed": true
-},
-{
-"t": "2026-12-07T16:24:28.889410+02:00",
-"a": "USDJPY",
-"net": 1,
-"h": "U.S. yields  steady after recent surge; braces for Fed and supply test",
-"pushed": false
-},
-{
-"t": "2026-12-07T16:24:28.889410+02:00",
-"a": "NASDAQ",
-"net": -1,
-"h": "U.S. yields  steady after recent surge; braces for Fed and supply test",
-"pushed": false
-}
-]
+"digest": []
 }
