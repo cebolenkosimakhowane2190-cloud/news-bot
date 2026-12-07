@@ -930,7 +930,17 @@
 "Wall Street is no longer going to sleep. What does that mean for global investors?",
 "TikTok's $300 million settlement reportedly used for Trump's D.C. makeover, NYT says",
 "Bitcoin rebounds past $48,000 as AI labs calm encryption panic, but choppy trading ahead",
-"‘Unfounded rumors’: Binance CEO dismisses imminent quantum risk as bitcoin rebounds"
+"‘Unfounded rumors’: Binance CEO dismisses imminent quantum risk as bitcoin rebounds",
+"Binance co-CEO dismisses imminent quantum risk, says bitcoin is ‘near the bottom’",
+"CIA chief says Putin unlikely to end Ukraine war this winter as Zelenskyy urges U.S. rethink",
+"Treasury yields hold steady ahead of Fed decision and $119 billion in auctions",
+"Halle Berry sells her longtime Hollywood Hills mansion for $10.5 million — in just 7 weeks",
+"Kanye West lists posh Calabasas condo for $2.75 million amid foreclosure lawsuit",
+"German yields largely steady ahead of central bank gauntlet",
+"My husband’s family cut us out of his grandmother’s will and ghosted us. Were we cheated?",
+"Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
+"Goldman Sachs says the next big AI winners won’t be tech stocks. Look at these sectors instead.",
+"Sterling today: Pound edges up as dollar eases before Fed"
 ],
 "last_push": {
 "GOLD|0": "2026-12-06T15:30:32.471838+02:00",
@@ -961,5 +971,20 @@
 "2026-12-06-18",
 "2026-12-07-7"
 ],
-"digest": []
+"digest": [
+{
+"t": "2026-12-07T12:05:08.573390+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "Treasury yields hold steady ahead of Fed decision and $119 billion in auctions",
+"pushed": false
+},
+{
+"t": "2026-12-07T12:50:10.840398+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "Sterling today: Pound edges up as dollar eases before Fed",
+"pushed": false
+}
+]
 }
