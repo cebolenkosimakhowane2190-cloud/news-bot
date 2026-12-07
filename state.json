@@ -940,7 +940,15 @@
 "My husband’s family cut us out of his grandmother’s will and ghosted us. Were we cheated?",
 "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
 "Goldman Sachs says the next big AI winners won’t be tech stocks. Look at these sectors instead.",
-"Sterling today: Pound edges up as dollar eases before Fed"
+"Sterling today: Pound edges up as dollar eases before Fed",
+"China tested space weapon that can intercept missiles from orbit in 'first ever,' top U.S. official says",
+"Asset managers have bet big on the dollar. The surprise jobs miss could upend the trade",
+"Dollar pauses off 21-Month peak ahead of central bank gauntlet",
+"Eli Lilly's next-generation obesity drug is first to beat Zepbound on weight loss in a direct late-stage trial",
+"SpaceX and Tesla terminate merger talks",
+"Plus-size clothing sales are falling as GLP-1 use grows: ‘This is a real turning point.’",
+"The dollar is breaking out ahead of the Fed and key inflation data. Should the stock market worry?",
+"Tesla’s stock slides as SpaceX merger talks are called off"
 ],
 "last_push": {
 "GOLD|0": "2026-12-06T15:30:32.471838+02:00",
@@ -984,6 +992,13 @@
 "a": "GOLD",
 "net": 0,
 "h": "Sterling today: Pound edges up as dollar eases before Fed",
+"pushed": false
+},
+{
+"t": "2026-12-07T14:10:24.846231+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "The dollar is breaking out ahead of the Fed and key inflation data. Should the stock market worry?",
 "pushed": false
 }
 ]
