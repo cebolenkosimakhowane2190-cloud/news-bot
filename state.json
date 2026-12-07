@@ -974,10 +974,16 @@
 "DOJ investigates Alice Huang over potential foreign agent violations, CBS says",
 "Uncle Nearest whiskey founders charged in $250M fraud",
 "Michael Jordan donates $20 million to NBA Players Legacy Fund",
-"Will the U.S. government shut down this week? Here are the odds."
+"Will the U.S. government shut down this week? Here are the odds.",
+"The Fed is likely to raise interest rates on Dec. 9 — here's what that means for borrowers",
+"We're booking big profits in our other cybersecurity stock",
+"Eli Lilly unveils early data for monthly obesity drug, targets quarterly dosing for multiple treatments",
+"What's working and not working in this market, and what we're doing about it",
+"My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+"How Apple’s stock earned the title of ‘super’ staple within your portfolio, according to an analyst"
 ],
 "last_push": {
-"GOLD|0": "2026-12-07T16:24:28.889410+02:00",
+"GOLD|0": "2026-12-07T18:54:51.963957+02:00",
 "GOLD|1": "2026-12-04T16:05:51.631362+02:00",
 "USDJPY|0": "2026-12-03T16:04:11.991544+02:00",
 "USDJPY|1": "2026-12-04T08:27:51.989400+02:00",
@@ -1005,5 +1011,27 @@
 "2026-12-07-7",
 "2026-12-07-18"
 ],
-"digest": []
+"digest": [
+{
+"t": "2026-12-07T18:54:51.963957+02:00",
+"a": "GOLD",
+"net": -1,
+"h": "The Fed is likely to raise interest rates on Dec. 9 — here's what that means for borrowers",
+"pushed": true
+},
+{
+"t": "2026-12-07T18:54:51.963957+02:00",
+"a": "USDJPY",
+"net": 1,
+"h": "The Fed is likely to raise interest rates on Dec. 9 — here's what that means for borrowers",
+"pushed": false
+},
+{
+"t": "2026-12-07T18:54:51.963957+02:00",
+"a": "NASDAQ",
+"net": -1,
+"h": "The Fed is likely to raise interest rates on Dec. 9 — here's what that means for borrowers",
+"pushed": false
+}
+]
 }
