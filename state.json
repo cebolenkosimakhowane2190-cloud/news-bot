@@ -1019,10 +1019,12 @@
 "Indian carrier SpiceJet's auditor quits, flights grounded as Iran war takes a toll",
 "Aussie dollar near 1-yr low after RBA hold; ANZ flags earlier easing risks",
 "Bitcoin slump is testing its 'Tinkerbell effect,' says Deutsche Bank. Here's what to watch",
-"U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began"
+"U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
+"Asian currencies mixed as dollar firms; Aussie near one-year low after RBA holds",
+"Treasury yields little changed ahead of Fed’s December meeting"
 ],
 "last_push": {
-"GOLD|0": "2026-12-07T18:54:51.963957+02:00",
+"GOLD|0": "2026-12-08T08:59:34.231599+02:00",
 "GOLD|1": "2026-12-04T16:05:51.631362+02:00",
 "USDJPY|0": "2026-12-03T16:04:11.991544+02:00",
 "USDJPY|1": "2026-12-04T08:27:51.989400+02:00",
@@ -1050,5 +1052,27 @@
 "2026-12-07-18",
 "2026-12-08-7"
 ],
-"digest": []
+"digest": [
+{
+"t": "2026-12-08T08:59:34.231599+02:00",
+"a": "GOLD",
+"net": -1,
+"h": "Asian currencies mixed as dollar firms; Aussie near one-year low after RBA holds",
+"pushed": true
+},
+{
+"t": "2026-12-08T08:59:34.231599+02:00",
+"a": "USDJPY",
+"net": 1,
+"h": "Asian currencies mixed as dollar firms; Aussie near one-year low after RBA holds",
+"pushed": false
+},
+{
+"t": "2026-12-08T09:19:35.768151+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "Treasury yields little changed ahead of Fed’s December meeting",
+"pushed": false
+}
+]
 }
