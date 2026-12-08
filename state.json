@@ -1089,7 +1089,12 @@
 "Anthropic restricts Claude AI models from being used to break cryptography",
 "The right — and wrong — reasons to buy value stocks in 2027",
 "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-"This alternative S&P 500 approach has beaten the market as the tech sector has struggled"
+"This alternative S&P 500 approach has beaten the market as the tech sector has struggled",
+"NYC pied-à-terre tax: The biggest bills and taxpayers",
+"DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
+"4 reasons why inflation may have peaked",
+"Congressional Republicans race to pass stock trading ban before Democrats take power",
+"4 reasons inflation may have peaked"
 ],
 "last_push": {
 "GOLD|0": "2026-12-08T19:08:08.491992+02:00",
@@ -1140,6 +1145,20 @@
 "a": "NASDAQ",
 "net": -1,
 "h": "‘Take your 5%’: Why the market may keep moving into bonds through the Fed's next rate hike",
+"pushed": false
+},
+{
+"t": "2026-12-08T21:08:42.470038+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "4 reasons why inflation may have peaked",
+"pushed": false
+},
+{
+"t": "2026-12-08T21:33:44.506601+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "4 reasons inflation may have peaked",
 "pushed": false
 }
 ]
