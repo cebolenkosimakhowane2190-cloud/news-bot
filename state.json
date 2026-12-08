@@ -1041,10 +1041,22 @@
 "Fed survey: After a December hike, inflation worries point to another one by spring",
 "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
 "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
-"Tesla shed $168 billion in market value as SpaceX talks ended. Value stocks are on pace to beat growth by a record margin."
+"Tesla shed $168 billion in market value as SpaceX talks ended. Value stocks are on pace to beat growth by a record margin.",
+"Tech stocks are a ‘screaming buy’ right now, says a top Morgan Stanley fund manager. Here’s why.",
+"Amazon’s stock could surge more than 40% as heavy AI spending pays off, analyst says",
+"My adviser wants me to sell my mutual funds before year-end and start tax-loss harvesting. Is that wise?",
+"Nvidia’s Jensen Huang will be back in the hot seat on Thursday — this time, in a classified setting",
+"The U.S. just took a historic step toward greater energy security — but it’s not enough to beat Russia and China",
+"Elon Musk’s Tesla-SpaceX merger is dead. A resurrection isn’t off the table.",
+"‘McMansion’ maker’s surprise earnings miss signals even million-dollar home buyers are pulling back",
+"Nvidia’s stock is ‘a political target,’ claims analyst — and it’s given back nearly all the gains since Huang’s return",
+"U.S. yields edge higher ahead of auction and Fed decision",
+"Santoli: S&P 500 heads for just an average return year after Nvidia, Tesla and bitcoin turmoil",
+"Peterson: Why this could be the last boring Fed meeting",
+"Why one CEO argues that this real estate sector is 'almost immune to the economic cycle'"
 ],
 "last_push": {
-"GOLD|0": "2026-12-08T08:59:34.231599+02:00",
+"GOLD|0": "2026-12-08T15:40:49.154746+02:00",
 "GOLD|1": "2026-12-04T16:05:51.631362+02:00",
 "USDJPY|0": "2026-12-03T16:04:11.991544+02:00",
 "USDJPY|1": "2026-12-04T08:27:51.989400+02:00",
@@ -1134,6 +1146,34 @@
 "a": "NASDAQ",
 "net": 1,
 "h": "Tesla shed $168 billion in market value as SpaceX talks ended. Value stocks are on pace to beat growth by a record margin.",
+"pushed": false
+},
+{
+"t": "2026-12-08T15:40:49.154746+02:00",
+"a": "GOLD",
+"net": -1,
+"h": "U.S. yields edge higher ahead of auction and Fed decision",
+"pushed": true
+},
+{
+"t": "2026-12-08T15:40:49.154746+02:00",
+"a": "USDJPY",
+"net": 1,
+"h": "U.S. yields edge higher ahead of auction and Fed decision",
+"pushed": false
+},
+{
+"t": "2026-12-08T15:40:49.154746+02:00",
+"a": "NASDAQ",
+"net": -1,
+"h": "U.S. yields edge higher ahead of auction and Fed decision",
+"pushed": false
+},
+{
+"t": "2026-12-08T15:45:49.444036+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "Peterson: Why this could be the last boring Fed meeting",
 "pushed": false
 }
 ]
