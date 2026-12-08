@@ -1036,7 +1036,12 @@
 "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
 "The U.S. government has aggressively sought rare earths for AI and defense. It’s reportedly now seeking copper.",
 "2026 farm bill deal would delay SNAP cost shift, allow year-round E15",
-"Sterling today: Pound steady as dollar braces for Fed decision"
+"Sterling today: Pound steady as dollar braces for Fed decision",
+"My brother stole $550,000 from my mother when she was dying in her hospital bed. Don’t let this happen to you.",
+"Fed survey: After a December hike, inflation worries point to another one by spring",
+"Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+"My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
+"Tesla shed $168 billion in market value as SpaceX talks ended. Value stocks are on pace to beat growth by a record margin."
 ],
 "last_push": {
 "GOLD|0": "2026-12-08T08:59:34.231599+02:00",
@@ -1115,6 +1120,20 @@
 "a": "GOLD",
 "net": 0,
 "h": "Sterling today: Pound steady as dollar braces for Fed decision",
+"pushed": false
+},
+{
+"t": "2026-12-08T14:04:42.692195+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "Fed survey: After a December hike, inflation worries point to another one by spring",
+"pushed": false
+},
+{
+"t": "2026-12-08T14:29:44.044223+02:00",
+"a": "NASDAQ",
+"net": 1,
+"h": "Tesla shed $168 billion in market value as SpaceX talks ended. Value stocks are on pace to beat growth by a record margin.",
 "pushed": false
 }
 ]
