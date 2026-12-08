@@ -1104,7 +1104,13 @@
 "Young people are ‘hobbymaxxing.’ Financial planners share how much to spend on a new hobby",
 "How to stop money anxiety from ruining your holidays — without ignoring your finances",
 "Nvidia's credit rating could be next casualty of Jensen Huang scandal",
-"Aside from tech, U.S. stocks are actually holding up this quarter"
+"Aside from tech, U.S. stocks are actually holding up this quarter",
+"Congress scrambles to avoid government shutdown looming days away",
+"Lululemon says it will exit footwear category, reports declining sales",
+"Has inflation peaked? This bond giant says yes.",
+"Lululemon has gotten off to a tough start this holiday season",
+"Investors are anxious ahead of the Federal Reserve’s interest-rate decision. These charts show why.",
+"Strip out Nvidia and struggling tech stocks, and the S&P 500 actually looks fine this quarter"
 ],
 "last_push": {
 "GOLD|0": "2026-12-08T19:08:08.491992+02:00",
@@ -1169,6 +1175,20 @@
 "a": "GOLD",
 "net": 0,
 "h": "4 reasons inflation may have peaked",
+"pushed": false
+},
+{
+"t": "2026-12-09T00:00:46.347019+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "Has inflation peaked? This bond giant says yes.",
+"pushed": false
+},
+{
+"t": "2026-12-09T00:10:46.947857+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "Investors are anxious ahead of the Federal Reserve’s interest-rate decision. These charts show why.",
 "pushed": false
 }
 ]
