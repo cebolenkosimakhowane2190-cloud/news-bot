@@ -1069,7 +1069,13 @@
 "Trafigura to pay $8 billion to 1,400 traders, executives on Iran war windfall",
 "It feels like December 2018 in the stock market ahead of the Fed decision — and investors should be worried",
 "How automating retirement savings can help you stay on track: It's like a 'cheat code,' says CFP",
-"We're taking more profits in one of the market's biggest winners this year"
+"We're taking more profits in one of the market's biggest winners this year",
+"Amazon testing four-legged delivery robots in Austin",
+"‘AI is veering off course,’ Microsoft executive says. Why this warning is different.",
+"I’m 70, on Social Security and working, but it isn’t enough. What now?",
+"Buy and hold stocks for 10 years in the age of AI? OpenAI’s Sam Altman says he’d think twice.",
+"Bessent says 'Iran is in a depression' as U.S. ratchets up economic pressure",
+"Micron is gearing up for a historic stock-buyback push, ‘but nobody believes it,’ analyst says"
 ],
 "last_push": {
 "GOLD|0": "2026-12-08T15:40:49.154746+02:00",
@@ -1079,7 +1085,6 @@
 "NASDAQ|0": "2026-12-04T08:27:51.989400+02:00"
 },
 "sent_summaries": [
-"2026-11-28-18",
 "2026-11-29-7",
 "2026-11-29-18",
 "2026-11-30-7",
@@ -1098,106 +1103,8 @@
 "2026-12-06-18",
 "2026-12-07-7",
 "2026-12-07-18",
-"2026-12-08-7"
+"2026-12-08-7",
+"2026-12-08-18"
 ],
-"digest": [
-{
-"t": "2026-12-08T08:59:34.231599+02:00",
-"a": "GOLD",
-"net": -1,
-"h": "Asian currencies mixed as dollar firms; Aussie near one-year low after RBA holds",
-"pushed": true
-},
-{
-"t": "2026-12-08T08:59:34.231599+02:00",
-"a": "USDJPY",
-"net": 1,
-"h": "Asian currencies mixed as dollar firms; Aussie near one-year low after RBA holds",
-"pushed": false
-},
-{
-"t": "2026-12-08T09:19:35.768151+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "Treasury yields little changed ahead of Fed’s December meeting",
-"pushed": false
-},
-{
-"t": "2026-12-08T11:58:34.500666+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "Global bonds rally as RBA pause and tech jitters fuel bids ahead of Fed",
-"pushed": false
-},
-{
-"t": "2026-12-08T12:18:36.035794+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
-"pushed": false
-},
-{
-"t": "2026-12-08T12:38:38.139113+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "Dollar clings near 21-month peak ahead of Fed; Aussie hovers near 1-year low",
-"pushed": false
-},
-{
-"t": "2026-12-08T13:41:22.059465+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "Sterling today: Pound steady as dollar braces for Fed decision",
-"pushed": false
-},
-{
-"t": "2026-12-08T14:04:42.692195+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "Fed survey: After a December hike, inflation worries point to another one by spring",
-"pushed": false
-},
-{
-"t": "2026-12-08T14:29:44.044223+02:00",
-"a": "NASDAQ",
-"net": 1,
-"h": "Tesla shed $168 billion in market value as SpaceX talks ended. Value stocks are on pace to beat growth by a record margin.",
-"pushed": false
-},
-{
-"t": "2026-12-08T15:40:49.154746+02:00",
-"a": "GOLD",
-"net": -1,
-"h": "U.S. yields edge higher ahead of auction and Fed decision",
-"pushed": true
-},
-{
-"t": "2026-12-08T15:40:49.154746+02:00",
-"a": "USDJPY",
-"net": 1,
-"h": "U.S. yields edge higher ahead of auction and Fed decision",
-"pushed": false
-},
-{
-"t": "2026-12-08T15:40:49.154746+02:00",
-"a": "NASDAQ",
-"net": -1,
-"h": "U.S. yields edge higher ahead of auction and Fed decision",
-"pushed": false
-},
-{
-"t": "2026-12-08T15:45:49.444036+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "Peterson: Why this could be the last boring Fed meeting",
-"pushed": false
-},
-{
-"t": "2026-12-08T17:19:05.892472+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "It feels like December 2018 in the stock market ahead of the Fed decision — and investors should be worried",
-"pushed": false
-}
-]
+"digest": []
 }
