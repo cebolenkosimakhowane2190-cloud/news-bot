@@ -1075,10 +1075,18 @@
 "I’m 70, on Social Security and working, but it isn’t enough. What now?",
 "Buy and hold stocks for 10 years in the age of AI? OpenAI’s Sam Altman says he’d think twice.",
 "Bessent says 'Iran is in a depression' as U.S. ratchets up economic pressure",
-"Micron is gearing up for a historic stock-buyback push, ‘but nobody believes it,’ analyst says"
+"Micron is gearing up for a historic stock-buyback push, ‘but nobody believes it,’ analyst says",
+"Chinese CEO charged in conspiracy to divert Nvidia tech to China",
+"Jim Cramer's advice on AMD shares — plus, J&J offers upbeat targets at investor day",
+"‘Take your 5%’: Why the market may keep moving into bonds through the Fed's next rate hike",
+"Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+"I want to rage quit my job and live off my 401(k). Is this a bad idea?",
+"Charter’s stock is leading S&P 500 gainers, and Comcast’s isn’t far behind. Here’s why.",
+"Why the risks for a government shutdown this week are rising in Washington",
+"I want to rage quit my job and live off my 401(k). Is this a bad idea at age 30?"
 ],
 "last_push": {
-"GOLD|0": "2026-12-08T15:40:49.154746+02:00",
+"GOLD|0": "2026-12-08T19:08:08.491992+02:00",
 "GOLD|1": "2026-12-04T16:05:51.631362+02:00",
 "USDJPY|0": "2026-12-03T16:04:11.991544+02:00",
 "USDJPY|1": "2026-12-04T08:27:51.989400+02:00",
@@ -1106,5 +1114,27 @@
 "2026-12-08-7",
 "2026-12-08-18"
 ],
-"digest": []
+"digest": [
+{
+"t": "2026-12-08T19:08:08.491992+02:00",
+"a": "GOLD",
+"net": -1,
+"h": "‘Take your 5%’: Why the market may keep moving into bonds through the Fed's next rate hike",
+"pushed": true
+},
+{
+"t": "2026-12-08T19:08:08.491992+02:00",
+"a": "USDJPY",
+"net": 1,
+"h": "‘Take your 5%’: Why the market may keep moving into bonds through the Fed's next rate hike",
+"pushed": false
+},
+{
+"t": "2026-12-08T19:08:08.491992+02:00",
+"a": "NASDAQ",
+"net": -1,
+"h": "‘Take your 5%’: Why the market may keep moving into bonds through the Fed's next rate hike",
+"pushed": false
+}
+]
 }
