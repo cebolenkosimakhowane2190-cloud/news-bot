@@ -1031,7 +1031,12 @@
 "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
 "The world’s hottest stock market has lost nearly half its value. Now JPMorgan is finally cutting its target",
 "Tesla under pressure to find new growth driver as SpaceX merger talks hit wall",
-"Dollar clings near 21-month peak ahead of Fed; Aussie hovers near 1-year low"
+"Dollar clings near 21-month peak ahead of Fed; Aussie hovers near 1-year low",
+"Citi sees USD/JPY intervention likely below 164 level",
+"Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
+"The U.S. government has aggressively sought rare earths for AI and defense. It’s reportedly now seeking copper.",
+"2026 farm bill deal would delay SNAP cost shift, allow year-round E15",
+"Sterling today: Pound steady as dollar braces for Fed decision"
 ],
 "last_push": {
 "GOLD|0": "2026-12-08T08:59:34.231599+02:00",
@@ -1103,6 +1108,13 @@
 "a": "GOLD",
 "net": 0,
 "h": "Dollar clings near 21-month peak ahead of Fed; Aussie hovers near 1-year low",
+"pushed": false
+},
+{
+"t": "2026-12-08T13:41:22.059465+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "Sterling today: Pound steady as dollar braces for Fed decision",
 "pushed": false
 }
 ]
