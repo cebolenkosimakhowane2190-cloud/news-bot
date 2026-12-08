@@ -1013,7 +1013,11 @@
 "China’s November imports grow at fastest pace in over five years, outpacing exports for second month",
 "Australia charges man over alleged China foreign interference",
 "Australia keeps rates at 18-year high in December, pausing hikes as growth slows",
-"Australia charges man who allegedly hired private investigator to spy for China"
+"Australia charges man who allegedly hired private investigator to spy for China",
+"China’s November import growth hit five-year high, outpacing exports for second month",
+"Asian currencies mixed as dollar firms; RBA holds, won rally reverses",
+"Indian carrier SpiceJet's auditor quits, flights grounded as Iran war takes a toll",
+"Aussie dollar near 1-yr low after RBA hold; ANZ flags earlier easing risks"
 ],
 "last_push": {
 "GOLD|0": "2026-12-07T18:54:51.963957+02:00",
@@ -1023,7 +1027,6 @@
 "NASDAQ|0": "2026-12-04T08:27:51.989400+02:00"
 },
 "sent_summaries": [
-"2026-11-28-7",
 "2026-11-28-18",
 "2026-11-29-7",
 "2026-11-29-18",
@@ -1042,36 +1045,8 @@
 "2026-12-06-7",
 "2026-12-06-18",
 "2026-12-07-7",
-"2026-12-07-18"
+"2026-12-07-18",
+"2026-12-08-7"
 ],
-"digest": [
-{
-"t": "2026-12-07T18:54:51.963957+02:00",
-"a": "GOLD",
-"net": -1,
-"h": "The Fed is likely to raise interest rates on Dec. 9 — here's what that means for borrowers",
-"pushed": true
-},
-{
-"t": "2026-12-07T18:54:51.963957+02:00",
-"a": "USDJPY",
-"net": 1,
-"h": "The Fed is likely to raise interest rates on Dec. 9 — here's what that means for borrowers",
-"pushed": false
-},
-{
-"t": "2026-12-07T18:54:51.963957+02:00",
-"a": "NASDAQ",
-"net": -1,
-"h": "The Fed is likely to raise interest rates on Dec. 9 — here's what that means for borrowers",
-"pushed": false
-},
-{
-"t": "2026-12-07T22:49:33.765829+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
-"pushed": false
-}
-]
+"digest": []
 }
