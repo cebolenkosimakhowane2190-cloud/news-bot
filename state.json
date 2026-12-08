@@ -1023,7 +1023,15 @@
 "Asian currencies mixed as dollar firms; Aussie near one-year low after RBA holds",
 "Treasury yields little changed ahead of Fed’s December meeting",
 "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran",
-"Nvidia is scrambling to beat an SEC filing deadline. History says late filers see their stocks struggle."
+"Nvidia is scrambling to beat an SEC filing deadline. History says late filers see their stocks struggle.",
+"Trump threatens to pull overseas troops, cut Ukraine aid if government shuts down",
+"Global bonds rally as RBA pause and tech jitters fuel bids ahead of Fed",
+"The real reason ‘Sister, Sister’ star Tamera Mowry-Housley is building her dream farm in Napa Valley",
+"Joe Jonas has sold his luxury condo in Brooklyn’s Olympia Dumbo tower for $6.5 million",
+"Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
+"The world’s hottest stock market has lost nearly half its value. Now JPMorgan is finally cutting its target",
+"Tesla under pressure to find new growth driver as SpaceX merger talks hit wall",
+"Dollar clings near 21-month peak ahead of Fed; Aussie hovers near 1-year low"
 ],
 "last_push": {
 "GOLD|0": "2026-12-08T08:59:34.231599+02:00",
@@ -1074,6 +1082,27 @@
 "a": "GOLD",
 "net": 0,
 "h": "Treasury yields little changed ahead of Fed’s December meeting",
+"pushed": false
+},
+{
+"t": "2026-12-08T11:58:34.500666+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "Global bonds rally as RBA pause and tech jitters fuel bids ahead of Fed",
+"pushed": false
+},
+{
+"t": "2026-12-08T12:18:36.035794+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
+"pushed": false
+},
+{
+"t": "2026-12-08T12:38:38.139113+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "Dollar clings near 21-month peak ahead of Fed; Aussie hovers near 1-year low",
 "pushed": false
 }
 ]
