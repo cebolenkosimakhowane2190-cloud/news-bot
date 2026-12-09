@@ -1122,7 +1122,11 @@
 "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
 "China consumer inflation slows to four-month low in November as energy price boost loses steam",
 "Trump aide Natalie Harp emailed Fed board members demand for interest-rate cuts",
-"Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts"
+"Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
+"Megaspeed executives reportedly linked to China spy agency as U.S. brings chip-diversion charges",
+"China's inflation boost is losing steam as economists warn of return to producer deflation next year",
+"Asian currencies hold steady; kiwi gains after RBNZ hike",
+"How to stop money anxiety from ruining your holidays"
 ],
 "last_push": {
 "GOLD|0": "2026-12-08T19:08:08.491992+02:00",
@@ -1264,6 +1268,13 @@
 "a": "NASDAQ",
 "net": 1,
 "h": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
+"pushed": false
+},
+{
+"t": "2026-12-09T05:52:14.716612+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "China's inflation boost is losing steam as economists warn of return to producer deflation next year",
 "pushed": false
 }
 ]
