@@ -1148,11 +1148,25 @@
 "Nvidia’s delayed 10-Q is due today. Here’s what’s at stake.",
 "Dollar clings near 21-month peak before Fed reckoning; hawkish RBNZ lifts kiwi",
 "The AI industry’s era of ‘tremendous self-policing’ is over",
-"Weekly mortgage demand stalls ahead of Fed interest rate decision"
+"Weekly mortgage demand stalls ahead of Fed interest rate decision",
+"Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
+"CNBC to launch new digital subscriptions and AI-powered investing tools on Jan. 11",
+"Why this investment could be a 'safe harbor'",
+"Options traders see historic earnings move for this Nvidia-linked giant",
+"Wealthy households are being targeted by AI-driven cyberattacks. Many lack basic protections",
+"French biotech Inventiva stock falls 86% after liver disease trial setback",
+"Washington needs to restrict imports of Chinese tech products — to help American companies succeed",
+"Microsoft security chief says frontier AI labs won’t win the cybersecurity battle",
+"The surprise loser of the Nvidia scandal could be Europe’s most valuable company",
+"Why the Dow and S&P 500 are on ‘death cross’ watch on Fed decision day",
+"'Machine speed’ defense: FBI warns hackers can strike in under three hours as AI",
+"'Machine-speed’ defense: FBI warns hackers can strike in under three hours as AI speeds up attacks",
+"This biotech’s stock is rallying as rival delays clinical-trial results for liver-disease drug",
+"Pet owners are delaying vet visits and downsizing prescriptions because of inflation, Petco says"
 ],
 "last_push": {
 "GOLD|0": "2026-12-09T13:34:12.315614+02:00",
-"GOLD|1": "2026-12-09T11:57:23.984053+02:00",
+"GOLD|1": "2026-12-09T15:17:08.702330+02:00",
 "USDJPY|0": "2026-12-03T16:04:11.991544+02:00",
 "USDJPY|1": "2026-12-04T08:27:51.989400+02:00",
 "NASDAQ|0": "2026-12-04T08:27:51.989400+02:00"
@@ -1255,6 +1269,41 @@
 "a": "GOLD",
 "net": 0,
 "h": "Weekly mortgage demand stalls ahead of Fed interest rate decision",
+"pushed": false
+},
+{
+"t": "2026-12-09T15:17:08.702330+02:00",
+"a": "GOLD",
+"net": 1,
+"h": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
+"pushed": true
+},
+{
+"t": "2026-12-09T15:17:08.702330+02:00",
+"a": "USDJPY",
+"net": -1,
+"h": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
+"pushed": false
+},
+{
+"t": "2026-12-09T15:17:08.702330+02:00",
+"a": "NASDAQ",
+"net": 1,
+"h": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
+"pushed": false
+},
+{
+"t": "2026-12-09T15:17:08.744312+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "Why the Dow and S&P 500 are on ‘death cross’ watch on Fed decision day",
+"pushed": false
+},
+{
+"t": "2026-12-09T15:47:21.459122+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "Pet owners are delaying vet visits and downsizing prescriptions because of inflation, Petco says",
 "pushed": false
 }
 ]
