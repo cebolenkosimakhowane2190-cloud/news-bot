@@ -1168,17 +1168,28 @@
 "Iran orders nationwide shutdown amid flu surge and fuel shortages",
 "Southwest Airlines to build largest airport lounge in the U.S. in Denver",
 "Rivian releasing new hands-free, point-to-point driving system to better compete against Tesla",
-"Baseball super-agent Scott Boras: the biggest teams deserve the best players"
+"Baseball super-agent Scott Boras: the biggest teams deserve the best players",
+"Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000",
+"Some students still can’t apply for college financial aid after a cybersecurity incident",
+"What's behind Wednesday's chip rally — plus, a bad stock, good company debate",
+"These inflation numbers will be key to the Fed’s interest-rate hikes in 2027. Here’s what to know.",
+"AI agents are now communicating with each other in a language humans don’t understand, Microsoft executive warns",
+"The affordability crisis is barreling down on retirees. Here’s what might help.",
+"U.S. Treasury yields hover near one-week lows ahead of Fed decision",
+"Broadcom set to report earnings as Wall Street grows more skeptical of AI buildout",
+"Planning to pay off debt and save more in 2027? Why Wednesday’s Fed decision is critical for your financial resolutions.",
+"Oracle’s stock sentiment is ‘near max negative.’ But that could be a good thing for the bulls, analysts say.",
+"PepsiCo shakes up U.S. leadership, halts supply chain changes amid turnaround",
+"Over 65? You have 2 years left to convert to a Roth with this tax break."
 ],
 "last_push": {
-"GOLD|0": "2026-12-09T13:34:12.315614+02:00",
+"GOLD|0": "2026-12-09T19:04:54.028010+02:00",
 "GOLD|1": "2026-12-09T15:17:08.702330+02:00",
 "USDJPY|0": "2026-12-03T16:04:11.991544+02:00",
 "USDJPY|1": "2026-12-04T08:27:51.989400+02:00",
 "NASDAQ|0": "2026-12-04T08:27:51.989400+02:00"
 },
 "sent_summaries": [
-"2026-11-29-18",
 "2026-11-30-7",
 "2026-11-30-18",
 "2026-12-01-7",
@@ -1197,119 +1208,15 @@
 "2026-12-07-18",
 "2026-12-08-7",
 "2026-12-08-18",
-"2026-12-09-7"
+"2026-12-09-7",
+"2026-12-09-18"
 ],
 "digest": [
 {
-"t": "2026-12-09T09:07:26.344866+02:00",
-"a": "USDJPY",
-"net": 1,
-"h": "Asian currencies mixed as kiwi extends gains after RBNZ hike; yen weakens",
-"pushed": false
-},
-{
-"t": "2026-12-09T11:32:22.604223+02:00",
+"t": "2026-12-09T19:29:55.995868+02:00",
 "a": "GOLD",
 "net": 0,
-"h": "Trump reportedly emailed Fed board members — but there’s still one line he hasn’t crossed",
-"pushed": false
-},
-{
-"t": "2026-12-09T11:42:23.204850+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "Euro yields hold near 4-month lows ahead of Fed rate call",
-"pushed": false
-},
-{
-"t": "2026-12-09T11:57:23.984053+02:00",
-"a": "GOLD",
-"net": 1,
-"h": "Treasury yields edge lower ahead of the Federal Reserve's interest rate decision",
-"pushed": true
-},
-{
-"t": "2026-12-09T11:57:23.984053+02:00",
-"a": "USDJPY",
-"net": -1,
-"h": "Treasury yields edge lower ahead of the Federal Reserve's interest rate decision",
-"pushed": false
-},
-{
-"t": "2026-12-09T11:57:23.984053+02:00",
-"a": "NASDAQ",
-"net": 1,
-"h": "Treasury yields edge lower ahead of the Federal Reserve's interest rate decision",
-"pushed": false
-},
-{
-"t": "2026-12-09T12:07:24.725457+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "Jim Cramer says higher interest rates won’t fix America’s inflation problem. Here’s why",
-"pushed": false
-},
-{
-"t": "2026-12-09T13:34:12.315614+02:00",
-"a": "GOLD",
-"net": -1,
-"h": "Dollar clings near 21-month peak before Fed reckoning; hawkish RBNZ lifts kiwi",
-"pushed": true
-},
-{
-"t": "2026-12-09T13:34:12.315614+02:00",
-"a": "USDJPY",
-"net": 1,
-"h": "Dollar clings near 21-month peak before Fed reckoning; hawkish RBNZ lifts kiwi",
-"pushed": false
-},
-{
-"t": "2026-12-09T13:34:12.315614+02:00",
-"a": "NASDAQ",
-"net": -1,
-"h": "Dollar clings near 21-month peak before Fed reckoning; hawkish RBNZ lifts kiwi",
-"pushed": false
-},
-{
-"t": "2026-12-09T14:04:13.610169+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "Weekly mortgage demand stalls ahead of Fed interest rate decision",
-"pushed": false
-},
-{
-"t": "2026-12-09T15:17:08.702330+02:00",
-"a": "GOLD",
-"net": 1,
-"h": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
-"pushed": true
-},
-{
-"t": "2026-12-09T15:17:08.702330+02:00",
-"a": "USDJPY",
-"net": -1,
-"h": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
-"pushed": false
-},
-{
-"t": "2026-12-09T15:17:08.702330+02:00",
-"a": "NASDAQ",
-"net": 1,
-"h": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
-"pushed": false
-},
-{
-"t": "2026-12-09T15:17:08.744312+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "Why the Dow and S&P 500 are on ‘death cross’ watch on Fed decision day",
-"pushed": false
-},
-{
-"t": "2026-12-09T15:47:21.459122+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "Pet owners are delaying vet visits and downsizing prescriptions because of inflation, Petco says",
+"h": "Planning to pay off debt and save more in 2027? Why Wednesday’s Fed decision is critical for your financial resolutions.",
 "pushed": false
 }
 ]
