@@ -1195,7 +1195,16 @@
 "Federal hemp ban puts THC drinks, brewers and farmers in limbo",
 "Costco has it mojo back. These two metrics will be key to the stock's next move",
 "U.S. dollar jumps after Fed hikes key interest rate",
-"Options Action live trading: Fed, Nvidia 10-Q, Broadcom earnings"
+"Options Action live trading: Fed, Nvidia 10-Q, Broadcom earnings",
+"Rubio warns Venezuela opposition against cancelling U.S. oil deals",
+"Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies",
+"Planning to pay off debt and save more in 2027? What more Fed rate hikes mean for your financial resolutions.",
+"OpenAI announces ChatGPT interventions to limit potentially harmful situations",
+"The Fed comes out more hawkish — plus, we're making 2 price target hikes",
+"Canadian car trips to U.S. in 2026 remain far below pre-Trump period, Democrats say",
+"Short-term U.S. Treasury yields turn higher as Fed signals more rate hikes in 2027",
+"Micron’s stock is bouncing back from a bruising selloff",
+"COVID cases are rising — with a new variant that’s ‘primed to infect more people’"
 ],
 "last_push": {
 "GOLD|0": "2026-12-09T21:07:06.568675+02:00",
@@ -1274,6 +1283,69 @@
 "a": "GOLD",
 "net": 0,
 "h": "Options Action live trading: Fed, Nvidia 10-Q, Broadcom earnings",
+"pushed": false
+},
+{
+"t": "2026-12-09T22:05:03.311721+02:00",
+"a": "GOLD",
+"net": -1,
+"h": "Planning to pay off debt and save more in 2027? What more Fed rate hikes mean for your financial resolutions.",
+"pushed": false
+},
+{
+"t": "2026-12-09T22:05:03.311721+02:00",
+"a": "USDJPY",
+"net": 1,
+"h": "Planning to pay off debt and save more in 2027? What more Fed rate hikes mean for your financial resolutions.",
+"pushed": false
+},
+{
+"t": "2026-12-09T22:05:03.311721+02:00",
+"a": "NASDAQ",
+"net": -1,
+"h": "Planning to pay off debt and save more in 2027? What more Fed rate hikes mean for your financial resolutions.",
+"pushed": false
+},
+{
+"t": "2026-12-09T22:10:03.648540+02:00",
+"a": "GOLD",
+"net": -1,
+"h": "The Fed comes out more hawkish — plus, we're making 2 price target hikes",
+"pushed": false
+},
+{
+"t": "2026-12-09T22:10:03.648540+02:00",
+"a": "USDJPY",
+"net": 1,
+"h": "The Fed comes out more hawkish — plus, we're making 2 price target hikes",
+"pushed": false
+},
+{
+"t": "2026-12-09T22:10:03.648540+02:00",
+"a": "NASDAQ",
+"net": -1,
+"h": "The Fed comes out more hawkish — plus, we're making 2 price target hikes",
+"pushed": false
+},
+{
+"t": "2026-12-09T22:25:05.845911+02:00",
+"a": "GOLD",
+"net": -2,
+"h": "Short-term U.S. Treasury yields turn higher as Fed signals more rate hikes in 2027",
+"pushed": false
+},
+{
+"t": "2026-12-09T22:25:05.845911+02:00",
+"a": "USDJPY",
+"net": 2,
+"h": "Short-term U.S. Treasury yields turn higher as Fed signals more rate hikes in 2027",
+"pushed": false
+},
+{
+"t": "2026-12-09T22:25:05.845911+02:00",
+"a": "NASDAQ",
+"net": -2,
+"h": "Short-term U.S. Treasury yields turn higher as Fed signals more rate hikes in 2027",
 "pushed": false
 }
 ]
