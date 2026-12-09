@@ -1115,7 +1115,11 @@
 "Samsung to acquire Modexus Solutions for $14.5 billion in AI cooling push",
 "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave",
 "Lululemon is staring down yet another reset: ‘Our beloved icons became stale’",
-"Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business"
+"Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
+"Trump demands lowest rates ‘of any Country’ ahead of Fed rate verdict",
+"Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
+"ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing",
+"Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict"
 ],
 "last_push": {
 "GOLD|0": "2026-12-08T19:08:08.491992+02:00",
@@ -1194,6 +1198,20 @@
 "a": "GOLD",
 "net": 0,
 "h": "Investors are anxious ahead of the Federal Reserve’s interest-rate decision. These charts show why.",
+"pushed": false
+},
+{
+"t": "2026-12-09T03:08:48.883395+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "Trump demands lowest rates ‘of any Country’ ahead of Fed rate verdict",
+"pushed": false
+},
+{
+"t": "2026-12-09T03:28:51.824295+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
 "pushed": false
 }
 ]
