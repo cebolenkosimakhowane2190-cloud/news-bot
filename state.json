@@ -1221,7 +1221,18 @@
 "Adobe’s stock falls as weak outlook adds to the software sector’s gloom",
 "Nvidia says SEC, DOJ, Commerce, multiple states investigating matters related to Megaspeed and others",
 "Why stocks staged a late comeback, even after the Fed warned of more rate hikes",
-"Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q"
+"Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
+"Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
+"Congressional stock trading bans with GOP support up for House votes",
+"Principal outage: What to know as some customers can't access funds",
+"Jensen Huang’s Nvidia pay is now just $1 — while his fellow executives get big bonuses if they stay on",
+"Microsoft’s stock just had its worst day since June. Here’s why.",
+"The Fed just raised rates for the second time in four months. Why it may take 3 more hikes to tame inflation.",
+"Your boss is buying lunch. Is it rude to order a $54 lobster salad?",
+"Why 23/5 trading won’t kill the stock market’s most profitable day-trading strategy",
+"Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
+"House advances bill to curb congressional stock trading, with few legislative days left",
+"Coinbase CFO plays down encryption scare, says most of its stored bitcoins are already ‘postquantum resilient’"
 ],
 "last_push": {
 "GOLD|0": "2026-12-09T21:07:06.568675+02:00",
@@ -1454,6 +1465,13 @@
 "a": "NASDAQ",
 "net": -1,
 "h": "Why stocks staged a late comeback, even after the Fed warned of more rate hikes",
+"pushed": false
+},
+{
+"t": "2026-12-10T00:58:30.071914+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "The Fed just raised rates for the second time in four months. Why it may take 3 more hikes to tame inflation.",
 "pushed": false
 }
 ]
