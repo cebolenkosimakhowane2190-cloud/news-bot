@@ -1180,10 +1180,25 @@
 "Planning to pay off debt and save more in 2027? Why Wednesday’s Fed decision is critical for your financial resolutions.",
 "Oracle’s stock sentiment is ‘near max negative.’ But that could be a good thing for the bulls, analysts say.",
 "PepsiCo shakes up U.S. leadership, halts supply chain changes amid turnaround",
-"Over 65? You have 2 years left to convert to a Roth with this tax break."
+"Over 65? You have 2 years left to convert to a Roth with this tax break.",
+"Nvidia prioritized growth over governance. Now it's paying the price",
+"House, Senate tee up dueling proposals to avert government shutdown",
+"Palo Alto CEO calls post-quantum cryptography shift a 'Y2K event' as AI strains cyber teams",
+"Baseball super-agent Scott Boras: The biggest teams deserve the best players",
+"Private equity in your 401(k)? Trump says yes. Warren Buffett said no.",
+"This ‘mega backdoor’ Roth strategy lets high earners stash $75,000 in their 401(k) in 2027",
+"The AI buildout is proving lucrative for SpaceX — and it shows no signs of slowing down",
+"House advances government shutdown patch, as Senate mulls dueling proposal",
+"Bank stocks are flashing a warning about consumers and the economy that the rest of market hasn’t caught onto yet",
+"Bank stocks are flashing a warning about consumers and the economy that the rest of the market hasn’t caught on to yet",
+"Fed raises rates: What it means for your credit cards, mortgages, car loans and savings",
+"Federal hemp ban puts THC drinks, brewers and farmers in limbo",
+"Costco has it mojo back. These two metrics will be key to the stock's next move",
+"U.S. dollar jumps after Fed hikes key interest rate",
+"Options Action live trading: Fed, Nvidia 10-Q, Broadcom earnings"
 ],
 "last_push": {
-"GOLD|0": "2026-12-09T19:04:54.028010+02:00",
+"GOLD|0": "2026-12-09T21:07:06.568675+02:00",
 "GOLD|1": "2026-12-09T15:17:08.702330+02:00",
 "USDJPY|0": "2026-12-03T16:04:11.991544+02:00",
 "USDJPY|1": "2026-12-04T08:27:51.989400+02:00",
@@ -1217,6 +1232,48 @@
 "a": "GOLD",
 "net": 0,
 "h": "Planning to pay off debt and save more in 2027? Why Wednesday’s Fed decision is critical for your financial resolutions.",
+"pushed": false
+},
+{
+"t": "2026-12-09T21:07:06.568675+02:00",
+"a": "GOLD",
+"net": -1,
+"h": "Fed raises rates: What it means for your credit cards, mortgages, car loans and savings",
+"pushed": true
+},
+{
+"t": "2026-12-09T21:07:06.568675+02:00",
+"a": "USDJPY",
+"net": 1,
+"h": "Fed raises rates: What it means for your credit cards, mortgages, car loans and savings",
+"pushed": false
+},
+{
+"t": "2026-12-09T21:07:06.568675+02:00",
+"a": "NASDAQ",
+"net": -1,
+"h": "Fed raises rates: What it means for your credit cards, mortgages, car loans and savings",
+"pushed": false
+},
+{
+"t": "2026-12-09T21:17:07.860681+02:00",
+"a": "GOLD",
+"net": -1,
+"h": "U.S. dollar jumps after Fed hikes key interest rate",
+"pushed": false
+},
+{
+"t": "2026-12-09T21:17:07.860681+02:00",
+"a": "USDJPY",
+"net": 1,
+"h": "U.S. dollar jumps after Fed hikes key interest rate",
+"pushed": false
+},
+{
+"t": "2026-12-09T21:22:07.997766+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "Options Action live trading: Fed, Nvidia 10-Q, Broadcom earnings",
 "pushed": false
 }
 ]
