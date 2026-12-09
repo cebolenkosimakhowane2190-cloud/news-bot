@@ -1119,7 +1119,10 @@
 "Trump demands lowest rates ‘of any Country’ ahead of Fed rate verdict",
 "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
 "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing",
-"Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict"
+"Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
+"China consumer inflation slows to four-month low in November as energy price boost loses steam",
+"Trump aide Natalie Harp emailed Fed board members demand for interest-rate cuts",
+"Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts"
 ],
 "last_push": {
 "GOLD|0": "2026-12-08T19:08:08.491992+02:00",
@@ -1212,6 +1215,55 @@
 "a": "GOLD",
 "net": 0,
 "h": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
+"pushed": false
+},
+{
+"t": "2026-12-09T04:30:42.220811+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "China consumer inflation slows to four-month low in November as energy price boost loses steam",
+"pushed": false
+},
+{
+"t": "2026-12-09T05:00:45.680576+02:00",
+"a": "GOLD",
+"net": 1,
+"h": "Trump aide Natalie Harp emailed Fed board members demand for interest-rate cuts",
+"pushed": false
+},
+{
+"t": "2026-12-09T05:00:45.680576+02:00",
+"a": "USDJPY",
+"net": -1,
+"h": "Trump aide Natalie Harp emailed Fed board members demand for interest-rate cuts",
+"pushed": false
+},
+{
+"t": "2026-12-09T05:00:45.680576+02:00",
+"a": "NASDAQ",
+"net": 1,
+"h": "Trump aide Natalie Harp emailed Fed board members demand for interest-rate cuts",
+"pushed": false
+},
+{
+"t": "2026-12-09T05:05:46.156423+02:00",
+"a": "GOLD",
+"net": 1,
+"h": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
+"pushed": false
+},
+{
+"t": "2026-12-09T05:05:46.156423+02:00",
+"a": "USDJPY",
+"net": -1,
+"h": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
+"pushed": false
+},
+{
+"t": "2026-12-09T05:05:46.156423+02:00",
+"a": "NASDAQ",
+"net": 1,
+"h": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
 "pushed": false
 }
 ]
