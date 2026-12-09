@@ -1140,10 +1140,18 @@
 "Jim Cramer says higher interest rates won’t fix America’s inflation problem. Here’s why",
 "Kristen Wiig sells striking Pasadena home at a loss for $4.6 million",
 "Volkswagen offers ‘sprint’ bonus of around $54,000 to speed up voluntary job cuts",
-"I’m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?"
+"I’m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
+"Spotify to cut 5% of its workforce, sees more reductions in 2027",
+"Children with galactosemia saw gains from a potential treatment that fell short of FDA approval. Now they can't access it",
+"Turbulence returns to French bond markets amid political uncertainty and crunch budget debate",
+"Microsoft runs 1 million AI agents against 200,000 employees. Its security chief says frontier AI labs won’t win the cybersecurity battle.",
+"Nvidia’s delayed 10-Q is due today. Here’s what’s at stake.",
+"Dollar clings near 21-month peak before Fed reckoning; hawkish RBNZ lifts kiwi",
+"The AI industry’s era of ‘tremendous self-policing’ is over",
+"Weekly mortgage demand stalls ahead of Fed interest rate decision"
 ],
 "last_push": {
-"GOLD|0": "2026-12-08T19:08:08.491992+02:00",
+"GOLD|0": "2026-12-09T13:34:12.315614+02:00",
 "GOLD|1": "2026-12-09T11:57:23.984053+02:00",
 "USDJPY|0": "2026-12-03T16:04:11.991544+02:00",
 "USDJPY|1": "2026-12-04T08:27:51.989400+02:00",
@@ -1219,6 +1227,34 @@
 "a": "GOLD",
 "net": 0,
 "h": "Jim Cramer says higher interest rates won’t fix America’s inflation problem. Here’s why",
+"pushed": false
+},
+{
+"t": "2026-12-09T13:34:12.315614+02:00",
+"a": "GOLD",
+"net": -1,
+"h": "Dollar clings near 21-month peak before Fed reckoning; hawkish RBNZ lifts kiwi",
+"pushed": true
+},
+{
+"t": "2026-12-09T13:34:12.315614+02:00",
+"a": "USDJPY",
+"net": 1,
+"h": "Dollar clings near 21-month peak before Fed reckoning; hawkish RBNZ lifts kiwi",
+"pushed": false
+},
+{
+"t": "2026-12-09T13:34:12.315614+02:00",
+"a": "NASDAQ",
+"net": -1,
+"h": "Dollar clings near 21-month peak before Fed reckoning; hawkish RBNZ lifts kiwi",
+"pushed": false
+},
+{
+"t": "2026-12-09T14:04:13.610169+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "Weekly mortgage demand stalls ahead of Fed interest rate decision",
 "pushed": false
 }
 ]
