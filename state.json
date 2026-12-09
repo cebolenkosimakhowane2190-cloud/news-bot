@@ -1204,7 +1204,24 @@
 "Canadian car trips to U.S. in 2026 remain far below pre-Trump period, Democrats say",
 "Short-term U.S. Treasury yields turn higher as Fed signals more rate hikes in 2027",
 "Micron’s stock is bouncing back from a bruising selloff",
-"COVID cases are rising — with a new variant that’s ‘primed to infect more people’"
+"COVID cases are rising — with a new variant that’s ‘primed to infect more people’",
+"Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+"DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
+"AI chip export controls added to defense bill with days before possible shutdown",
+"How Lowe's plans to gain more market share in a slow housing market",
+"The Fed brings a knife to the inflation fight: It sees as many as three rate hikes next year",
+"COVID cases are spiking as a new ‘perijove’ variant looks ‘primed to infect more people’",
+"Microsoft’s stock is having its worst day since February. Here’s why.",
+"Micron’s stock leads S&P 500 gainers as it rebounds from a bruising selloff",
+"The closely watched CPI inflation report will be released Thursday. Here's what to expect",
+"House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
+"Nvidia files delayed 10-Q report after missing last week’s deadline",
+"Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+"Broadcom’s stock rises as the chip maker expects revenue to double",
+"Adobe’s stock falls as weak outlook adds to the software sector’s gloom",
+"Nvidia says SEC, DOJ, Commerce, multiple states investigating matters related to Megaspeed and others",
+"Why stocks staged a late comeback, even after the Fed warned of more rate hikes",
+"Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q"
 ],
 "last_push": {
 "GOLD|0": "2026-12-09T21:07:06.568675+02:00",
@@ -1346,6 +1363,97 @@
 "a": "NASDAQ",
 "net": -2,
 "h": "Short-term U.S. Treasury yields turn higher as Fed signals more rate hikes in 2027",
+"pushed": false
+},
+{
+"t": "2026-12-09T23:34:21.428545+02:00",
+"a": "NASDAQ",
+"net": 1,
+"h": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+"pushed": false
+},
+{
+"t": "2026-12-09T23:34:21.430398+02:00",
+"a": "GOLD",
+"net": -1,
+"h": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
+"pushed": false
+},
+{
+"t": "2026-12-09T23:34:21.430398+02:00",
+"a": "USDJPY",
+"net": 1,
+"h": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
+"pushed": false
+},
+{
+"t": "2026-12-09T23:34:21.430398+02:00",
+"a": "NASDAQ",
+"net": -1,
+"h": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
+"pushed": false
+},
+{
+"t": "2026-12-09T23:34:21.541858+02:00",
+"a": "GOLD",
+"net": -1,
+"h": "The Fed brings a knife to the inflation fight: It sees as many as three rate hikes next year",
+"pushed": false
+},
+{
+"t": "2026-12-09T23:34:21.541858+02:00",
+"a": "USDJPY",
+"net": 1,
+"h": "The Fed brings a knife to the inflation fight: It sees as many as three rate hikes next year",
+"pushed": false
+},
+{
+"t": "2026-12-09T23:34:21.541858+02:00",
+"a": "NASDAQ",
+"net": -1,
+"h": "The Fed brings a knife to the inflation fight: It sees as many as three rate hikes next year",
+"pushed": false
+},
+{
+"t": "2026-12-09T23:44:22.388154+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
+"pushed": false
+},
+{
+"t": "2026-12-09T23:49:22.792860+02:00",
+"a": "NASDAQ",
+"net": -1,
+"h": "Nvidia files delayed 10-Q report after missing last week’s deadline",
+"pushed": false
+},
+{
+"t": "2026-12-09T23:49:22.793060+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+"pushed": false
+},
+{
+"t": "2026-12-10T00:14:24.850467+02:00",
+"a": "GOLD",
+"net": -1,
+"h": "Why stocks staged a late comeback, even after the Fed warned of more rate hikes",
+"pushed": false
+},
+{
+"t": "2026-12-10T00:14:24.850467+02:00",
+"a": "USDJPY",
+"net": 1,
+"h": "Why stocks staged a late comeback, even after the Fed warned of more rate hikes",
+"pushed": false
+},
+{
+"t": "2026-12-10T00:14:24.850467+02:00",
+"a": "NASDAQ",
+"net": -1,
+"h": "Why stocks staged a late comeback, even after the Fed warned of more rate hikes",
 "pushed": false
 }
 ]
