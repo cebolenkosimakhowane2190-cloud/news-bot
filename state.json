@@ -1127,7 +1127,10 @@
 "China's inflation boost is losing steam as economists warn of return to producer deflation next year",
 "Asian currencies hold steady; kiwi gains after RBNZ hike",
 "How to stop money anxiety from ruining your holidays",
-"Israel is one vote away from a post-Netanyahu era. Here's what could change"
+"Israel is one vote away from a post-Netanyahu era. Here's what could change",
+"Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
+"Jamie Dimon, David Solomon to attend White House AI security meeting",
+"Asian currencies mixed as kiwi extends gains after RBNZ hike; yen weakens"
 ],
 "last_push": {
 "GOLD|0": "2026-12-08T19:08:08.491992+02:00",
@@ -1158,5 +1161,13 @@
 "2026-12-08-18",
 "2026-12-09-7"
 ],
-"digest": []
+"digest": [
+{
+"t": "2026-12-09T09:07:26.344866+02:00",
+"a": "USDJPY",
+"net": 1,
+"h": "Asian currencies mixed as kiwi extends gains after RBNZ hike; yen weakens",
+"pushed": false
+}
+]
 }
