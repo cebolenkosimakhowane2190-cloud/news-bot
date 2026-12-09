@@ -1130,11 +1130,21 @@
 "Israel is one vote away from a post-Netanyahu era. Here's what could change",
 "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
 "Jamie Dimon, David Solomon to attend White House AI security meeting",
-"Asian currencies mixed as kiwi extends gains after RBNZ hike; yen weakens"
+"Asian currencies mixed as kiwi extends gains after RBNZ hike; yen weakens",
+"Hackers can now strike in under three hours as AI speeds up attacks, FBI warns",
+"Auto giant Stellantis shares hit lowest level since 2021 merger as investors question its comeback",
+"Trump reportedly emailed Fed board members — but there’s still one line he hasn’t crossed",
+"Euro yields hold near 4-month lows ahead of Fed rate call",
+"Cybersecurity stocks are having a banner year. Here’s why Michael Burry is betting against two of the biggest winners.",
+"Treasury yields edge lower ahead of the Federal Reserve's interest rate decision",
+"Jim Cramer says higher interest rates won’t fix America’s inflation problem. Here’s why",
+"Kristen Wiig sells striking Pasadena home at a loss for $4.6 million",
+"Volkswagen offers ‘sprint’ bonus of around $54,000 to speed up voluntary job cuts",
+"I’m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?"
 ],
 "last_push": {
 "GOLD|0": "2026-12-08T19:08:08.491992+02:00",
-"GOLD|1": "2026-12-04T16:05:51.631362+02:00",
+"GOLD|1": "2026-12-09T11:57:23.984053+02:00",
 "USDJPY|0": "2026-12-03T16:04:11.991544+02:00",
 "USDJPY|1": "2026-12-04T08:27:51.989400+02:00",
 "NASDAQ|0": "2026-12-04T08:27:51.989400+02:00"
@@ -1167,6 +1177,48 @@
 "a": "USDJPY",
 "net": 1,
 "h": "Asian currencies mixed as kiwi extends gains after RBNZ hike; yen weakens",
+"pushed": false
+},
+{
+"t": "2026-12-09T11:32:22.604223+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "Trump reportedly emailed Fed board members — but there’s still one line he hasn’t crossed",
+"pushed": false
+},
+{
+"t": "2026-12-09T11:42:23.204850+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "Euro yields hold near 4-month lows ahead of Fed rate call",
+"pushed": false
+},
+{
+"t": "2026-12-09T11:57:23.984053+02:00",
+"a": "GOLD",
+"net": 1,
+"h": "Treasury yields edge lower ahead of the Federal Reserve's interest rate decision",
+"pushed": true
+},
+{
+"t": "2026-12-09T11:57:23.984053+02:00",
+"a": "USDJPY",
+"net": -1,
+"h": "Treasury yields edge lower ahead of the Federal Reserve's interest rate decision",
+"pushed": false
+},
+{
+"t": "2026-12-09T11:57:23.984053+02:00",
+"a": "NASDAQ",
+"net": 1,
+"h": "Treasury yields edge lower ahead of the Federal Reserve's interest rate decision",
+"pushed": false
+},
+{
+"t": "2026-12-09T12:07:24.725457+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "Jim Cramer says higher interest rates won’t fix America’s inflation problem. Here’s why",
 "pushed": false
 }
 ]
