@@ -1126,7 +1126,8 @@
 "Megaspeed executives reportedly linked to China spy agency as U.S. brings chip-diversion charges",
 "China's inflation boost is losing steam as economists warn of return to producer deflation next year",
 "Asian currencies hold steady; kiwi gains after RBNZ hike",
-"How to stop money anxiety from ruining your holidays"
+"How to stop money anxiety from ruining your holidays",
+"Israel is one vote away from a post-Netanyahu era. Here's what could change"
 ],
 "last_push": {
 "GOLD|0": "2026-12-08T19:08:08.491992+02:00",
@@ -1136,7 +1137,6 @@
 "NASDAQ|0": "2026-12-04T08:27:51.989400+02:00"
 },
 "sent_summaries": [
-"2026-11-29-7",
 "2026-11-29-18",
 "2026-11-30-7",
 "2026-11-30-18",
@@ -1155,127 +1155,8 @@
 "2026-12-07-7",
 "2026-12-07-18",
 "2026-12-08-7",
-"2026-12-08-18"
+"2026-12-08-18",
+"2026-12-09-7"
 ],
-"digest": [
-{
-"t": "2026-12-08T19:08:08.491992+02:00",
-"a": "GOLD",
-"net": -1,
-"h": "‘Take your 5%’: Why the market may keep moving into bonds through the Fed's next rate hike",
-"pushed": true
-},
-{
-"t": "2026-12-08T19:08:08.491992+02:00",
-"a": "USDJPY",
-"net": 1,
-"h": "‘Take your 5%’: Why the market may keep moving into bonds through the Fed's next rate hike",
-"pushed": false
-},
-{
-"t": "2026-12-08T19:08:08.491992+02:00",
-"a": "NASDAQ",
-"net": -1,
-"h": "‘Take your 5%’: Why the market may keep moving into bonds through the Fed's next rate hike",
-"pushed": false
-},
-{
-"t": "2026-12-08T21:08:42.470038+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "4 reasons why inflation may have peaked",
-"pushed": false
-},
-{
-"t": "2026-12-08T21:33:44.506601+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "4 reasons inflation may have peaked",
-"pushed": false
-},
-{
-"t": "2026-12-09T00:00:46.347019+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "Has inflation peaked? This bond giant says yes.",
-"pushed": false
-},
-{
-"t": "2026-12-09T00:10:46.947857+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "Investors are anxious ahead of the Federal Reserve’s interest-rate decision. These charts show why.",
-"pushed": false
-},
-{
-"t": "2026-12-09T03:08:48.883395+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "Trump demands lowest rates ‘of any Country’ ahead of Fed rate verdict",
-"pushed": false
-},
-{
-"t": "2026-12-09T03:28:51.824295+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
-"pushed": false
-},
-{
-"t": "2026-12-09T04:30:42.220811+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "China consumer inflation slows to four-month low in November as energy price boost loses steam",
-"pushed": false
-},
-{
-"t": "2026-12-09T05:00:45.680576+02:00",
-"a": "GOLD",
-"net": 1,
-"h": "Trump aide Natalie Harp emailed Fed board members demand for interest-rate cuts",
-"pushed": false
-},
-{
-"t": "2026-12-09T05:00:45.680576+02:00",
-"a": "USDJPY",
-"net": -1,
-"h": "Trump aide Natalie Harp emailed Fed board members demand for interest-rate cuts",
-"pushed": false
-},
-{
-"t": "2026-12-09T05:00:45.680576+02:00",
-"a": "NASDAQ",
-"net": 1,
-"h": "Trump aide Natalie Harp emailed Fed board members demand for interest-rate cuts",
-"pushed": false
-},
-{
-"t": "2026-12-09T05:05:46.156423+02:00",
-"a": "GOLD",
-"net": 1,
-"h": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
-"pushed": false
-},
-{
-"t": "2026-12-09T05:05:46.156423+02:00",
-"a": "USDJPY",
-"net": -1,
-"h": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
-"pushed": false
-},
-{
-"t": "2026-12-09T05:05:46.156423+02:00",
-"a": "NASDAQ",
-"net": 1,
-"h": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
-"pushed": false
-},
-{
-"t": "2026-12-09T05:52:14.716612+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "China's inflation boost is losing steam as economists warn of return to producer deflation next year",
-"pushed": false
-}
-]
+"digest": []
 }
