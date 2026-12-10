@@ -1316,10 +1316,19 @@
 "Nvidia stock sinks below where it stood before Huang’s surprise comeback",
 "Jensen Huang apologizes to Congress for affair, says Nvidia will overhaul chip sales",
 "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
-"Fed rate hikes are flattening the yield curve again. Could a recession warning be next?"
+"Fed rate hikes are flattening the yield curve again. Could a recession warning be next?",
+"U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
+"Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities",
+"Time’s ‘Person of the Year’ Dario Amodei is now the face of AI",
+"The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
+"We're making two buys into Thursday's ugly tape — an AI name and a self-help story",
+"Jensen Huang outlines new plan to stop Nvidia chip smuggling as he appears before Congress once more",
+"The stock at the center of the AI collapse is cracking. Options traders are pouncing",
+"Time magazine’s person of the year Dario Amodei is now the face of AI",
+"Defense act containing chip export controls fails to advance in House vote"
 ],
 "last_push": {
-"GOLD|0": "2026-12-10T20:26:12.792492+02:00",
+"GOLD|0": "2026-12-10T21:58:05.810984+02:00",
 "GOLD|1": "2026-12-10T15:52:06.601625+02:00",
 "USDJPY|0": "2026-12-03T16:04:11.991544+02:00",
 "USDJPY|1": "2026-12-10T17:18:09.782128+02:00",
@@ -1417,6 +1426,27 @@
 "net": -2,
 "h": "Fed rate hikes are flattening the yield curve again. Could a recession warning be next?",
 "pushed": true
+},
+{
+"t": "2026-12-10T21:58:05.810984+02:00",
+"a": "GOLD",
+"net": -1,
+"h": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
+"pushed": true
+},
+{
+"t": "2026-12-10T21:58:05.810984+02:00",
+"a": "USDJPY",
+"net": 1,
+"h": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
+"pushed": false
+},
+{
+"t": "2026-12-10T21:58:05.810984+02:00",
+"a": "NASDAQ",
+"net": -1,
+"h": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
+"pushed": false
 }
 ]
 }
