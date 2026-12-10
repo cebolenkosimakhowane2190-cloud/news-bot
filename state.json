@@ -1283,17 +1283,25 @@
 "As Congress grills Nvidia’s CEO, these lawmakers are estimated to be the biggest owners of the company’s stock",
 "Gold failed as a safe haven in 2026 — Morgan Stanley still calls it the top commodity pick for 2027",
 "U.S. two-year Treasury yields rise as core inflation heats up a day after Fed hike",
-"What bitcoin ETFs are signaling about crypto investor pain tolerance as prices plunge"
+"What bitcoin ETFs are signaling about crypto investor pain tolerance as prices plunge",
+"Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
+"Amazon taps Eric Schmidt’s Relativity Space to launch next-gen internet satellites",
+"Jim Cramer's top 10 things to watch in the stock market Thursday",
+"Millions of taxpayers still haven’t received their refunds this year, just weeks before the new filing season starts",
+"Short-dated Treasury yields rise as CPI powers January Fed rate hike bets",
+"Why Gen Z is choosing screen-free gifts this holiday season",
+"Mapping Nvidia's China problem: A visualization from the indictments",
+"IBM sees $30 billion in annual quantum revenue potential within a decade",
+"Our top and bottom stocks over what has been a stunningly wild month in the market"
 ],
 "last_push": {
-"GOLD|0": "2026-12-10T16:02:07.651880+02:00",
+"GOLD|0": "2026-12-10T17:18:09.782128+02:00",
 "GOLD|1": "2026-12-10T15:52:06.601625+02:00",
 "USDJPY|0": "2026-12-03T16:04:11.991544+02:00",
-"USDJPY|1": "2026-12-04T08:27:51.989400+02:00",
-"NASDAQ|0": "2026-12-04T08:27:51.989400+02:00"
+"USDJPY|1": "2026-12-10T17:18:09.782128+02:00",
+"NASDAQ|0": "2026-12-10T17:18:09.782128+02:00"
 },
 "sent_summaries": [
-"2026-11-30-18",
 "2026-12-01-7",
 "2026-12-01-18",
 "2026-12-02-7",
@@ -1312,141 +1320,8 @@
 "2026-12-08-18",
 "2026-12-09-7",
 "2026-12-09-18",
-"2026-12-10-7"
+"2026-12-10-7",
+"2026-12-10-18"
 ],
-"digest": [
-{
-"t": "2026-12-10T09:12:24.405095+02:00",
-"a": "GOLD",
-"net": -1,
-"h": "Asia FX: Yen steadies near 161 as dollar firms after Fed hike",
-"pushed": true
-},
-{
-"t": "2026-12-10T09:12:24.405095+02:00",
-"a": "USDJPY",
-"net": 1,
-"h": "Asia FX: Yen steadies near 161 as dollar firms after Fed hike",
-"pushed": false
-},
-{
-"t": "2026-12-10T11:36:59.243150+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "Global yields cling near multi-month lows as haven flows defy Fed hike",
-"pushed": false
-},
-{
-"t": "2026-12-10T12:17:01.468035+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "One more rate hike, two or three? Wall Street economists split after Kevin Warsh’s Fed press conference.",
-"pushed": false
-},
-{
-"t": "2026-12-10T12:17:01.468035+02:00",
-"a": "USDJPY",
-"net": 0,
-"h": "One more rate hike, two or three? Wall Street economists split after Kevin Warsh’s Fed press conference.",
-"pushed": false
-},
-{
-"t": "2026-12-10T12:17:01.468035+02:00",
-"a": "NASDAQ",
-"net": 0,
-"h": "One more rate hike, two or three? Wall Street economists split after Kevin Warsh’s Fed press conference.",
-"pushed": false
-},
-{
-"t": "2026-12-10T13:31:52.703967+02:00",
-"a": "GOLD",
-"net": -1,
-"h": "Dollar reclaims footing near 21-month high after hawkish Fed hike",
-"pushed": true
-},
-{
-"t": "2026-12-10T13:31:52.703967+02:00",
-"a": "USDJPY",
-"net": 1,
-"h": "Dollar reclaims footing near 21-month high after hawkish Fed hike",
-"pushed": false
-},
-{
-"t": "2026-12-10T13:31:52.703967+02:00",
-"a": "NASDAQ",
-"net": -1,
-"h": "Dollar reclaims footing near 21-month high after hawkish Fed hike",
-"pushed": false
-},
-{
-"t": "2026-12-10T13:51:54.391651+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "Trump wants the world’s lowest interest rates. Here’s how Switzerland is staying at zero",
-"pushed": false
-},
-{
-"t": "2026-12-10T15:27:03.761532+02:00",
-"a": "GOLD",
-"net": -1,
-"h": "One more Fed rate hike or three? Today’s inflation report could be the first test.",
-"pushed": true
-},
-{
-"t": "2026-12-10T15:27:03.761532+02:00",
-"a": "USDJPY",
-"net": 1,
-"h": "One more Fed rate hike or three? Today’s inflation report could be the first test.",
-"pushed": false
-},
-{
-"t": "2026-12-10T15:27:03.761532+02:00",
-"a": "NASDAQ",
-"net": -1,
-"h": "One more Fed rate hike or three? Today’s inflation report could be the first test.",
-"pushed": false
-},
-{
-"t": "2026-12-10T15:52:06.601625+02:00",
-"a": "GOLD",
-"net": 1,
-"h": "Gold failed as a safe haven in 2026 — Morgan Stanley still calls it the top commodity pick for 2027",
-"pushed": true
-},
-{
-"t": "2026-12-10T15:52:06.601625+02:00",
-"a": "USDJPY",
-"net": -1,
-"h": "Gold failed as a safe haven in 2026 — Morgan Stanley still calls it the top commodity pick for 2027",
-"pushed": false
-},
-{
-"t": "2026-12-10T15:52:06.601625+02:00",
-"a": "NASDAQ",
-"net": -1,
-"h": "Gold failed as a safe haven in 2026 — Morgan Stanley still calls it the top commodity pick for 2027",
-"pushed": false
-},
-{
-"t": "2026-12-10T16:02:07.651880+02:00",
-"a": "GOLD",
-"net": -1,
-"h": "U.S. two-year Treasury yields rise as core inflation heats up a day after Fed hike",
-"pushed": true
-},
-{
-"t": "2026-12-10T16:02:07.651880+02:00",
-"a": "USDJPY",
-"net": 1,
-"h": "U.S. two-year Treasury yields rise as core inflation heats up a day after Fed hike",
-"pushed": false
-},
-{
-"t": "2026-12-10T16:02:07.651880+02:00",
-"a": "NASDAQ",
-"net": -1,
-"h": "U.S. two-year Treasury yields rise as core inflation heats up a day after Fed hike",
-"pushed": false
-}
-]
+"digest": []
 }
