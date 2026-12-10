@@ -1325,7 +1325,14 @@
 "Jensen Huang outlines new plan to stop Nvidia chip smuggling as he appears before Congress once more",
 "The stock at the center of the AI collapse is cracking. Options traders are pouncing",
 "Time magazine’s person of the year Dario Amodei is now the face of AI",
-"Defense act containing chip export controls fails to advance in House vote"
+"Defense act containing chip export controls fails to advance in House vote",
+"Skydance strikes exclusive partnership with James Cameron’s Lightstorm",
+"Art Basel Miami Beach sales signal a top-heavy art market",
+"Trump Media’s shareholders are about to vote on its fusion merger. Democrats are gearing up to scrutinize the deal.",
+"Trump cyber director nominee Kirsten Davies says threat level greatest in 'history'",
+"Michigan auto industry under pressure from China, Southern states",
+"Chip export control bills in peril as House fails to advance defense authorization measure",
+"Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so."
 ],
 "last_push": {
 "GOLD|0": "2026-12-10T21:58:05.810984+02:00",
@@ -1446,6 +1453,13 @@
 "a": "NASDAQ",
 "net": -1,
 "h": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
+"pushed": false
+},
+{
+"t": "2026-12-10T23:41:52.044975+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
 "pushed": false
 }
 ]
