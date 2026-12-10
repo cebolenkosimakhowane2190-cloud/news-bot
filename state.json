@@ -1292,7 +1292,19 @@
 "Why Gen Z is choosing screen-free gifts this holiday season",
 "Mapping Nvidia's China problem: A visualization from the indictments",
 "IBM sees $30 billion in annual quantum revenue potential within a decade",
-"Our top and bottom stocks over what has been a stunningly wild month in the market"
+"Our top and bottom stocks over what has been a stunningly wild month in the market",
+"Here's the inflation breakdown for November 2026 — in one chart",
+"Inside Wealth: Wealthy New Yorkers could face a nearly 55% tax rate under Mamdani’s plan",
+"Stellantis' Maserati turnaround plan includes Chinese tie-ups, new products and an island in Dubai",
+"Affordability stress doesn’t stay at home. Employers need to do more about it, CFP's CEO says",
+"Has Nvidia reached ‘peak negativity’? Wall Street is divided as 10-Q lays bare the mounting risks.",
+"Wealthy New Yorkers could face a nearly 55% tax rate under Mamdani’s plan",
+"Congress tries to squeeze chip export controls through year-end logjam",
+"‘I work full time’: I’m 69, have a $4,000-a-month income and $146,000 in debt. How do I recover?",
+"Is tax-loss harvesting worth it as markets dip? Here’s when this tax play makes sense.",
+"Nvidia CEO Jensen Huang to make third congressional appearance in 10 days",
+"Nvidia’s China problem: A map through the indictments",
+"Unemployment cyberattacks disrupt state benefits websites. What jobless workers should know"
 ],
 "last_push": {
 "GOLD|0": "2026-12-10T17:18:09.782128+02:00",
@@ -1323,5 +1335,13 @@
 "2026-12-10-7",
 "2026-12-10-18"
 ],
-"digest": []
+"digest": [
+{
+"t": "2026-12-10T18:59:55.840697+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "Here's the inflation breakdown for November 2026 — in one chart",
+"pushed": false
+}
+]
 }
