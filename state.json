@@ -1269,11 +1269,25 @@
 "I’m an overscheduled parent. Here's how I vibe coded the family app I never knew I needed",
 "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
 "'Assassin’s Creed' maker Ubisoft jumps 17% as Tencent pledges to help refinance its debt",
-"Canadian dollar weakens as BoC signals pause"
+"Canadian dollar weakens as BoC signals pause",
+"Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows",
+"Five takeaways from Putin’s four-hour press conference. From Ukraine to Coca-Cola",
+"Principal outage: What to know as millions of customers can’t access 401(k)s",
+"Gold bars and security patches: How the wealthy are protecting fortunes from AI hackers",
+"Scared of getting fired by AI? In Europe, it could soon be banned",
+"‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
+"Broadcom’s stock rises as the chip maker projects doubling of revenue and analysts weigh in on mystery client",
+"Is AI finally catching up to Photoshop? Adobe’s weak 2027 revenue outlook sends the stock lower.",
+"One more Fed rate hike or three? Today’s inflation report could be the first test.",
+"U.S. consumer prices dip in November, but annual rate still 3.7%",
+"As Congress grills Nvidia’s CEO, these lawmakers are estimated to be the biggest owners of the company’s stock",
+"Gold failed as a safe haven in 2026 — Morgan Stanley still calls it the top commodity pick for 2027",
+"U.S. two-year Treasury yields rise as core inflation heats up a day after Fed hike",
+"What bitcoin ETFs are signaling about crypto investor pain tolerance as prices plunge"
 ],
 "last_push": {
-"GOLD|0": "2026-12-10T13:31:52.703967+02:00",
-"GOLD|1": "2026-12-09T15:17:08.702330+02:00",
+"GOLD|0": "2026-12-10T16:02:07.651880+02:00",
+"GOLD|1": "2026-12-10T15:52:06.601625+02:00",
 "USDJPY|0": "2026-12-03T16:04:11.991544+02:00",
 "USDJPY|1": "2026-12-04T08:27:51.989400+02:00",
 "NASDAQ|0": "2026-12-04T08:27:51.989400+02:00"
@@ -1369,6 +1383,69 @@
 "a": "GOLD",
 "net": 0,
 "h": "Trump wants the world’s lowest interest rates. Here’s how Switzerland is staying at zero",
+"pushed": false
+},
+{
+"t": "2026-12-10T15:27:03.761532+02:00",
+"a": "GOLD",
+"net": -1,
+"h": "One more Fed rate hike or three? Today’s inflation report could be the first test.",
+"pushed": true
+},
+{
+"t": "2026-12-10T15:27:03.761532+02:00",
+"a": "USDJPY",
+"net": 1,
+"h": "One more Fed rate hike or three? Today’s inflation report could be the first test.",
+"pushed": false
+},
+{
+"t": "2026-12-10T15:27:03.761532+02:00",
+"a": "NASDAQ",
+"net": -1,
+"h": "One more Fed rate hike or three? Today’s inflation report could be the first test.",
+"pushed": false
+},
+{
+"t": "2026-12-10T15:52:06.601625+02:00",
+"a": "GOLD",
+"net": 1,
+"h": "Gold failed as a safe haven in 2026 — Morgan Stanley still calls it the top commodity pick for 2027",
+"pushed": true
+},
+{
+"t": "2026-12-10T15:52:06.601625+02:00",
+"a": "USDJPY",
+"net": -1,
+"h": "Gold failed as a safe haven in 2026 — Morgan Stanley still calls it the top commodity pick for 2027",
+"pushed": false
+},
+{
+"t": "2026-12-10T15:52:06.601625+02:00",
+"a": "NASDAQ",
+"net": -1,
+"h": "Gold failed as a safe haven in 2026 — Morgan Stanley still calls it the top commodity pick for 2027",
+"pushed": false
+},
+{
+"t": "2026-12-10T16:02:07.651880+02:00",
+"a": "GOLD",
+"net": -1,
+"h": "U.S. two-year Treasury yields rise as core inflation heats up a day after Fed hike",
+"pushed": true
+},
+{
+"t": "2026-12-10T16:02:07.651880+02:00",
+"a": "USDJPY",
+"net": 1,
+"h": "U.S. two-year Treasury yields rise as core inflation heats up a day after Fed hike",
+"pushed": false
+},
+{
+"t": "2026-12-10T16:02:07.651880+02:00",
+"a": "NASDAQ",
+"net": -1,
+"h": "U.S. two-year Treasury yields rise as core inflation heats up a day after Fed hike",
 "pushed": false
 }
 ]
