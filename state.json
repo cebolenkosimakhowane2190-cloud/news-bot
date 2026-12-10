@@ -1249,7 +1249,14 @@
 "Hedge funds are on a losing streak amid AI volatility. Will investors keep backing them?",
 "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
 "Asia FX: Yen steadies near 161 as dollar firms after Fed hike",
-"Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap"
+"Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
+"Rubio says Zelenskyy ‘ungrateful’ to Trump, offers grim view of talks to end Russia-Ukraine war",
+"Broadcom’s stock rises as the chip maker expects revenue to double — as analyst says SpaceX is mystery client",
+"Global yields cling near multi-month lows as haven flows defy Fed hike",
+"Historic Gilded Age mansion on the Upper East Side, once owned by Pierre Cartier, is on the market for $65 million",
+"Is AI finally catching up to Photoshop? Adobe’s weak 2027 revenue outlook sends the stock tumbling.",
+"One more rate hike, two or three? Wall Street economists split after Kevin Warsh’s Fed press conference.",
+"‘I work full-time’: I’m 69, have a $4,000-a-month income and $146,000 in debt. How do I recover?"
 ],
 "last_push": {
 "GOLD|0": "2026-12-10T09:12:24.405095+02:00",
@@ -1293,6 +1300,34 @@
 "a": "USDJPY",
 "net": 1,
 "h": "Asia FX: Yen steadies near 161 as dollar firms after Fed hike",
+"pushed": false
+},
+{
+"t": "2026-12-10T11:36:59.243150+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "Global yields cling near multi-month lows as haven flows defy Fed hike",
+"pushed": false
+},
+{
+"t": "2026-12-10T12:17:01.468035+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "One more rate hike, two or three? Wall Street economists split after Kevin Warsh’s Fed press conference.",
+"pushed": false
+},
+{
+"t": "2026-12-10T12:17:01.468035+02:00",
+"a": "USDJPY",
+"net": 0,
+"h": "One more rate hike, two or three? Wall Street economists split after Kevin Warsh’s Fed press conference.",
+"pushed": false
+},
+{
+"t": "2026-12-10T12:17:01.468035+02:00",
+"a": "NASDAQ",
+"net": 0,
+"h": "One more rate hike, two or three? Wall Street economists split after Kevin Warsh’s Fed press conference.",
 "pushed": false
 }
 ]
