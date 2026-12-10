@@ -1256,10 +1256,23 @@
 "Historic Gilded Age mansion on the Upper East Side, once owned by Pierre Cartier, is on the market for $65 million",
 "Is AI finally catching up to Photoshop? Adobe’s weak 2027 revenue outlook sends the stock tumbling.",
 "One more rate hike, two or three? Wall Street economists split after Kevin Warsh’s Fed press conference.",
-"‘I work full-time’: I’m 69, have a $4,000-a-month income and $146,000 in debt. How do I recover?"
+"‘I work full-time’: I’m 69, have a $4,000-a-month income and $146,000 in debt. How do I recover?",
+"Assassin’s Creed maker Ubisoft jumps 17% as Tencent pledges to help refinance its debt",
+"Putin pledges to beef up defense of Kaliningrad exclave in annual televised news conference",
+"A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction",
+"Gold has plunged a third from its record high. Why Morgan Stanley and the World Gold Council still see potential for a rebound.",
+"RBNZ rate hike to 3% shifts NZD/AUD outlook, Citi says",
+"BofA warns ECB may tighten EUR liquidity with reserve requirement rise",
+"Dollar reclaims footing near 21-month high after hawkish Fed hike",
+"Trump wants the world’s lowest interest rates. Here’s how Switzerland is staying at zero",
+"Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
+"I’m an overscheduled parent. Here's how I vibe coded the family app I never knew I needed",
+"Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
+"'Assassin’s Creed' maker Ubisoft jumps 17% as Tencent pledges to help refinance its debt",
+"Canadian dollar weakens as BoC signals pause"
 ],
 "last_push": {
-"GOLD|0": "2026-12-10T09:12:24.405095+02:00",
+"GOLD|0": "2026-12-10T13:31:52.703967+02:00",
 "GOLD|1": "2026-12-09T15:17:08.702330+02:00",
 "USDJPY|0": "2026-12-03T16:04:11.991544+02:00",
 "USDJPY|1": "2026-12-04T08:27:51.989400+02:00",
@@ -1328,6 +1341,34 @@
 "a": "NASDAQ",
 "net": 0,
 "h": "One more rate hike, two or three? Wall Street economists split after Kevin Warsh’s Fed press conference.",
+"pushed": false
+},
+{
+"t": "2026-12-10T13:31:52.703967+02:00",
+"a": "GOLD",
+"net": -1,
+"h": "Dollar reclaims footing near 21-month high after hawkish Fed hike",
+"pushed": true
+},
+{
+"t": "2026-12-10T13:31:52.703967+02:00",
+"a": "USDJPY",
+"net": 1,
+"h": "Dollar reclaims footing near 21-month high after hawkish Fed hike",
+"pushed": false
+},
+{
+"t": "2026-12-10T13:31:52.703967+02:00",
+"a": "NASDAQ",
+"net": -1,
+"h": "Dollar reclaims footing near 21-month high after hawkish Fed hike",
+"pushed": false
+},
+{
+"t": "2026-12-10T13:51:54.391651+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "Trump wants the world’s lowest interest rates. Here’s how Switzerland is staying at zero",
 "pushed": false
 }
 ]
