@@ -1235,7 +1235,8 @@
 "Coinbase CFO plays down encryption scare, says most of its stored bitcoins are already ‘postquantum resilient’",
 "Baseball super-agent Scott Boras: It's good business when major market teams acquire star players",
 "Senate stumbles on funding proposal, as shutdown looms",
-"Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India"
+"Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
+"Jim Cramer says the Fed’s rate hikes are worth the short-term pain. Here’s why"
 ],
 "last_push": {
 "GOLD|0": "2026-12-09T21:07:06.568675+02:00",
@@ -1475,6 +1476,27 @@
 "a": "GOLD",
 "net": 0,
 "h": "The Fed just raised rates for the second time in four months. Why it may take 3 more hikes to tame inflation.",
+"pushed": false
+},
+{
+"t": "2026-12-10T03:25:11.211385+02:00",
+"a": "GOLD",
+"net": -1,
+"h": "Jim Cramer says the Fed’s rate hikes are worth the short-term pain. Here’s why",
+"pushed": false
+},
+{
+"t": "2026-12-10T03:25:11.211385+02:00",
+"a": "USDJPY",
+"net": 1,
+"h": "Jim Cramer says the Fed’s rate hikes are worth the short-term pain. Here’s why",
+"pushed": false
+},
+{
+"t": "2026-12-10T03:25:11.211385+02:00",
+"a": "NASDAQ",
+"net": -1,
+"h": "Jim Cramer says the Fed’s rate hikes are worth the short-term pain. Here’s why",
 "pushed": false
 }
 ]
