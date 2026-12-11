@@ -1421,7 +1421,13 @@
 "Meta soars in a tough week for the market. What's going right there",
 "Finfluencer Tyler Gardner shares the key to rebalancing your portfolio — and it takes as little as 60 seconds",
 "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
-"Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups"
+"Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups",
+"Daylight saving push jeopardizes government funding deal",
+"Oil falls 6% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+"The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began",
+"Nvidia’s Jensen Huang frustrates Congress again. Is there a way Washington can oust him?",
+"Is the money in my 401(k) safe? What to know as Principal Financial locks people out of their retirement accounts.",
+"On an otherwise quiet Friday for stocks, someone is buying 'Armageddon' calls on VIX"
 ],
 "last_push": {
 "GOLD|0": "2026-12-11T20:07:21.303682+02:00",
@@ -1507,6 +1513,27 @@
 "a": "GOLD",
 "net": 0,
 "h": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
+"pushed": false
+},
+{
+"t": "2026-12-11T22:44:29.167703+02:00",
+"a": "GOLD",
+"net": 1,
+"h": "Oil falls 6% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+"pushed": false
+},
+{
+"t": "2026-12-11T22:44:29.167703+02:00",
+"a": "USDJPY",
+"net": -1,
+"h": "Oil falls 6% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+"pushed": false
+},
+{
+"t": "2026-12-11T22:44:29.167703+02:00",
+"a": "NASDAQ",
+"net": -1,
+"h": "Oil falls 6% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
 "pushed": false
 }
 ]
