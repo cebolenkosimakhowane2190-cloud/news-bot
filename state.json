@@ -1401,10 +1401,24 @@
 "Should I start tax-loss harvesting and sell my mutual funds by Dec. 31? My financial adviser says yes.",
 "Chicago Fed President Goolsbee worries that inflation is 'getting worse'",
 "Jim Cramer unpacks why he feels market 'negativity is at a strangely high level'",
-"How Tesla and Waymo threaten to topple Uber and Lyft’s rideshare ‘duopoly’"
+"How Tesla and Waymo threaten to topple Uber and Lyft’s rideshare ‘duopoly’",
+"Congress gets closer to averting government shutdown after Senate vote",
+"Trump says Putin agreed to ‘Holiday Ceasefire’ in war on Ukraine",
+"Lisa Cook lawyer questions DOJ's role in Trump committee's hearing",
+"The CoreWeave panic is overdone. Here's why",
+"Is it rude to skip your work holiday party? Etiquette experts say it’s ‘mandatory fun’",
+"Principal Financial’s stock tumbles as Wall Street wakes up to cyber incident locking thousands of employees from their 401(k) plans",
+"I’m 68 and giving my grandkids money when they turn 25 — and the rest when I die. Here’s why.",
+"Medicaid work-rule ‘grace period’ allows millions to keep health insurance for now",
+"Millions of Anthropic shares are set to land in ‘Trump accounts,’ following SpaceX’s lead",
+"What made the Fed change its tune on inflation — and start talking tough about raising rates",
+"Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030, 2034 World Cups",
+"Gadi Eisenkot’s rise to power in Israel sends oil prices tumbling as traders bet on end to Iran war",
+"TikTok’s Tyler Gardner shares the key to rebalancing your portfolio — and it takes as little as 60 seconds",
+"Is it time to take Buffett’s advice to ‘be greedy’ while tech and AI fears run high?"
 ],
 "last_push": {
-"GOLD|0": "2026-12-10T21:58:05.810984+02:00",
+"GOLD|0": "2026-12-11T20:07:21.303682+02:00",
 "GOLD|1": "2026-12-11T16:41:22.602520+02:00",
 "USDJPY|0": "2026-12-03T16:04:11.991544+02:00",
 "USDJPY|1": "2026-12-10T17:18:09.782128+02:00",
@@ -1438,6 +1452,27 @@
 "a": "GOLD",
 "net": 0,
 "h": "Chicago Fed President Goolsbee worries that inflation is 'getting worse'",
+"pushed": false
+},
+{
+"t": "2026-12-11T20:07:21.303682+02:00",
+"a": "GOLD",
+"net": -1,
+"h": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
+"pushed": true
+},
+{
+"t": "2026-12-11T20:07:21.303682+02:00",
+"a": "USDJPY",
+"net": 1,
+"h": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
+"pushed": false
+},
+{
+"t": "2026-12-11T20:07:21.303682+02:00",
+"a": "NASDAQ",
+"net": -1,
+"h": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
 "pushed": false
 }
 ]
