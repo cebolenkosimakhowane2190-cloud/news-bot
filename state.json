@@ -1369,7 +1369,18 @@
 "‘Tis the season for cord adding. Why are some TV viewers plugging back in now?",
 "The stock market is sliding on a ‘buyers’ strike,’ and history says a 95% win rate could follow",
 "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
-"Investors hiding in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns"
+"Investors hiding in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns",
+"Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
+"Default risk: Private credit's $107 billion refinancing test looms as interest rates climb",
+"Last-mile delivery companies gain ground as retailers diversify carriers",
+"Principal Financial’s stock tumbles as Wall Street wakes up to cyber incident that is locking thousands of employees from their 401(k) plans",
+"A ‘buyer’s strike’ has gripped Wall Street. Only 29 S&P 500 stocks rose in Thursday’s selloff.",
+"‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I recover?",
+"A ‘buyers strike’ has gripped Wall Street. Only 29 S&P 500 stocks rose in Thursday’s selloff.",
+"Support for government stock-trading ban and corruption concerns grip post-election America, CNBC survey finds",
+"Where is the U.S. dollar headed after the latest Fed and inflation signals?",
+"Canadian dollar remains near 20-month low as Fed rate outlook props up greenback",
+"Citi advocates buying USD/CAD after dovish BoC, elevated U.S. CPI"
 ],
 "last_push": {
 "GOLD|0": "2026-12-10T21:58:05.810984+02:00",
@@ -1490,6 +1501,34 @@
 "a": "NASDAQ",
 "net": -1,
 "h": "Investors hiding in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns",
+"pushed": false
+},
+{
+"t": "2026-12-11T14:53:40.358881+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "Default risk: Private credit's $107 billion refinancing test looms as interest rates climb",
+"pushed": false
+},
+{
+"t": "2026-12-11T15:38:42.818066+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "Where is the U.S. dollar headed after the latest Fed and inflation signals?",
+"pushed": false
+},
+{
+"t": "2026-12-11T15:38:42.819331+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "Canadian dollar remains near 20-month low as Fed rate outlook props up greenback",
+"pushed": false
+},
+{
+"t": "2026-12-11T15:38:42.819522+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "Citi advocates buying USD/CAD after dovish BoC, elevated U.S. CPI",
 "pushed": false
 }
 ]
