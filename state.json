@@ -1348,7 +1348,11 @@
 "Asian currencies slide as dollar eyes seventh weekly gain; yen near four-month low",
 "Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
 "U.S. House advances resolution to halt Iran war as government shutdown looms",
-"Nvidia stock erases gains sparked by Jensen Huang’s surprise return"
+"Nvidia stock erases gains sparked by Jensen Huang’s surprise return",
+"Quantumania: How quantum computers work and why they could threaten digital security",
+"Asian FX pressured as dollar holds near 21-month high; yen faces intervention risk",
+"Global bonds surge as AI financing rout sends investors fleeing tech",
+"Indian investors pull out from domestic stock market as foreign capital makes record comeback"
 ],
 "last_push": {
 "GOLD|0": "2026-12-10T21:58:05.810984+02:00",
@@ -1379,5 +1383,13 @@
 "2026-12-10-18",
 "2026-12-11-7"
 ],
-"digest": []
+"digest": [
+{
+"t": "2026-12-11T09:06:23.450000+02:00",
+"a": "USDJPY",
+"net": -1,
+"h": "Asian FX pressured as dollar holds near 21-month high; yen faces intervention risk",
+"pushed": false
+}
+]
 }
