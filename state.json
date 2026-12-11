@@ -1359,11 +1359,21 @@
 "Bonds rally worldwide as AI funding scare sends investors running for safety",
 "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
 "Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks",
-"Chris Pratt and Katherine Schwarzenegger sell Pacific Palisades mansion for $17 million"
+"Chris Pratt and Katherine Schwarzenegger sell Pacific Palisades mansion for $17 million",
+"Oil prices fall 4% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+"IEA dims hopes for a 2027 oil supply rebound as tanker attacks threaten recovery",
+"Principal Financial stock tumbles as Wall Street wakes up to cyber incident that is locking thousands of employees from their 401(k) plans",
+"Dollar pauses below 21-month high yet eyes 7th weekly win",
+"Citi sees AUD/USD falling further amid risk-off pressures",
+"Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
+"‘Tis the season for cord adding. Why are some TV viewers plugging back in now?",
+"The stock market is sliding on a ‘buyers’ strike,’ and history says a 95% win rate could follow",
+"Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
+"Investors hiding in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns"
 ],
 "last_push": {
 "GOLD|0": "2026-12-10T21:58:05.810984+02:00",
-"GOLD|1": "2026-12-11T11:22:32.415696+02:00",
+"GOLD|1": "2026-12-11T13:50:05.728049+02:00",
 "USDJPY|0": "2026-12-03T16:04:11.991544+02:00",
 "USDJPY|1": "2026-12-10T17:18:09.782128+02:00",
 "NASDAQ|0": "2026-12-10T21:06:15.533047+02:00"
@@ -1438,6 +1448,48 @@
 "a": "NASDAQ",
 "net": -1,
 "h": "Investors hiding out in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns",
+"pushed": false
+},
+{
+"t": "2026-12-11T13:05:02.353318+02:00",
+"a": "GOLD",
+"net": 1,
+"h": "Oil prices fall 4% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+"pushed": true
+},
+{
+"t": "2026-12-11T13:05:02.353318+02:00",
+"a": "USDJPY",
+"net": -1,
+"h": "Oil prices fall 4% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+"pushed": false
+},
+{
+"t": "2026-12-11T13:05:02.353318+02:00",
+"a": "NASDAQ",
+"net": -1,
+"h": "Oil prices fall 4% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+"pushed": false
+},
+{
+"t": "2026-12-11T13:50:05.728049+02:00",
+"a": "GOLD",
+"net": 1,
+"h": "Investors hiding in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns",
+"pushed": true
+},
+{
+"t": "2026-12-11T13:50:05.728049+02:00",
+"a": "USDJPY",
+"net": -1,
+"h": "Investors hiding in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns",
+"pushed": false
+},
+{
+"t": "2026-12-11T13:50:05.728049+02:00",
+"a": "NASDAQ",
+"net": -1,
+"h": "Investors hiding in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns",
 "pushed": false
 }
 ]
