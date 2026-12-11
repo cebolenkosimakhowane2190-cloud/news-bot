@@ -1380,11 +1380,24 @@
 "Support for government stock-trading ban and corruption concerns grip post-election America, CNBC survey finds",
 "Where is the U.S. dollar headed after the latest Fed and inflation signals?",
 "Canadian dollar remains near 20-month low as Fed rate outlook props up greenback",
-"Citi advocates buying USD/CAD after dovish BoC, elevated U.S. CPI"
+"Citi advocates buying USD/CAD after dovish BoC, elevated U.S. CPI",
+"Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says",
+"Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey",
+"Who is Gadi Eisenkot, Israel’s new prime minister?",
+"Oil falls more than 5% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+"Jim Cramer's top 10 things to watch in the stock market Friday",
+"Gadi Eisenkot’s rise to power in Israel is sending oil prices tumbling as traders bet on end to Iran war",
+"Inside Texas’ AI data center boom: 286 projects and zero customers",
+"Which major currencies have the strongest setup for the next 6 to 12 months?",
+"Companies including American Express, McCormick warn of ongoing Principal benefits disruptions",
+"Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
+"Senate set to take up funding bill, hours before government shutdown deadline",
+"I inherited my dad’s Roth IRA five years ago. When did the clock start for me to empty it?",
+"Value investing has a huge lead over growth stocks in 2026 market. Is there still time to make a shift?"
 ],
 "last_push": {
 "GOLD|0": "2026-12-10T21:58:05.810984+02:00",
-"GOLD|1": "2026-12-11T13:50:05.728049+02:00",
+"GOLD|1": "2026-12-11T16:41:22.602520+02:00",
 "USDJPY|0": "2026-12-03T16:04:11.991544+02:00",
 "USDJPY|1": "2026-12-10T17:18:09.782128+02:00",
 "NASDAQ|0": "2026-12-10T21:06:15.533047+02:00"
@@ -1529,6 +1542,27 @@
 "a": "GOLD",
 "net": 0,
 "h": "Citi advocates buying USD/CAD after dovish BoC, elevated U.S. CPI",
+"pushed": false
+},
+{
+"t": "2026-12-11T16:41:22.602520+02:00",
+"a": "GOLD",
+"net": 1,
+"h": "Oil falls more than 5% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+"pushed": true
+},
+{
+"t": "2026-12-11T16:41:22.602520+02:00",
+"a": "USDJPY",
+"net": -1,
+"h": "Oil falls more than 5% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+"pushed": false
+},
+{
+"t": "2026-12-11T16:41:22.602520+02:00",
+"a": "NASDAQ",
+"net": -1,
+"h": "Oil falls more than 5% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
 "pushed": false
 }
 ]
