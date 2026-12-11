@@ -1345,17 +1345,19 @@
 "GameStop’s stock drops 13% after the company proposes more than doubling its share count",
 "Costco CEO says panic buying amid tech outages boosted sales, including of $1,300 massage chairs",
 "Costco keeps its comeback alive, and we’re raising our price target after a solid quarter",
-"Asian currencies slide as dollar eyes seventh weekly gain; yen near four-month low"
+"Asian currencies slide as dollar eyes seventh weekly gain; yen near four-month low",
+"Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+"U.S. House advances resolution to halt Iran war as government shutdown looms",
+"Nvidia stock erases gains sparked by Jensen Huang’s surprise return"
 ],
 "last_push": {
 "GOLD|0": "2026-12-10T21:58:05.810984+02:00",
-"GOLD|1": "2026-12-10T15:52:06.601625+02:00",
+"GOLD|1": "2026-12-11T07:07:36.859762+02:00",
 "USDJPY|0": "2026-12-03T16:04:11.991544+02:00",
 "USDJPY|1": "2026-12-10T17:18:09.782128+02:00",
 "NASDAQ|0": "2026-12-10T21:06:15.533047+02:00"
 },
 "sent_summaries": [
-"2026-12-01-7",
 "2026-12-01-18",
 "2026-12-02-7",
 "2026-12-02-18",
@@ -1374,106 +1376,8 @@
 "2026-12-09-7",
 "2026-12-09-18",
 "2026-12-10-7",
-"2026-12-10-18"
+"2026-12-10-18",
+"2026-12-11-7"
 ],
-"digest": [
-{
-"t": "2026-12-10T18:59:55.840697+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "Here's the inflation breakdown for November 2026 — in one chart",
-"pushed": false
-},
-{
-"t": "2026-12-10T20:26:12.792492+02:00",
-"a": "GOLD",
-"net": -1,
-"h": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
-"pushed": true
-},
-{
-"t": "2026-12-10T20:26:12.792492+02:00",
-"a": "USDJPY",
-"net": 1,
-"h": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
-"pushed": false
-},
-{
-"t": "2026-12-10T20:26:12.792492+02:00",
-"a": "NASDAQ",
-"net": -1,
-"h": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
-"pushed": false
-},
-{
-"t": "2026-12-10T20:26:12.906573+02:00",
-"a": "GOLD",
-"net": -1,
-"h": "Why the bull market is likely to survive the Fed’s latest interest-rate hike",
-"pushed": false
-},
-{
-"t": "2026-12-10T20:26:12.906573+02:00",
-"a": "USDJPY",
-"net": 1,
-"h": "Why the bull market is likely to survive the Fed’s latest interest-rate hike",
-"pushed": false
-},
-{
-"t": "2026-12-10T20:26:12.906573+02:00",
-"a": "NASDAQ",
-"net": -1,
-"h": "Why the bull market is likely to survive the Fed’s latest interest-rate hike",
-"pushed": false
-},
-{
-"t": "2026-12-10T21:06:15.533047+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "Fed rate hikes are flattening the yield curve again. Could a recession warning be next?",
-"pushed": false
-},
-{
-"t": "2026-12-10T21:06:15.533047+02:00",
-"a": "USDJPY",
-"net": 0,
-"h": "Fed rate hikes are flattening the yield curve again. Could a recession warning be next?",
-"pushed": false
-},
-{
-"t": "2026-12-10T21:06:15.533047+02:00",
-"a": "NASDAQ",
-"net": -2,
-"h": "Fed rate hikes are flattening the yield curve again. Could a recession warning be next?",
-"pushed": true
-},
-{
-"t": "2026-12-10T21:58:05.810984+02:00",
-"a": "GOLD",
-"net": -1,
-"h": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
-"pushed": true
-},
-{
-"t": "2026-12-10T21:58:05.810984+02:00",
-"a": "USDJPY",
-"net": 1,
-"h": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
-"pushed": false
-},
-{
-"t": "2026-12-10T21:58:05.810984+02:00",
-"a": "NASDAQ",
-"net": -1,
-"h": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
-"pushed": false
-},
-{
-"t": "2026-12-10T23:41:52.044975+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
-"pushed": false
-}
-]
+"digest": []
 }
