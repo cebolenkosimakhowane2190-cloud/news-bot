@@ -1451,17 +1451,18 @@
 "The next stock-market winners are already revealing themselves. Here’s where to look.",
 "Buffett's death may leave Berkshire Hathaway more vulnerable to activists, WSJ reports",
 "Congress avoided a government shutdown — but get ready for new budget battles next year",
-"Principal customer: I haven’t been able to see my 401(k) for days. How the late Norm Macdonald is helping me make sense of it all"
+"Principal customer: I haven’t been able to see my 401(k) for days. How the late Norm Macdonald is helping me make sense of it all",
+"New Medicaid work rules arrive in 2027. Here's who is affected and who may be exempt",
+"AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling"
 ],
 "last_push": {
-"GOLD|0": "2026-12-11T20:07:21.303682+02:00",
+"GOLD|0": "2026-12-12T17:52:03.994160+02:00",
 "GOLD|1": "2026-12-11T21:08:11.554721+02:00",
 "USDJPY|0": "2026-12-03T16:04:11.991544+02:00",
 "USDJPY|1": "2026-12-10T17:18:09.782128+02:00",
 "NASDAQ|0": "2026-12-10T21:06:15.533047+02:00"
 },
 "sent_summaries": [
-"2026-12-02-18",
 "2026-12-03-7",
 "2026-12-03-18",
 "2026-12-04-7",
@@ -1480,15 +1481,8 @@
 "2026-12-10-18",
 "2026-12-11-7",
 "2026-12-11-18",
-"2026-12-12-7"
+"2026-12-12-7",
+"2026-12-12-18"
 ],
-"digest": [
-{
-"t": "2026-12-12T15:08:07.065756+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "Trump's approval rating on inflation just hit a new all-time low, CNBC survey shows",
-"pushed": false
-}
-]
+"digest": []
 }
