@@ -1446,7 +1446,6 @@
 "NASDAQ|0": "2026-12-10T21:06:15.533047+02:00"
 },
 "sent_summaries": [
-"2026-12-02-7",
 "2026-12-02-18",
 "2026-12-03-7",
 "2026-12-03-18",
@@ -1465,85 +1464,8 @@
 "2026-12-10-7",
 "2026-12-10-18",
 "2026-12-11-7",
-"2026-12-11-18"
+"2026-12-11-18",
+"2026-12-12-7"
 ],
-"digest": [
-{
-"t": "2026-12-11T18:29:12.793094+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "Chicago Fed President Goolsbee worries that inflation is 'getting worse'",
-"pushed": false
-},
-{
-"t": "2026-12-11T20:07:21.303682+02:00",
-"a": "GOLD",
-"net": -1,
-"h": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
-"pushed": true
-},
-{
-"t": "2026-12-11T20:07:21.303682+02:00",
-"a": "USDJPY",
-"net": 1,
-"h": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
-"pushed": false
-},
-{
-"t": "2026-12-11T20:07:21.303682+02:00",
-"a": "NASDAQ",
-"net": -1,
-"h": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
-"pushed": false
-},
-{
-"t": "2026-12-11T21:08:11.554721+02:00",
-"a": "GOLD",
-"net": 1,
-"h": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
-"pushed": true
-},
-{
-"t": "2026-12-11T21:08:11.554721+02:00",
-"a": "USDJPY",
-"net": -1,
-"h": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
-"pushed": false
-},
-{
-"t": "2026-12-11T21:08:11.554721+02:00",
-"a": "NASDAQ",
-"net": -1,
-"h": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
-"pushed": false
-},
-{
-"t": "2026-12-11T21:53:13.816247+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
-"pushed": false
-},
-{
-"t": "2026-12-11T22:44:29.167703+02:00",
-"a": "GOLD",
-"net": 1,
-"h": "Oil falls 6% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
-"pushed": false
-},
-{
-"t": "2026-12-11T22:44:29.167703+02:00",
-"a": "USDJPY",
-"net": -1,
-"h": "Oil falls 6% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
-"pushed": false
-},
-{
-"t": "2026-12-11T22:44:29.167703+02:00",
-"a": "NASDAQ",
-"net": -1,
-"h": "Oil falls 6% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
-"pushed": false
-}
-]
+"digest": []
 }
