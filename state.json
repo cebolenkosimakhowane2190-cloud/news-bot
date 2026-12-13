@@ -1463,7 +1463,15 @@
 "BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall",
 "Auto industry slump gives booming defense sector a hiring boost",
 "Citi’s post-FOMC FX playbook: 2 currencies to sell against the dollar",
-"Goldman explains how to position in FX for more frequent growth shocks"
+"Goldman explains how to position in FX for more frequent growth shocks",
+"Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows",
+"AI is changing how shoppers find gifts this holiday season",
+"Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz",
+"Hedge funds gave an early hint about the rapid repricing of risk in the 2026 stock market",
+"Using AI can change the way you think, says neuroscientist: ‘You should be in control of what your brain is doing’",
+"Markets fear tighter Fed policy will choke economic growth. These gauges show it’s already happening.",
+"Principal customer: I haven’t been able to see my 401(k) for days. How a classic SNL skit is helping me make sense of it all",
+"Micron could bump Nvidia as the S&P 500’s top profit grower this year. Its next big test is this week."
 ],
 "last_push": {
 "GOLD|0": "2026-12-12T17:52:03.994160+02:00",
@@ -1500,6 +1508,13 @@
 "a": "GOLD",
 "net": 0,
 "h": "Citi’s post-FOMC FX playbook: 2 currencies to sell against the dollar",
+"pushed": false
+},
+{
+"t": "2026-12-13T16:19:56.609048+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "Markets fear tighter Fed policy will choke economic growth. These gauges show it’s already happening.",
 "pushed": false
 }
 ]
