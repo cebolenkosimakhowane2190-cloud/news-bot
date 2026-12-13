@@ -1461,7 +1461,9 @@
 "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
 "Trump signs funding bill to avoid government shutdown",
 "BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall",
-"Auto industry slump gives booming defense sector a hiring boost"
+"Auto industry slump gives booming defense sector a hiring boost",
+"Citi’s post-FOMC FX playbook: 2 currencies to sell against the dollar",
+"Goldman explains how to position in FX for more frequent growth shocks"
 ],
 "last_push": {
 "GOLD|0": "2026-12-12T17:52:03.994160+02:00",
@@ -1492,5 +1494,13 @@
 "2026-12-12-18",
 "2026-12-13-7"
 ],
-"digest": []
+"digest": [
+{
+"t": "2026-12-13T13:07:40.506560+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "Citi’s post-FOMC FX playbook: 2 currencies to sell against the dollar",
+"pushed": false
+}
+]
 }
