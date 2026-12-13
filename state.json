@@ -1471,7 +1471,11 @@
 "Using AI can change the way you think, says neuroscientist: ‘You should be in control of what your brain is doing’",
 "Markets fear tighter Fed policy will choke economic growth. These gauges show it’s already happening.",
 "Principal customer: I haven’t been able to see my 401(k) for days. How a classic SNL skit is helping me make sense of it all",
-"Micron could bump Nvidia as the S&P 500’s top profit grower this year. Its next big test is this week."
+"Micron could bump Nvidia as the S&P 500’s top profit grower this year. Its next big test is this week.",
+"What is neuralese? Why Microsoft is worried about how AI agents communicate",
+"Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+"4 big things we're watching in the stock market this week",
+"The No. 1 deathbed regret—and what people often don't understand about success until the end, according to a hospice nurse"
 ],
 "last_push": {
 "GOLD|0": "2026-12-12T17:52:03.994160+02:00",
@@ -1481,7 +1485,6 @@
 "NASDAQ|0": "2026-12-10T21:06:15.533047+02:00"
 },
 "sent_summaries": [
-"2026-12-03-18",
 "2026-12-04-7",
 "2026-12-04-18",
 "2026-12-05-7",
@@ -1500,22 +1503,8 @@
 "2026-12-11-18",
 "2026-12-12-7",
 "2026-12-12-18",
-"2026-12-13-7"
+"2026-12-13-7",
+"2026-12-13-18"
 ],
-"digest": [
-{
-"t": "2026-12-13T13:07:40.506560+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "Citi’s post-FOMC FX playbook: 2 currencies to sell against the dollar",
-"pushed": false
-},
-{
-"t": "2026-12-13T16:19:56.609048+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "Markets fear tighter Fed policy will choke economic growth. These gauges show it’s already happening.",
-"pushed": false
-}
-]
+"digest": []
 }
