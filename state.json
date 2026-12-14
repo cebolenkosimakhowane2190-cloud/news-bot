@@ -1550,7 +1550,15 @@
 "Feeling checked out at work? Here’s how to get your spark back.",
 "OpenAI rolls out AI that lets users control a computer by talking to it",
 "Apple stock is not cheap. Why it's still worth it in a market looking for value",
-"Loonie slips after Canadian headline CPI posts largest monthly fall since Dec 2022"
+"Loonie slips after Canadian headline CPI posts largest monthly fall since Dec 2022",
+"Principal says customers can view accounts after outage, but full functionality not yet restored",
+"Apple delays AI listening features for Apple Watch to 'address feedback'",
+"Options traders see big moves for Oracle's earnings. Here are the trades",
+"If AI volatility is wrecking your portfolio, check out this sleepy industrial giant, says Mike Khouw",
+"Senators push for an immediate halt of Nvidia AI chip sales to China and Southeast Asia",
+"Here’s how we will know if know U.S. inflation is starting to slow",
+"Judge dismisses criminal leak case against James Comey",
+"Google dives deeper into AI agents, while Disney welcomes TikTok videos"
 ],
 "last_push": {
 "GOLD|0": "2026-12-14T16:06:45.837442+02:00",
@@ -1587,6 +1595,13 @@
 "a": "GOLD",
 "net": 0,
 "h": "Loonie slips after Canadian headline CPI posts largest monthly fall since Dec 2022",
+"pushed": false
+},
+{
+"t": "2026-12-14T22:28:59.744211+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "Here’s how we will know if know U.S. inflation is starting to slow",
 "pushed": false
 }
 ]
