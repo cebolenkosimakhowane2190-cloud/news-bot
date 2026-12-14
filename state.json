@@ -1558,7 +1558,16 @@
 "Senators push for an immediate halt of Nvidia AI chip sales to China and Southeast Asia",
 "Here’s how we will know if know U.S. inflation is starting to slow",
 "Judge dismisses criminal leak case against James Comey",
-"Google dives deeper into AI agents, while Disney welcomes TikTok videos"
+"Google dives deeper into AI agents, while Disney welcomes TikTok videos",
+"Oracle stock pops on earnings beat and 80% jump in cloud revenue",
+"Should you skip your employer's 401(k)? Here's what financial planners say",
+"Oracle’s shares jump after earnings beat and new cloud deals",
+"Here’s how we will know if U.S. inflation is starting to slow",
+"Dollar climbs to kick off key week marked by Europe, UK, and Japan rate decisions",
+"Boeing’s turnaround hits turbulence as an engine fix threatens cash-flow ramp",
+"Stock-market selloff is nearing a critical breaking point, as analysts see few signs of imminent rebound ahead",
+"Why this stock-market correction still hasn’t hit bottom",
+"A new Social Security proposal would raise taxes — but also benefits for the ‘most vulnerable’"
 ],
 "last_push": {
 "GOLD|0": "2026-12-14T16:06:45.837442+02:00",
@@ -1602,6 +1611,27 @@
 "a": "GOLD",
 "net": 0,
 "h": "Here’s how we will know if know U.S. inflation is starting to slow",
+"pushed": false
+},
+{
+"t": "2026-12-14T23:32:09.477341+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "Here’s how we will know if U.S. inflation is starting to slow",
+"pushed": false
+},
+{
+"t": "2026-12-14T23:37:09.776310+02:00",
+"a": "GOLD",
+"net": -1,
+"h": "Dollar climbs to kick off key week marked by Europe, UK, and Japan rate decisions",
+"pushed": false
+},
+{
+"t": "2026-12-14T23:37:09.776310+02:00",
+"a": "USDJPY",
+"net": 1,
+"h": "Dollar climbs to kick off key week marked by Europe, UK, and Japan rate decisions",
 "pushed": false
 }
 ]
