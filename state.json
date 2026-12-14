@@ -1524,7 +1524,17 @@
 "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
 "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
 "Should you add gold to your portfolio in 2027?",
-"Jim Cramer's top 10 things to watch in the stock market Monday"
+"Jim Cramer's top 10 things to watch in the stock market Monday",
+"Stellantis plans to idle nine North American plants to cut inventories, costs",
+"ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
+"Hedge funds are all in on AI, allowing them to cut back-office staff, Goldman finds",
+"Invest in gold?: How the market, U.S. dollar and rates will influence 2027 pricing outlook",
+"Nvidia could be at ‘higher risk’ as neoclouds struggle with financing, an analyst says",
+"They landed jobs in one of the worst markets for new grads in years. Here’s how they did it.",
+"Inside Marc Benioff’s race to save Salesforce from existential software doom",
+"Invest in gold?: The pricing outlook for 2027 as the market, U.S. dollar and rates weigh on metals",
+"Surging demand for office space gives new life to the Chrysler Building",
+"Principal outage: Darden, Stanley Black & Decker flag 401(k) disruption"
 ],
 "last_push": {
 "GOLD|0": "2026-12-14T16:06:45.837442+02:00",
@@ -1534,7 +1544,6 @@
 "NASDAQ|0": "2026-12-10T21:06:15.533047+02:00"
 },
 "sent_summaries": [
-"2026-12-04-18",
 "2026-12-05-7",
 "2026-12-05-18",
 "2026-12-06-7",
@@ -1553,71 +1562,8 @@
 "2026-12-12-18",
 "2026-12-13-7",
 "2026-12-13-18",
-"2026-12-14-7"
+"2026-12-14-7",
+"2026-12-14-18"
 ],
-"digest": [
-{
-"t": "2026-12-14T12:21:56.684357+02:00",
-"a": "GOLD",
-"net": -1,
-"h": "U.S. Treasury yields edge higher as investors weigh further rates hikes",
-"pushed": true
-},
-{
-"t": "2026-12-14T12:21:56.684357+02:00",
-"a": "USDJPY",
-"net": 1,
-"h": "U.S. Treasury yields edge higher as investors weigh further rates hikes",
-"pushed": false
-},
-{
-"t": "2026-12-14T12:21:56.684357+02:00",
-"a": "NASDAQ",
-"net": -1,
-"h": "U.S. Treasury yields edge higher as investors weigh further rates hikes",
-"pushed": false
-},
-{
-"t": "2026-12-14T15:36:43.632343+02:00",
-"a": "GOLD",
-"net": -1,
-"h": "Treasuries hold near two-week highs as traders brace for global rate-hike blitz",
-"pushed": true
-},
-{
-"t": "2026-12-14T15:36:43.632343+02:00",
-"a": "USDJPY",
-"net": 1,
-"h": "Treasuries hold near two-week highs as traders brace for global rate-hike blitz",
-"pushed": false
-},
-{
-"t": "2026-12-14T15:36:43.632343+02:00",
-"a": "NASDAQ",
-"net": -1,
-"h": "Treasuries hold near two-week highs as traders brace for global rate-hike blitz",
-"pushed": false
-},
-{
-"t": "2026-12-14T16:06:45.837442+02:00",
-"a": "GOLD",
-"net": -1,
-"h": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
-"pushed": true
-},
-{
-"t": "2026-12-14T16:06:45.837442+02:00",
-"a": "USDJPY",
-"net": 1,
-"h": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
-"pushed": false
-},
-{
-"t": "2026-12-14T16:06:45.837442+02:00",
-"a": "NASDAQ",
-"net": -1,
-"h": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
-"pushed": false
-}
-]
+"digest": []
 }
