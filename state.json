@@ -1538,7 +1538,19 @@
 "Oracle set to report earnings after the bell. Investors are nervous about capital costs",
 "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
 "Jim Cramer says these are two stocks to buy for your kids",
-"Stellantis stock falls as automaker cuts North American production to reduce inventories, costs"
+"Stellantis stock falls as automaker cuts North American production to reduce inventories, costs",
+"Texas data centers could triple state electric grid demand and take up land nearly the size of Austin",
+"What is P-256 — and why are banks, governments and Big Tech on high alert",
+"Why value investor Bill Nygren says the S&P 500 should not be your only investment",
+"My late mother promised me her jewelry 10 years ago — now my sister wants ‘proof.’ What can I do?",
+"Boeing to cut more than 800 workers in Washington state",
+"Retirement-services company Athene is latest victim of sweeping cyberattacks compromising personal data",
+"Principal Financial says customers can log in and view their accounts after outage",
+"Subprime déjà vu? BofA sees 2008-style risks building amid the AI boom.",
+"Feeling checked out at work? Here’s how to get your spark back.",
+"OpenAI rolls out AI that lets users control a computer by talking to it",
+"Apple stock is not cheap. Why it's still worth it in a market looking for value",
+"Loonie slips after Canadian headline CPI posts largest monthly fall since Dec 2022"
 ],
 "last_push": {
 "GOLD|0": "2026-12-14T16:06:45.837442+02:00",
@@ -1569,5 +1581,13 @@
 "2026-12-14-7",
 "2026-12-14-18"
 ],
-"digest": []
+"digest": [
+{
+"t": "2026-12-14T21:38:08.456855+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "Loonie slips after Canadian headline CPI posts largest monthly fall since Dec 2022",
+"pushed": false
+}
+]
 }
