@@ -1485,7 +1485,9 @@
 "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
 "Boeing unveils order for up to 20 jets on the eve of U.S.-Vietnam trade pact",
 "India's largest airline cancels hundreds of flights amid global Microsoft outage",
-"Microsoft president warns lack of public trust could hold back AI innovation"
+"Microsoft president warns lack of public trust could hold back AI innovation",
+"Asia FX muted as dollar holds near 21-mth high ahead of c.bank-packed week",
+"Nvidia should do the chip sector a favor and cut its guidance, Klay’s Aadil Ebrahim says"
 ],
 "last_push": {
 "GOLD|0": "2026-12-12T17:52:03.994160+02:00",
@@ -1495,7 +1497,6 @@
 "NASDAQ|0": "2026-12-10T21:06:15.533047+02:00"
 },
 "sent_summaries": [
-"2026-12-04-7",
 "2026-12-04-18",
 "2026-12-05-7",
 "2026-12-05-18",
@@ -1514,22 +1515,8 @@
 "2026-12-12-7",
 "2026-12-12-18",
 "2026-12-13-7",
-"2026-12-13-18"
+"2026-12-13-18",
+"2026-12-14-7"
 ],
-"digest": [
-{
-"t": "2026-12-13T19:41:26.154803+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "Warsh killed the Fed put. Here's how that changes our approach to stocks",
-"pushed": false
-},
-{
-"t": "2026-12-14T01:06:57.693528+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "Fed's Warsh may not be able to avoid the Cook case much longer",
-"pushed": false
-}
-]
+"digest": []
 }
