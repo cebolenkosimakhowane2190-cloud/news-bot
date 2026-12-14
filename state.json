@@ -1491,10 +1491,21 @@
 "Meta outage disrupts Instagram, Facebook and WhatsApp",
 "Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins",
 "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates",
-"Dollar holds near 21-mth high ahead of c.bank-packed week"
+"Dollar holds near 21-mth high ahead of c.bank-packed week",
+"UK says Russia ‘almost certainly’ behind energy cyberattack",
+"BP agrees $3.6 billion deal to end more than 60 years of North Sea production",
+"US Treasurys edge higher as investors weigh further rates hikes",
+"The Triple-A slice of a bond is supposed to be Wall Street’s safest bet. A struggling Syracuse mall proves otherwise.",
+"Global bonds catch breath ahead of central bank gauntlet",
+"A rare Nasdaq-100 pattern has only flashed in four bear markets since 1990 — and now even Apple is showing signs of breakdown",
+"Last minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
+"U.S. Treasurys edge higher as investors weigh further rates hikes",
+"‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
+"U.S. Treasury yields edge higher as investors weigh further rates hikes",
+"Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her"
 ],
 "last_push": {
-"GOLD|0": "2026-12-12T17:52:03.994160+02:00",
+"GOLD|0": "2026-12-14T12:21:56.684357+02:00",
 "GOLD|1": "2026-12-11T21:08:11.554721+02:00",
 "USDJPY|0": "2026-12-03T16:04:11.991544+02:00",
 "USDJPY|1": "2026-12-10T17:18:09.782128+02:00",
@@ -1522,5 +1533,27 @@
 "2026-12-13-18",
 "2026-12-14-7"
 ],
-"digest": []
+"digest": [
+{
+"t": "2026-12-14T12:21:56.684357+02:00",
+"a": "GOLD",
+"net": -1,
+"h": "U.S. Treasury yields edge higher as investors weigh further rates hikes",
+"pushed": true
+},
+{
+"t": "2026-12-14T12:21:56.684357+02:00",
+"a": "USDJPY",
+"net": 1,
+"h": "U.S. Treasury yields edge higher as investors weigh further rates hikes",
+"pushed": false
+},
+{
+"t": "2026-12-14T12:21:56.684357+02:00",
+"a": "NASDAQ",
+"net": -1,
+"h": "U.S. Treasury yields edge higher as investors weigh further rates hikes",
+"pushed": false
+}
+]
 }
