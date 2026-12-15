@@ -1581,7 +1581,10 @@
 "Asia FX weakens as yuan falls on soft data; dollar hits 21-mth high",
 "Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways",
 "G20 meeting tests a U.S.-China relationship that looks likely to deteriorate further",
-"Dollar at 21-mth high ahead of c.bank deluge; yuan falls on soft Nov data"
+"Dollar at 21-mth high ahead of c.bank deluge; yuan falls on soft Nov data",
+"Treasury yields steady as traders brace for wholesale inflation data",
+"Sterling hits lowest since April 2025 as dollar clings to 21-month peak",
+"A winning European hedge fund shares its top five stock picks — and the high-flying pharma it’s betting against"
 ],
 "last_push": {
 "GOLD|0": "2026-12-14T16:06:45.837442+02:00",
@@ -1612,5 +1615,13 @@
 "2026-12-14-18",
 "2026-12-15-7"
 ],
-"digest": []
+"digest": [
+{
+"t": "2026-12-15T10:32:34.318931+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "Treasury yields steady as traders brace for wholesale inflation data",
+"pushed": false
+}
+]
 }
