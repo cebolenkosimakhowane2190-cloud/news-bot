@@ -1576,7 +1576,10 @@
 "Why Oracle’s earnings beat could bring good news for the AI trade",
 "China's economy shows continued weakness in November as key economic indicators disappoint",
 "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it’s mine. What can I do?",
-"Read the email threatening to end the Lakers' TV deal"
+"Read the email threatening to end the Lakers' TV deal",
+"Nvidia shares erase all gains since Jensen Huang returned as CEO",
+"Asia FX weakens as yuan falls on soft data; dollar hits 21-mth high",
+"Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways"
 ],
 "last_push": {
 "GOLD|0": "2026-12-14T16:06:45.837442+02:00",
@@ -1586,7 +1589,6 @@
 "NASDAQ|0": "2026-12-10T21:06:15.533047+02:00"
 },
 "sent_summaries": [
-"2026-12-05-7",
 "2026-12-05-18",
 "2026-12-06-7",
 "2026-12-06-18",
@@ -1605,43 +1607,8 @@
 "2026-12-13-7",
 "2026-12-13-18",
 "2026-12-14-7",
-"2026-12-14-18"
+"2026-12-14-18",
+"2026-12-15-7"
 ],
-"digest": [
-{
-"t": "2026-12-14T21:38:08.456855+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "Loonie slips after Canadian headline CPI posts largest monthly fall since Dec 2022",
-"pushed": false
-},
-{
-"t": "2026-12-14T22:28:59.744211+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "Here’s how we will know if know U.S. inflation is starting to slow",
-"pushed": false
-},
-{
-"t": "2026-12-14T23:32:09.477341+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "Here’s how we will know if U.S. inflation is starting to slow",
-"pushed": false
-},
-{
-"t": "2026-12-14T23:37:09.776310+02:00",
-"a": "GOLD",
-"net": -1,
-"h": "Dollar climbs to kick off key week marked by Europe, UK, and Japan rate decisions",
-"pushed": false
-},
-{
-"t": "2026-12-14T23:37:09.776310+02:00",
-"a": "USDJPY",
-"net": 1,
-"h": "Dollar climbs to kick off key week marked by Europe, UK, and Japan rate decisions",
-"pushed": false
-}
-]
+"digest": []
 }
