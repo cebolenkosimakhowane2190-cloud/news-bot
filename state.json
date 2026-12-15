@@ -1644,7 +1644,18 @@
 "Canadian dollar ticks up as greenback dips on mixed U.S. producer inflation data",
 "People from all walks of life are using AI more than ever before, CNBC survey finds",
 "Tesla’s stock gains as investors cheer a big milestone in Europe",
-"A blood test that screens for several cancers could soon be covered by Medicare"
+"A blood test that screens for several cancers could soon be covered by Medicare",
+"Investors can pick up extra yield in these 'quintessential' tax-free bonds",
+"Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
+"Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
+"Principal’s 401(k) accounts are back online after outage. What to check when you log in",
+"How falling oil prices can take pressure off the Fed and help stocks",
+"As the AI trade cracks, Apple's options are doing something unusual. Here's one way to play it",
+"Nasdaq-100 forms ‘death cross’ in worrying sign for tech stocks",
+"Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
+"IRS staffing shortages limit in-person help for taxpayers, federal watchdog says",
+"Micron’s earnings will put a new memory-chip debate on display as downturn fears creep in",
+"What’s a smart way to ask for more severance pay? I’m scared they’ll retract the offer and just fire me."
 ],
 "last_push": {
 "GOLD|0": "2026-12-15T20:41:27.222293+02:00",
@@ -1723,6 +1734,13 @@
 "a": "GOLD",
 "net": 0,
 "h": "Canadian dollar ticks up as greenback dips on mixed U.S. producer inflation data",
+"pushed": false
+},
+{
+"t": "2026-12-15T22:09:55.833983+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "How falling oil prices can take pressure off the Fed and help stocks",
 "pushed": false
 }
 ]
