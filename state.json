@@ -1584,7 +1584,16 @@
 "Dollar at 21-mth high ahead of c.bank deluge; yuan falls on soft Nov data",
 "Treasury yields steady as traders brace for wholesale inflation data",
 "Sterling hits lowest since April 2025 as dollar clings to 21-month peak",
-"A winning European hedge fund shares its top five stock picks — and the high-flying pharma it’s betting against"
+"A winning European hedge fund shares its top five stock picks — and the high-flying pharma it’s betting against",
+"Exxon told senators a proposed oil windfall tax would raise fuel costs",
+"Western leaders confront Putin over Ukraine war at Trump’s G20 summit",
+"JPMorgan and Jefferies slash 2027 S&P 500 targets as Kevin Warsh’s Fed clouds the outlook",
+"‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our success?",
+"Citi sees further yen strength against the Australian dollar",
+"Coalition of 24 states seek to halt federal regulator’s prediction market rule",
+"German bunds pause after longest rally since 2015 ahead of ECB",
+"Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
+"Goldman Sachs holds EUR/USD forecast at 1.08, sees no reversal ahead"
 ],
 "last_push": {
 "GOLD|0": "2026-12-14T16:06:45.837442+02:00",
@@ -1621,6 +1630,13 @@
 "a": "GOLD",
 "net": 0,
 "h": "Treasury yields steady as traders brace for wholesale inflation data",
+"pushed": false
+},
+{
+"t": "2026-12-15T12:33:00.133892+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "JPMorgan and Jefferies slash 2027 S&P 500 targets as Kevin Warsh’s Fed clouds the outlook",
 "pushed": false
 }
 ]
