@@ -1655,7 +1655,17 @@
 "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
 "IRS staffing shortages limit in-person help for taxpayers, federal watchdog says",
 "Micron’s earnings will put a new memory-chip debate on display as downturn fears creep in",
-"What’s a smart way to ask for more severance pay? I’m scared they’ll retract the offer and just fire me."
+"What’s a smart way to ask for more severance pay? I’m scared they’ll retract the offer and just fire me.",
+"UnitedHealth issues mixed 2027 outlook as it cuts costs",
+"Trump talks up fusion’s ‘tremendous potential’ a day after Trump Media shareholders OK fusion-company merger",
+"Dow and Nasdaq turn negative for 2026 as sellers seize control of the stock market",
+"Dollar halts relentless rally after mixed U.S. producer inflation report",
+"H&R Block to pay $5 million in refunds in free tax filing settlement",
+"Rand Paul’s new proposal: No Social Security for the children of rich people",
+"SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
+"UnitedHealth issues mixed 2027 outlook as it works on turnaround",
+"Kalshi asks Supreme Court to send rulings on sports contracts back to appeals courts",
+"Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’"
 ],
 "last_push": {
 "GOLD|0": "2026-12-15T20:41:27.222293+02:00",
@@ -1741,6 +1751,20 @@
 "a": "GOLD",
 "net": 0,
 "h": "How falling oil prices can take pressure off the Fed and help stocks",
+"pushed": false
+},
+{
+"t": "2026-12-15T23:40:20.291938+02:00",
+"a": "GOLD",
+"net": -1,
+"h": "Dollar halts relentless rally after mixed U.S. producer inflation report",
+"pushed": false
+},
+{
+"t": "2026-12-15T23:40:20.291938+02:00",
+"a": "USDJPY",
+"net": 1,
+"h": "Dollar halts relentless rally after mixed U.S. producer inflation report",
 "pushed": false
 }
 ]
