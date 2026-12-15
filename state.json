@@ -1593,11 +1593,23 @@
 "Coalition of 24 states seek to halt federal regulator’s prediction market rule",
 "German bunds pause after longest rally since 2015 ahead of ECB",
 "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
-"Goldman Sachs holds EUR/USD forecast at 1.08, sees no reversal ahead"
+"Goldman Sachs holds EUR/USD forecast at 1.08, sees no reversal ahead",
+"Pfizer unveils soft 2027 forecast, expecting $5 billion hit from patent expirations",
+"Apple starts shipping first U.S.-made Mac minis from Houston",
+"Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
+"Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why.",
+"Despite the stock-market selloff, fund managers are still bullish. And that’s why Bank of America is still bearish.",
+"Europe just cleared Tesla’s assisted-driving software — with a few notable catches",
+"Nvidia reportedly gives Amazon extra time to pay billions for AI chips — testing the AI boom",
+"Higher gift prices loom over holiday shopping, but few shoppers plan to spend more, CNBC survey finds",
+"Santoli: How the stock market lost its mojo instead of getting a normal year-end bid",
+"Gold and bitcoin buckled in 2026 as bond yields rose. Here is how the ‘store of value’ debate is shifting.",
+"Stocks are in correction. A recession signal is close.",
+"Australian central bank sells almost half its gold reserves as U.S. dollar strength weighs"
 ],
 "last_push": {
-"GOLD|0": "2026-12-14T16:06:45.837442+02:00",
-"GOLD|1": "2026-12-11T21:08:11.554721+02:00",
+"GOLD|0": "2026-12-15T14:33:14.021445+02:00",
+"GOLD|1": "2026-12-15T14:38:14.448500+02:00",
 "USDJPY|0": "2026-12-03T16:04:11.991544+02:00",
 "USDJPY|1": "2026-12-10T17:18:09.782128+02:00",
 "NASDAQ|0": "2026-12-10T21:06:15.533047+02:00"
@@ -1637,6 +1649,55 @@
 "a": "GOLD",
 "net": 0,
 "h": "JPMorgan and Jefferies slash 2027 S&P 500 targets as Kevin Warsh’s Fed clouds the outlook",
+"pushed": false
+},
+{
+"t": "2026-12-15T14:23:13.284732+02:00",
+"a": "NASDAQ",
+"net": 1,
+"h": "Nvidia reportedly gives Amazon extra time to pay billions for AI chips — testing the AI boom",
+"pushed": false
+},
+{
+"t": "2026-12-15T14:33:14.021445+02:00",
+"a": "GOLD",
+"net": -1,
+"h": "Gold and bitcoin buckled in 2026 as bond yields rose. Here is how the ‘store of value’ debate is shifting.",
+"pushed": true
+},
+{
+"t": "2026-12-15T14:33:14.021445+02:00",
+"a": "USDJPY",
+"net": 1,
+"h": "Gold and bitcoin buckled in 2026 as bond yields rose. Here is how the ‘store of value’ debate is shifting.",
+"pushed": false
+},
+{
+"t": "2026-12-15T14:33:14.021445+02:00",
+"a": "NASDAQ",
+"net": -1,
+"h": "Gold and bitcoin buckled in 2026 as bond yields rose. Here is how the ‘store of value’ debate is shifting.",
+"pushed": false
+},
+{
+"t": "2026-12-15T14:38:14.448500+02:00",
+"a": "GOLD",
+"net": 1,
+"h": "Stocks are in correction. A recession signal is close.",
+"pushed": true
+},
+{
+"t": "2026-12-15T14:38:14.448500+02:00",
+"a": "USDJPY",
+"net": -1,
+"h": "Stocks are in correction. A recession signal is close.",
+"pushed": false
+},
+{
+"t": "2026-12-15T14:38:14.448500+02:00",
+"a": "NASDAQ",
+"net": -1,
+"h": "Stocks are in correction. A recession signal is close.",
 "pushed": false
 }
 ]
