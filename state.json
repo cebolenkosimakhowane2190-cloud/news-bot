@@ -1636,10 +1636,18 @@
 "Gas prices fall to the lowest since early March but are stubbornly high for mid-December",
 "Lakers accuse Charter of possible ‘theft’ after company threatens to shut down TV deal: Read the letter",
 "Here's what Jim Cramer says Nvidia must do after the stock hit a 1-year low",
-"Trump talks up nuclear fusion’s ‘tremendous potential’ a day after Trump Media shareholders OK fusion-company merger"
+"Trump talks up nuclear fusion’s ‘tremendous potential’ a day after Trump Media shareholders OK fusion-company merger",
+"New York Fed President Williams points to more rate hikes, cites AI's impact",
+"Oracle pops 10% as analysts applaud earnings momentum",
+"How Harvard prof, top Obama economist Jason Furman is tweaking Vanguard portfolio to save on taxes",
+"Principal's 401(k) outage shows how retirement savers are 'at the mercy' of their providers—here's what you can do",
+"Canadian dollar ticks up as greenback dips on mixed U.S. producer inflation data",
+"People from all walks of life are using AI more than ever before, CNBC survey finds",
+"Tesla’s stock gains as investors cheer a big milestone in Europe",
+"A blood test that screens for several cancers could soon be covered by Medicare"
 ],
 "last_push": {
-"GOLD|0": "2026-12-15T18:19:44.480437+02:00",
+"GOLD|0": "2026-12-15T20:41:27.222293+02:00",
 "GOLD|1": "2026-12-15T16:16:00.175193+02:00",
 "USDJPY|0": "2026-12-03T16:04:11.991544+02:00",
 "USDJPY|1": "2026-12-10T17:18:09.782128+02:00",
@@ -1687,6 +1695,34 @@
 "a": "NASDAQ",
 "net": -1,
 "h": "10-year Treasury yield ticks higher after November core producer prices were higher than expected",
+"pushed": false
+},
+{
+"t": "2026-12-15T20:41:27.222293+02:00",
+"a": "GOLD",
+"net": -1,
+"h": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+"pushed": true
+},
+{
+"t": "2026-12-15T20:41:27.222293+02:00",
+"a": "USDJPY",
+"net": 1,
+"h": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+"pushed": false
+},
+{
+"t": "2026-12-15T20:41:27.222293+02:00",
+"a": "NASDAQ",
+"net": -1,
+"h": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+"pushed": false
+},
+{
+"t": "2026-12-15T21:11:28.083772+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "Canadian dollar ticks up as greenback dips on mixed U.S. producer inflation data",
 "pushed": false
 }
 ]
