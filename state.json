@@ -1623,17 +1623,25 @@
 "Property Play: Startup raises $41 million to put mini data centers inside existing office buildings, hotels and warehouses",
 "We're buying more of a newer position as the market enters oversold territory",
 "My best friend paused paying off her $61,000 in student loans for years. Here’s what experts say she should do.",
-"AI boom adds to stubborn U.S. inflation, wholesale-price report shows"
+"AI boom adds to stubborn U.S. inflation, wholesale-price report shows",
+"Layoff and buyout packages are shrinking: How workers can negotiate better terms",
+"Principal Financial’s 401(k) plans are back online following cybersecurity outage",
+"Broadcom’s stock is this analyst’s top chip pick as Anthropic and OpenAI spend enormous amounts",
+"Nvidia reportedly gives Amazon extra time to pay billions for chips — testing the AI boom",
+"How ‘Magic: The Gathering’ went from a niche card game to a $600 million franchise",
+"Airbus to increase fuselage production in the U.S. with big North Carolina expansion",
+"10-year Treasury yield ticks higher after November core producer prices were higher than expected",
+"Warren Buffett left 99% of his estate to charity — but that’s not even the most surprising part of his will",
+"Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group."
 ],
 "last_push": {
-"GOLD|0": "2026-12-15T16:51:02.395037+02:00",
+"GOLD|0": "2026-12-15T18:19:44.480437+02:00",
 "GOLD|1": "2026-12-15T16:16:00.175193+02:00",
 "USDJPY|0": "2026-12-03T16:04:11.991544+02:00",
 "USDJPY|1": "2026-12-10T17:18:09.782128+02:00",
 "NASDAQ|0": "2026-12-10T21:06:15.533047+02:00"
 },
 "sent_summaries": [
-"2026-12-05-18",
 "2026-12-06-7",
 "2026-12-06-18",
 "2026-12-07-7",
@@ -1652,161 +1660,29 @@
 "2026-12-13-18",
 "2026-12-14-7",
 "2026-12-14-18",
-"2026-12-15-7"
+"2026-12-15-7",
+"2026-12-15-18"
 ],
 "digest": [
 {
-"t": "2026-12-15T10:32:34.318931+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "Treasury yields steady as traders brace for wholesale inflation data",
-"pushed": false
-},
-{
-"t": "2026-12-15T12:33:00.133892+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "JPMorgan and Jefferies slash 2027 S&P 500 targets as Kevin Warsh’s Fed clouds the outlook",
-"pushed": false
-},
-{
-"t": "2026-12-15T14:23:13.284732+02:00",
-"a": "NASDAQ",
-"net": 1,
-"h": "Nvidia reportedly gives Amazon extra time to pay billions for AI chips — testing the AI boom",
-"pushed": false
-},
-{
-"t": "2026-12-15T14:33:14.021445+02:00",
+"t": "2026-12-15T18:19:44.480437+02:00",
 "a": "GOLD",
 "net": -1,
-"h": "Gold and bitcoin buckled in 2026 as bond yields rose. Here is how the ‘store of value’ debate is shifting.",
+"h": "10-year Treasury yield ticks higher after November core producer prices were higher than expected",
 "pushed": true
 },
 {
-"t": "2026-12-15T14:33:14.021445+02:00",
+"t": "2026-12-15T18:19:44.480437+02:00",
 "a": "USDJPY",
 "net": 1,
-"h": "Gold and bitcoin buckled in 2026 as bond yields rose. Here is how the ‘store of value’ debate is shifting.",
+"h": "10-year Treasury yield ticks higher after November core producer prices were higher than expected",
 "pushed": false
 },
 {
-"t": "2026-12-15T14:33:14.021445+02:00",
+"t": "2026-12-15T18:19:44.480437+02:00",
 "a": "NASDAQ",
 "net": -1,
-"h": "Gold and bitcoin buckled in 2026 as bond yields rose. Here is how the ‘store of value’ debate is shifting.",
-"pushed": false
-},
-{
-"t": "2026-12-15T14:38:14.448500+02:00",
-"a": "GOLD",
-"net": 1,
-"h": "Stocks are in correction. A recession signal is close.",
-"pushed": true
-},
-{
-"t": "2026-12-15T14:38:14.448500+02:00",
-"a": "USDJPY",
-"net": -1,
-"h": "Stocks are in correction. A recession signal is close.",
-"pushed": false
-},
-{
-"t": "2026-12-15T14:38:14.448500+02:00",
-"a": "NASDAQ",
-"net": -1,
-"h": "Stocks are in correction. A recession signal is close.",
-"pushed": false
-},
-{
-"t": "2026-12-15T16:15:59.983592+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "Canada inflation cools to 2.4%, boosting odds of a rate hike pause — for now",
-"pushed": false
-},
-{
-"t": "2026-12-15T16:16:00.028727+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "Wholesale prices fall in November due to cheaper oil, but inflation isn’t getting any better",
-"pushed": false
-},
-{
-"t": "2026-12-15T16:16:00.175193+02:00",
-"a": "GOLD",
-"net": 1,
-"h": "Treasury yields edge up as hot core producer prices offset softer annual inflation",
-"pushed": true
-},
-{
-"t": "2026-12-15T16:16:00.175193+02:00",
-"a": "USDJPY",
-"net": -1,
-"h": "Treasury yields edge up as hot core producer prices offset softer annual inflation",
-"pushed": false
-},
-{
-"t": "2026-12-15T16:16:00.175193+02:00",
-"a": "NASDAQ",
-"net": 1,
-"h": "Treasury yields edge up as hot core producer prices offset softer annual inflation",
-"pushed": false
-},
-{
-"t": "2026-12-15T16:16:00.435093+02:00",
-"a": "GOLD",
-"net": -1,
-"h": "Dollar holds on to gains after mixed U.S. producer inflation report",
-"pushed": true
-},
-{
-"t": "2026-12-15T16:16:00.435093+02:00",
-"a": "USDJPY",
-"net": 1,
-"h": "Dollar holds on to gains after mixed U.S. producer inflation report",
-"pushed": false
-},
-{
-"t": "2026-12-15T16:21:00.819802+02:00",
-"a": "GOLD",
-"net": -1,
-"h": "AI boom adds to stubborn U.S. inflation, wholesale price report shows",
-"pushed": false
-},
-{
-"t": "2026-12-15T16:21:00.819802+02:00",
-"a": "USDJPY",
-"net": 1,
-"h": "AI boom adds to stubborn U.S. inflation, wholesale price report shows",
-"pushed": false
-},
-{
-"t": "2026-12-15T16:21:00.819802+02:00",
-"a": "NASDAQ",
-"net": -1,
-"h": "AI boom adds to stubborn U.S. inflation, wholesale price report shows",
-"pushed": false
-},
-{
-"t": "2026-12-15T16:51:02.395037+02:00",
-"a": "GOLD",
-"net": -1,
-"h": "AI boom adds to stubborn U.S. inflation, wholesale-price report shows",
-"pushed": true
-},
-{
-"t": "2026-12-15T16:51:02.395037+02:00",
-"a": "USDJPY",
-"net": 1,
-"h": "AI boom adds to stubborn U.S. inflation, wholesale-price report shows",
-"pushed": false
-},
-{
-"t": "2026-12-15T16:51:02.395037+02:00",
-"a": "NASDAQ",
-"net": -1,
-"h": "AI boom adds to stubborn U.S. inflation, wholesale-price report shows",
+"h": "10-year Treasury yield ticks higher after November core producer prices were higher than expected",
 "pushed": false
 }
 ]
