@@ -1670,7 +1670,9 @@
 "What the Uncle Nearest case teaches founders about telling investors the truth",
 "Starbucks CEO says the coffee giant's turnaround is gaining steam",
 "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
-"Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang"
+"Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
+"Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+"Trump says 'Putin wants to make a deal,' but Zelenskyy likely does not, as EU urges Moscow to end war"
 ],
 "last_push": {
 "GOLD|0": "2026-12-15T20:41:27.222293+02:00",
@@ -1680,7 +1682,6 @@
 "NASDAQ|0": "2026-12-10T21:06:15.533047+02:00"
 },
 "sent_summaries": [
-"2026-12-06-7",
 "2026-12-06-18",
 "2026-12-07-7",
 "2026-12-07-18",
@@ -1699,78 +1700,8 @@
 "2026-12-14-7",
 "2026-12-14-18",
 "2026-12-15-7",
-"2026-12-15-18"
+"2026-12-15-18",
+"2026-12-16-7"
 ],
-"digest": [
-{
-"t": "2026-12-15T18:19:44.480437+02:00",
-"a": "GOLD",
-"net": -1,
-"h": "10-year Treasury yield ticks higher after November core producer prices were higher than expected",
-"pushed": true
-},
-{
-"t": "2026-12-15T18:19:44.480437+02:00",
-"a": "USDJPY",
-"net": 1,
-"h": "10-year Treasury yield ticks higher after November core producer prices were higher than expected",
-"pushed": false
-},
-{
-"t": "2026-12-15T18:19:44.480437+02:00",
-"a": "NASDAQ",
-"net": -1,
-"h": "10-year Treasury yield ticks higher after November core producer prices were higher than expected",
-"pushed": false
-},
-{
-"t": "2026-12-15T20:41:27.222293+02:00",
-"a": "GOLD",
-"net": -1,
-"h": "New York Fed President Williams points to more rate hikes, cites AI's impact",
-"pushed": true
-},
-{
-"t": "2026-12-15T20:41:27.222293+02:00",
-"a": "USDJPY",
-"net": 1,
-"h": "New York Fed President Williams points to more rate hikes, cites AI's impact",
-"pushed": false
-},
-{
-"t": "2026-12-15T20:41:27.222293+02:00",
-"a": "NASDAQ",
-"net": -1,
-"h": "New York Fed President Williams points to more rate hikes, cites AI's impact",
-"pushed": false
-},
-{
-"t": "2026-12-15T21:11:28.083772+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "Canadian dollar ticks up as greenback dips on mixed U.S. producer inflation data",
-"pushed": false
-},
-{
-"t": "2026-12-15T22:09:55.833983+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "How falling oil prices can take pressure off the Fed and help stocks",
-"pushed": false
-},
-{
-"t": "2026-12-15T23:40:20.291938+02:00",
-"a": "GOLD",
-"net": -1,
-"h": "Dollar halts relentless rally after mixed U.S. producer inflation report",
-"pushed": false
-},
-{
-"t": "2026-12-15T23:40:20.291938+02:00",
-"a": "USDJPY",
-"net": 1,
-"h": "Dollar halts relentless rally after mixed U.S. producer inflation report",
-"pushed": false
-}
-]
+"digest": []
 }
