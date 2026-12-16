@@ -1678,7 +1678,11 @@
 "‘Putin wants to make a deal,’ Trump says, but Zelenskyy likely does not",
 "Treasury yields steady ahead of retail sales data as stock sell-off drives bond demand",
 "Dollar holds at 21-mth peak as rate hike bets persist; c.banks awaited",
-"Did New York Fed President John Williams just tip the central bank’s hand? Goldman Sachs thinks so."
+"Did New York Fed President John Williams just tip the central bank’s hand? Goldman Sachs thinks so.",
+"Euro yields steady before ECB hike as AI rout counters U.S. inflation sting",
+"The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
+"Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
+"The 2027 market surprises that could catch investors off guard: $50 oil, surging silver and a Japanese bond boom"
 ],
 "last_push": {
 "GOLD|0": "2026-12-16T09:48:10.742399+02:00",
@@ -1736,6 +1740,13 @@
 "a": "GOLD",
 "net": 0,
 "h": "Did New York Fed President John Williams just tip the central bank’s hand? Goldman Sachs thinks so.",
+"pushed": false
+},
+{
+"t": "2026-12-16T11:52:04.015336+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "Euro yields steady before ECB hike as AI rout counters U.S. inflation sting",
 "pushed": false
 }
 ]
