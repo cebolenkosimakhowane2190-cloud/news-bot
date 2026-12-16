@@ -1745,19 +1745,23 @@
 "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
 "Software stocks could stage a comeback next year — and these 6 were just named top picks",
 "We're buying more of this high-quality stock as its sell-off continues",
-"How AI helped us plan a trip to Italy on our Social Security budget — and save hundreds of dollars",
-"The 'Santa Claus' rally looks in doubt. Here's how to hedge",
-"Defuse a tense work conversation in just 5 words, says expert: It makes people ‘less defensive’",
-"Don’t blame your doctor for being burned out and distracted. Take these steps instead to make sure you’re heard.",
-"Is bitcoin’s slump an AI-driven existential threat or just normal market noise?",
-"Bitcoin is trading 31% below its fair-value estimate. Why contrarian investors see a buying opportunity.",
 "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
+"The 'Santa Claus' rally looks in doubt. Here's how to hedge",
 "Use 5 phrases to respond to family 'guilt traps' during the holidays—without causing a fight, says Harvard-trained psychologist",
-"AI oversight bill proposes an FDA-like regulatory agency for industry"
+"AI oversight bill proposes an FDA-like regulatory agency for industry",
+"Bitcoin is trading 31% below its fair-value estimate. Why contrarian investors see a buying opportunity.",
+"Don’t blame your doctor for being burned out and distracted. Take these steps instead to make sure you’re heard.",
+"How AI helped us plan a trip to Italy on our Social Security budget — and save hundreds of dollars",
+"Bond-market warnings about an economic slowdown are growing louder by the day",
+"Here’s how to get your spark back at work",
+"Principal CEO: Signs ‘AI was involved’ in cyberattack",
+"Missed RMDs cost Americans over $1 billion a year. Here’s an easy fix.",
+"A massive trade just happened in Anthropic. Watch Options Action live",
+"Loonie slips, hovers near March 2025 lows amid surge in U.S. dollar"
 ],
 "last_push": {
 "GOLD|0": "2026-12-16T19:11:03.163502+02:00",
-"GOLD|1": "2026-12-15T16:16:00.175193+02:00",
+"GOLD|1": "2026-12-16T20:53:16.556632+02:00",
 "USDJPY|0": "2026-12-03T16:04:11.991544+02:00",
 "USDJPY|1": "2026-12-10T17:18:09.782128+02:00",
 "NASDAQ|0": "2026-12-10T21:06:15.533047+02:00"
@@ -1804,6 +1808,27 @@
 "a": "NASDAQ",
 "net": -1,
 "h": "Fed rate hikes may not quickly bring down inflation — and could damage the economy instead",
+"pushed": false
+},
+{
+"t": "2026-12-16T20:53:16.556632+02:00",
+"a": "GOLD",
+"net": 1,
+"h": "Bond-market warnings about an economic slowdown are growing louder by the day",
+"pushed": true
+},
+{
+"t": "2026-12-16T20:53:16.556632+02:00",
+"a": "USDJPY",
+"net": -1,
+"h": "Bond-market warnings about an economic slowdown are growing louder by the day",
+"pushed": false
+},
+{
+"t": "2026-12-16T20:53:16.556632+02:00",
+"a": "NASDAQ",
+"net": -1,
+"h": "Bond-market warnings about an economic slowdown are growing louder by the day",
 "pushed": false
 }
 ]
