@@ -1732,17 +1732,22 @@
 "No boom, no bust: GM, Ford lose U.S. share as Cox forecasts slow sales growth in 2027",
 "Google unveils new AI cybersecurity model that it says is so powerful you aren’t allowed to use it",
 "Universal is bringing a Sphere venue to its Orlando Epic Universe park",
-"Your doctor is probably distracted. How to make them listen to you anyway.",
+"$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
+"United Airlines taps former American exec Raja to run lucrative loyalty program",
 "Jim Cramer's key to this oversold market and the chip stock 'you want to own'",
+"Micron’s stock pops as the company reveals an $8.5 billion chip deal with Apple",
+"‘I cannot get my head around spending’: I retired at 45 with $5 million and no kids — yet I only splurge on business-class flights",
 "Fed rate hikes may not quickly bring down inflation — and could damage the economy instead",
 "Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
-"‘I cannot get my head around spending’: I retired at 45 with $5 million and no kids — yet I only splurge on business-class flights",
-"Micron’s stock pops as the company reveals an $8.5 billion chip deal with Apple",
-"$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
-"United Airlines taps former American exec Raja to run lucrative loyalty program"
+"Your doctor is probably distracted. How to make them listen to you anyway.",
+"Nvidia’s stock edges higher, but the company’s challenges are mounting",
+"Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
+"Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
+"Software stocks could stage a comeback next year — and these 6 were just named top picks",
+"We're buying more of this high-quality stock as its sell-off continues"
 ],
 "last_push": {
-"GOLD|0": "2026-12-16T18:45:43.566713+02:00",
+"GOLD|0": "2026-12-16T19:11:03.163502+02:00",
 "GOLD|1": "2026-12-15T16:16:00.175193+02:00",
 "USDJPY|0": "2026-12-03T16:04:11.991544+02:00",
 "USDJPY|1": "2026-12-10T17:18:09.782128+02:00",
@@ -1772,21 +1777,21 @@
 ],
 "digest": [
 {
-"t": "2026-12-16T18:45:43.566713+02:00",
+"t": "2026-12-16T19:11:03.163502+02:00",
 "a": "GOLD",
 "net": -1,
 "h": "Fed rate hikes may not quickly bring down inflation — and could damage the economy instead",
 "pushed": true
 },
 {
-"t": "2026-12-16T18:45:43.566713+02:00",
+"t": "2026-12-16T19:11:03.163502+02:00",
 "a": "USDJPY",
 "net": 1,
 "h": "Fed rate hikes may not quickly bring down inflation — and could damage the economy instead",
 "pushed": false
 },
 {
-"t": "2026-12-16T18:45:43.566713+02:00",
+"t": "2026-12-16T19:11:03.163502+02:00",
 "a": "NASDAQ",
 "net": -1,
 "h": "Fed rate hikes may not quickly bring down inflation — and could damage the economy instead",
