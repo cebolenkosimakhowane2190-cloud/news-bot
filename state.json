@@ -1677,7 +1677,8 @@
 "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
 "‘Putin wants to make a deal,’ Trump says, but Zelenskyy likely does not",
 "Treasury yields steady ahead of retail sales data as stock sell-off drives bond demand",
-"Dollar holds at 21-mth peak as rate hike bets persist; c.banks awaited"
+"Dollar holds at 21-mth peak as rate hike bets persist; c.banks awaited",
+"Did New York Fed President John Williams just tip the central bank’s hand? Goldman Sachs thinks so."
 ],
 "last_push": {
 "GOLD|0": "2026-12-16T09:48:10.742399+02:00",
@@ -1728,6 +1729,13 @@
 "a": "NASDAQ",
 "net": -1,
 "h": "Dollar holds at 21-mth peak as rate hike bets persist; c.banks awaited",
+"pushed": false
+},
+{
+"t": "2026-12-16T11:29:53.897068+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "Did New York Fed President John Williams just tip the central bank’s hand? Goldman Sachs thinks so.",
 "pushed": false
 }
 ]
