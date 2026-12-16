@@ -1682,10 +1682,17 @@
 "Euro yields steady before ECB hike as AI rout counters U.S. inflation sting",
 "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
 "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
-"The 2027 market surprises that could catch investors off guard: $50 oil, surging silver and a Japanese bond boom"
+"The 2027 market surprises that could catch investors off guard: $50 oil, surging silver and a Japanese bond boom",
+"‘We want to avoid any costly mistakes’: My son will receive $300,000 from a lawsuit. How can he minimize his taxes?",
+"Why there is still time for a Santa Claus rally despite an 11% S&P 500 pullback, according to this veteran strategist",
+"Trump's handling of AI gets low marks from most voters, CNBC survey shows",
+"Citi sees NZD/JPY falling below ¥80 in coming months",
+"The scandal that ‘shook Warren to his core’ — and why Buffett passed on Nvidia, according to longtime Berkshire insider Todd Combs",
+"Trump made a fortune in crypto. Now billions in family wealth are evaporating",
+"Dollar holds 21-month peak on Fed hike bets; Sterling slips on soft UK CPI"
 ],
 "last_push": {
-"GOLD|0": "2026-12-16T09:48:10.742399+02:00",
+"GOLD|0": "2026-12-16T13:09:35.104847+02:00",
 "GOLD|1": "2026-12-15T16:16:00.175193+02:00",
 "USDJPY|0": "2026-12-03T16:04:11.991544+02:00",
 "USDJPY|1": "2026-12-10T17:18:09.782128+02:00",
@@ -1747,6 +1754,27 @@
 "a": "GOLD",
 "net": 0,
 "h": "Euro yields steady before ECB hike as AI rout counters U.S. inflation sting",
+"pushed": false
+},
+{
+"t": "2026-12-16T13:09:35.104847+02:00",
+"a": "GOLD",
+"net": -1,
+"h": "Dollar holds 21-month peak on Fed hike bets; Sterling slips on soft UK CPI",
+"pushed": true
+},
+{
+"t": "2026-12-16T13:09:35.104847+02:00",
+"a": "USDJPY",
+"net": 1,
+"h": "Dollar holds 21-month peak on Fed hike bets; Sterling slips on soft UK CPI",
+"pushed": false
+},
+{
+"t": "2026-12-16T13:09:35.104847+02:00",
+"a": "NASDAQ",
+"net": -1,
+"h": "Dollar holds 21-month peak on Fed hike bets; Sterling slips on soft UK CPI",
 "pushed": false
 }
 ]
