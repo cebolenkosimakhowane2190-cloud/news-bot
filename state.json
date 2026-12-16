@@ -1768,7 +1768,13 @@
 "I’m an ER doctor. Here’s what to do if your doctor is distracted and your symptoms get brushed off.",
 "Howard Lutnick will testify Thursday. He's already started answering questions",
 "Disney’s ABC renews ‘Jimmy Kimmel Live!’ for one year",
-"These hardware stocks look like the safest bets in an ‘AI doomsday’ scenario, analyst says"
+"These hardware stocks look like the safest bets in an ‘AI doomsday’ scenario, analyst says",
+"Charles Schwab's thinkorswim trading platform experiencing outage",
+"Dollar jumps amid elevated Fed rate hike expectations, weighs on euro and sterling",
+"I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+"Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000",
+"Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
+"For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year"
 ],
 "last_push": {
 "GOLD|0": "2026-12-16T19:11:03.163502+02:00",
@@ -1840,6 +1846,27 @@
 "a": "NASDAQ",
 "net": -1,
 "h": "Bond-market warnings about an economic slowdown are growing louder by the day",
+"pushed": false
+},
+{
+"t": "2026-12-16T23:09:44.066384+02:00",
+"a": "GOLD",
+"net": -2,
+"h": "Dollar jumps amid elevated Fed rate hike expectations, weighs on euro and sterling",
+"pushed": false
+},
+{
+"t": "2026-12-16T23:09:44.066384+02:00",
+"a": "USDJPY",
+"net": 2,
+"h": "Dollar jumps amid elevated Fed rate hike expectations, weighs on euro and sterling",
+"pushed": false
+},
+{
+"t": "2026-12-16T23:09:44.066384+02:00",
+"a": "NASDAQ",
+"net": -1,
+"h": "Dollar jumps amid elevated Fed rate hike expectations, weighs on euro and sterling",
 "pushed": false
 }
 ]
