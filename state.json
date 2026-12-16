@@ -1723,17 +1723,24 @@
 "Two battered silver miners are joining forces in a $2.6 billion deal. Here’s what it means for the beaten-down metal.",
 "Property Play: Major technology partnership announced to make buildings healthier",
 "Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low",
-"Samsung ups Texas investment to $133 billion, will build three more chip fabs"
+"Samsung ups Texas investment to $133 billion, will build three more chip fabs",
+"WNBA MVP A'ja Wilson says the league needs a ‘player-first’ commissioner",
+"Not-so-merry Christmas? U.S. economy appears to stumble at the end of the year.",
+"Global central banks are poised for a rare wave of synchronized rate hikes. Here is what markets expect.",
+"Nvidia’s stock rallies, but the company’s challenges are mounting",
+"Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
+"No boom, no bust: GM, Ford lose U.S. share as Cox forecasts slow sales growth in 2027",
+"Google unveils new AI cybersecurity model that it says is so powerful you aren’t allowed to use it",
+"Universal is bringing a Sphere venue to its Orlando Epic Universe park"
 ],
 "last_push": {
-"GOLD|0": "2026-12-16T15:49:38.873135+02:00",
+"GOLD|0": "2026-12-16T17:45:43.703323+02:00",
 "GOLD|1": "2026-12-15T16:16:00.175193+02:00",
 "USDJPY|0": "2026-12-03T16:04:11.991544+02:00",
 "USDJPY|1": "2026-12-10T17:18:09.782128+02:00",
 "NASDAQ|0": "2026-12-10T21:06:15.533047+02:00"
 },
 "sent_summaries": [
-"2026-12-06-18",
 "2026-12-07-7",
 "2026-12-07-18",
 "2026-12-08-7",
@@ -1752,78 +1759,8 @@
 "2026-12-14-18",
 "2026-12-15-7",
 "2026-12-15-18",
-"2026-12-16-7"
+"2026-12-16-7",
+"2026-12-16-18"
 ],
-"digest": [
-{
-"t": "2026-12-16T09:48:10.742399+02:00",
-"a": "GOLD",
-"net": -1,
-"h": "Dollar holds at 21-mth peak as rate hike bets persist; c.banks awaited",
-"pushed": true
-},
-{
-"t": "2026-12-16T09:48:10.742399+02:00",
-"a": "USDJPY",
-"net": 1,
-"h": "Dollar holds at 21-mth peak as rate hike bets persist; c.banks awaited",
-"pushed": false
-},
-{
-"t": "2026-12-16T09:48:10.742399+02:00",
-"a": "NASDAQ",
-"net": -1,
-"h": "Dollar holds at 21-mth peak as rate hike bets persist; c.banks awaited",
-"pushed": false
-},
-{
-"t": "2026-12-16T11:29:53.897068+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "Did New York Fed President John Williams just tip the central bank’s hand? Goldman Sachs thinks so.",
-"pushed": false
-},
-{
-"t": "2026-12-16T11:52:04.015336+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "Euro yields steady before ECB hike as AI rout counters U.S. inflation sting",
-"pushed": false
-},
-{
-"t": "2026-12-16T13:09:35.104847+02:00",
-"a": "GOLD",
-"net": -1,
-"h": "Dollar holds 21-month peak on Fed hike bets; Sterling slips on soft UK CPI",
-"pushed": true
-},
-{
-"t": "2026-12-16T13:09:35.104847+02:00",
-"a": "USDJPY",
-"net": 1,
-"h": "Dollar holds 21-month peak on Fed hike bets; Sterling slips on soft UK CPI",
-"pushed": false
-},
-{
-"t": "2026-12-16T13:09:35.104847+02:00",
-"a": "NASDAQ",
-"net": -1,
-"h": "Dollar holds 21-month peak on Fed hike bets; Sterling slips on soft UK CPI",
-"pushed": false
-},
-{
-"t": "2026-12-16T15:49:38.873135+02:00",
-"a": "GOLD",
-"net": -1,
-"h": "Dollar holds gains after flat U.S. retail sales; sterling slips on soft UK CPI",
-"pushed": true
-},
-{
-"t": "2026-12-16T15:49:38.873135+02:00",
-"a": "USDJPY",
-"net": 1,
-"h": "Dollar holds gains after flat U.S. retail sales; sterling slips on soft UK CPI",
-"pushed": false
-}
-]
+"digest": []
 }
