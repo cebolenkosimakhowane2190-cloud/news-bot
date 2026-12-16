@@ -1702,10 +1702,22 @@
 "Why AstraZeneca just bet $11 billion on a tiny corner of the obesity market",
 "The Senate is set to hammer Howard Lutnick over Nvidia tomorrow. Here’s the possible danger to markets.",
 "Apple is capping Siri AI just as it gives users more reasons to try it",
-"Microsoft, Apple and Alphabet need new dividend playbooks for the AI age, analyst says"
+"Microsoft, Apple and Alphabet need new dividend playbooks for the AI age, analyst says",
+"Is Warren Buffett’s will transparent in a good way — or ‘a little crazy’?",
+"U.S. yields bounce off 3-week lows as 10-year snaps 5-day rally",
+"Plunging gas prices give shoppers a boost. Retail sales rose sharply in November.",
+"Principal Financial and Allstate say its outages were no big deal. The stock market says otherwise.",
+"Dollar holds gains after flat U.S. retail sales; sterling slips on soft UK CPI",
+"UnitedHealth restructures PBM as standalone unit, issues mixed 2027 outlook",
+"American Airlines hikes frequent flyer status requirements for the first time in years. Here's what's changing",
+"‘We want to avoid costly mistakes’: My son will receive a $300,000 settlement. How does he protect it from the IRS?",
+"Plunging gas prices give shoppers a boost. Retail sales rose sharply and pointed to a strong economy.",
+"‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?",
+"My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it’s mine.",
+"Apple announces $8.5 billion deal with Micron for memory"
 ],
 "last_push": {
-"GOLD|0": "2026-12-16T13:09:35.104847+02:00",
+"GOLD|0": "2026-12-16T15:49:38.873135+02:00",
 "GOLD|1": "2026-12-15T16:16:00.175193+02:00",
 "USDJPY|0": "2026-12-03T16:04:11.991544+02:00",
 "USDJPY|1": "2026-12-10T17:18:09.782128+02:00",
@@ -1788,6 +1800,20 @@
 "a": "NASDAQ",
 "net": -1,
 "h": "Dollar holds 21-month peak on Fed hike bets; Sterling slips on soft UK CPI",
+"pushed": false
+},
+{
+"t": "2026-12-16T15:49:38.873135+02:00",
+"a": "GOLD",
+"net": -1,
+"h": "Dollar holds gains after flat U.S. retail sales; sterling slips on soft UK CPI",
+"pushed": true
+},
+{
+"t": "2026-12-16T15:49:38.873135+02:00",
+"a": "USDJPY",
+"net": 1,
+"h": "Dollar holds gains after flat U.S. retail sales; sterling slips on soft UK CPI",
 "pushed": false
 }
 ]
