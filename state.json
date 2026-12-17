@@ -1801,11 +1801,16 @@
 "ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market",
 "From the U.S. to the EU: India's trade deals stand to supercharge its exports, boost currency",
 "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
-"Euro yields hold steady ahead of expected ECB, BoE rate hikes"
+"Euro yields hold steady ahead of expected ECB, BoE rate hikes",
+"Jeep maker Stellantis falls behind Renault in market cap as Chinese competition bites",
+"The stock market is pricing in almost double the recession risk that Wall Street economists see",
+"Citi sees USD/JPY falling to ¥145 by end of 2027",
+"Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China",
+"‘I can afford it’: My brother asked me for $2,000 to buy his children Christmas gifts. Do I say yes?"
 ],
 "last_push": {
 "GOLD|0": "2026-12-16T19:11:03.163502+02:00",
-"GOLD|1": "2026-12-16T20:53:16.556632+02:00",
+"GOLD|1": "2026-12-17T11:57:05.829095+02:00",
 "USDJPY|0": "2026-12-03T16:04:11.991544+02:00",
 "USDJPY|1": "2026-12-10T17:18:09.782128+02:00",
 "NASDAQ|0": "2026-12-10T21:06:15.533047+02:00"
@@ -1832,5 +1837,27 @@
 "2026-12-16-18",
 "2026-12-17-7"
 ],
-"digest": []
+"digest": [
+{
+"t": "2026-12-17T11:57:05.829095+02:00",
+"a": "GOLD",
+"net": 1,
+"h": "The stock market is pricing in almost double the recession risk that Wall Street economists see",
+"pushed": true
+},
+{
+"t": "2026-12-17T11:57:05.829095+02:00",
+"a": "USDJPY",
+"net": -1,
+"h": "The stock market is pricing in almost double the recession risk that Wall Street economists see",
+"pushed": false
+},
+{
+"t": "2026-12-17T11:57:05.829095+02:00",
+"a": "NASDAQ",
+"net": -1,
+"h": "The stock market is pricing in almost double the recession risk that Wall Street economists see",
+"pushed": false
+}
+]
 }
