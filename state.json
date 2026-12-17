@@ -1881,7 +1881,14 @@
 "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
 "Cyberattacks disrupt unemployment claims and payments. Here’s where workers face delays",
 "Nvidia’s stock books its biggest gain since the day of Jensen Huang’s return as CEO",
-"Census data flashes a warning for Social Security and healthcare"
+"Census data flashes a warning for Social Security and healthcare",
+"Micron beats on earnings as revenue more than quadruples. Stock still drops",
+"GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts",
+"FIFA confirms 2030 and 2034 men's World Cups will air on Netflix in the U.S.",
+"Dollar rally halts amid surge in stocks; euro, pound rise after rate decisions",
+"Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide",
+"Nike’s earnings test Wall Street’s patience with a turnaround that’s taking years to manifest",
+"For the first time since the 1930s, more people left the U.S. than moved here. Here’s what it means for Social Security."
 ],
 "last_push": {
 "GOLD|0": "2026-12-17T15:29:31.952163+02:00",
@@ -1974,6 +1981,20 @@
 "a": "NASDAQ",
 "net": -1,
 "h": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
+"pushed": false
+},
+{
+"t": "2026-12-18T00:19:31.999066+02:00",
+"a": "GOLD",
+"net": -1,
+"h": "Dollar rally halts amid surge in stocks; euro, pound rise after rate decisions",
+"pushed": false
+},
+{
+"t": "2026-12-18T00:19:31.999066+02:00",
+"a": "USDJPY",
+"net": 1,
+"h": "Dollar rally halts amid surge in stocks; euro, pound rise after rate decisions",
 "pushed": false
 }
 ]
