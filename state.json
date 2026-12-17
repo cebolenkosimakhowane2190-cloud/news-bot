@@ -1829,7 +1829,16 @@
 "European Central Bank follows Fed with rate hike after surprise UK hold",
 "The soup aisle is getting a makeover thanks to America’s unyielding quest for protein",
 "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
-"Lutnick defends his handling of Nvidia’s advanced chips at Senate hearing, touting his ‘much, much stronger’ rules"
+"Lutnick defends his handling of Nvidia’s advanced chips at Senate hearing, touting his ‘much, much stronger’ rules",
+"The VIP events topping the calendar for the ultra-wealthy in 2027",
+"U.S. yields hit 1-week highs as Fed hawks, ECB hike fuel prolonged inflation fear",
+"Crypto thefts double to $10 billion in 2026 after record Binance heist, researchers say",
+"‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+"JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
+"SpaceX shares could reach Trump Accounts Tuesday, Musk says",
+"Proptech funding falls in 2026, but construction is a clear winner",
+"ECB hikes, Bank of England pauses. They split on one key question, and Fed officials are divided, too.",
+"Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat"
 ],
 "last_push": {
 "GOLD|0": "2026-12-17T15:29:31.952163+02:00",
@@ -1943,6 +1952,27 @@
 "a": "GOLD",
 "net": 0,
 "h": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
+"pushed": false
+},
+{
+"t": "2026-12-17T16:30:50.626054+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "U.S. yields hit 1-week highs as Fed hawks, ECB hike fuel prolonged inflation fear",
+"pushed": false
+},
+{
+"t": "2026-12-17T16:50:51.991947+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "ECB hikes, Bank of England pauses. They split on one key question, and Fed officials are divided, too.",
+"pushed": false
+},
+{
+"t": "2026-12-17T17:00:52.448536+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
 "pushed": false
 }
 ]
