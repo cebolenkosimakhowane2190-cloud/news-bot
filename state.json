@@ -1848,17 +1848,23 @@
 "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
 "Nvidia’s stock heads for its biggest gain since the day of Jensen Huang’s return",
 "House votes to override Trump veto of Epstein files bill",
-"Lutnick hit with bipartisan backlash as he defends his handling of Nvidia’s advanced chips at Senate hearing"
+"Lutnick hit with bipartisan backlash as he defends his handling of Nvidia’s advanced chips at Senate hearing",
+"Gen Z and millennials are saving in their 401(k)s earlier than any generation before them. So why are they raiding them?",
+"AI boom is driving up the cost of critical U.S. imports at the fastest pace on record",
+"Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
+"Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
+"We're adding to our position in a consumer stock that's out of favor",
+"How to protect your money and data from AI threats — and prepare for outages",
+"Why AMD and Broadcom are among Wells Fargo’s top chip stocks for next year — but Micron isn’t"
 ],
 "last_push": {
 "GOLD|0": "2026-12-17T15:29:31.952163+02:00",
-"GOLD|1": "2026-12-17T11:57:05.829095+02:00",
+"GOLD|1": "2026-12-17T18:18:25.775969+02:00",
 "USDJPY|0": "2026-12-03T16:04:11.991544+02:00",
 "USDJPY|1": "2026-12-10T17:18:09.782128+02:00",
 "NASDAQ|0": "2026-12-10T21:06:15.533047+02:00"
 },
 "sent_summaries": [
-"2026-12-07-18",
 "2026-12-08-7",
 "2026-12-08-18",
 "2026-12-09-7",
@@ -1877,112 +1883,29 @@
 "2026-12-15-18",
 "2026-12-16-7",
 "2026-12-16-18",
-"2026-12-17-7"
+"2026-12-17-7",
+"2026-12-17-18"
 ],
 "digest": [
 {
-"t": "2026-12-17T11:57:05.829095+02:00",
+"t": "2026-12-17T18:18:25.775969+02:00",
 "a": "GOLD",
 "net": 1,
-"h": "The stock market is pricing in almost double the recession risk that Wall Street economists see",
+"h": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
 "pushed": true
 },
 {
-"t": "2026-12-17T11:57:05.829095+02:00",
+"t": "2026-12-17T18:18:25.775969+02:00",
 "a": "USDJPY",
 "net": -1,
-"h": "The stock market is pricing in almost double the recession risk that Wall Street economists see",
+"h": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
 "pushed": false
 },
 {
-"t": "2026-12-17T11:57:05.829095+02:00",
+"t": "2026-12-17T18:18:25.775969+02:00",
 "a": "NASDAQ",
 "net": -1,
-"h": "The stock market is pricing in almost double the recession risk that Wall Street economists see",
-"pushed": false
-},
-{
-"t": "2026-12-17T14:11:44.500642+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "Bank of England holds interest rates at 4%, against expectations",
-"pushed": false
-},
-{
-"t": "2026-12-17T14:16:44.796174+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "Peterson: The Fed's $5 trillion-a-day payment system has never been hacked. AI is raising new fears",
-"pushed": false
-},
-{
-"t": "2026-12-17T15:29:31.952163+02:00",
-"a": "GOLD",
-"net": -1,
-"h": "European Central Bank follows Fed with interest rate hike",
-"pushed": true
-},
-{
-"t": "2026-12-17T15:29:31.952163+02:00",
-"a": "USDJPY",
-"net": 1,
-"h": "European Central Bank follows Fed with interest rate hike",
-"pushed": false
-},
-{
-"t": "2026-12-17T15:29:31.952163+02:00",
-"a": "NASDAQ",
-"net": -1,
-"h": "European Central Bank follows Fed with interest rate hike",
-"pushed": false
-},
-{
-"t": "2026-12-17T15:44:33.138700+02:00",
-"a": "GOLD",
-"net": -1,
-"h": "European Central Bank follows Fed with rate hike after surprise UK hold",
-"pushed": false
-},
-{
-"t": "2026-12-17T15:44:33.138700+02:00",
-"a": "USDJPY",
-"net": 1,
-"h": "European Central Bank follows Fed with rate hike after surprise UK hold",
-"pushed": false
-},
-{
-"t": "2026-12-17T15:44:33.138700+02:00",
-"a": "NASDAQ",
-"net": -1,
-"h": "European Central Bank follows Fed with rate hike after surprise UK hold",
-"pushed": false
-},
-{
-"t": "2026-12-17T15:54:33.826679+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
-"pushed": false
-},
-{
-"t": "2026-12-17T16:30:50.626054+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "U.S. yields hit 1-week highs as Fed hawks, ECB hike fuel prolonged inflation fear",
-"pushed": false
-},
-{
-"t": "2026-12-17T16:50:51.991947+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "ECB hikes, Bank of England pauses. They split on one key question, and Fed officials are divided, too.",
-"pushed": false
-},
-{
-"t": "2026-12-17T17:00:52.448536+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+"h": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
 "pushed": false
 }
 ]
