@@ -1782,8 +1782,13 @@
 "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan",
 "Jim Cramer explains why Wall Street needs some bad news — but not too much of it",
 "‘We were basically flying blind’ — Schwab customers bristle as popular Thinkorswim desktop platform hit with outage",
+"Senate passes bill banning Chinese automakers in U.S.",
 "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
-"Inside India newsletter: Trump wants a Boeing boom in India. Its airlines may not be ready"
+"Inside India newsletter: Trump wants a Boeing boom in India. Its airlines may not be ready",
+"My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
+"Microsoft and Amazon join Trump's voluntary AI safety pact",
+"U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
+"Europe’s major central banks poised to follow the Fed with year-end rate hikes"
 ],
 "last_push": {
 "GOLD|0": "2026-12-16T19:11:03.163502+02:00",
@@ -1876,6 +1881,27 @@
 "a": "NASDAQ",
 "net": -1,
 "h": "Dollar jumps amid elevated Fed rate hike expectations, weighs on euro and sterling",
+"pushed": false
+},
+{
+"t": "2026-12-17T03:53:33.273515+02:00",
+"a": "GOLD",
+"net": -1,
+"h": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+"pushed": false
+},
+{
+"t": "2026-12-17T03:53:33.273515+02:00",
+"a": "USDJPY",
+"net": 1,
+"h": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+"pushed": false
+},
+{
+"t": "2026-12-17T03:53:33.273515+02:00",
+"a": "NASDAQ",
+"net": -1,
+"h": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
 "pushed": false
 }
 ]
