@@ -1811,14 +1811,18 @@
 "Dollar holds near 21-month high; Euro, pound at 18-month lows before rate calls",
 "New York City Council votes on delivery bill Amazon has fought for months",
 "Milan-listed Stellantis shares fall nearly 5% as investors question turnaround strategy",
+"Moderna, Merck say individualized cancer vaccine showed promising early signs in bladder cancer trial",
 "TikTok fined $2 billion by EU over ‘harmful’ addictive app design",
+"Bank of England holds interest rates at 4%, against expectations",
+"Stellantis hits fresh low as China competition bites, investors question turnaround plan",
+"Moderna’s stock soars as cancer vaccine developed with Merck shows ‘encouraging’ results in bladder cancer",
 "Amazon’s CEO says AWS can become a $1 trillion business — if it can stomach a $220 billion bill first",
 "Bond investors aren’t getting paid enough for deficit risks and the AI debt market is ‘shaky,’ warns the founder of a $21 billion hedge fund",
-"Stellantis hits fresh low as China competition bites, investors question turnaround plan",
-"Moderna, Merck say individualized cancer vaccine showed promising early signs in bladder cancer trial",
-"Moderna stock jumps 40% after individualized cancer vaccine with Merck shows promising signs in bladder cancer trial",
-"Moderna’s stock soars as cancer vaccine developed with Merck shows ‘encouraging’ results in bladder cancer",
-"Bank of England holds interest rates at 4%, against expectations"
+"Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
+"Peterson: The Fed's $5 trillion-a-day payment system has never been hacked. AI is raising new fears",
+"Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
+"The two months that could shape Jensen Huang’s future at Nvidia. Here’s why Lutnick’s testimony matters.",
+"Senate passes bill banning Chinese automakers in U.S. until at least 2042"
 ],
 "last_push": {
 "GOLD|0": "2026-12-16T19:11:03.163502+02:00",
@@ -1872,10 +1876,17 @@
 "pushed": false
 },
 {
-"t": "2026-12-17T14:06:33.886714+02:00",
+"t": "2026-12-17T14:11:44.500642+02:00",
 "a": "GOLD",
 "net": 0,
 "h": "Bank of England holds interest rates at 4%, against expectations",
+"pushed": false
+},
+{
+"t": "2026-12-17T14:16:44.796174+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "Peterson: The Fed's $5 trillion-a-day payment system has never been hacked. AI is raising new fears",
 "pushed": false
 }
 ]
