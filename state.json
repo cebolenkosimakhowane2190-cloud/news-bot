@@ -1802,7 +1802,6 @@
 "NASDAQ|0": "2026-12-10T21:06:15.533047+02:00"
 },
 "sent_summaries": [
-"2026-12-07-7",
 "2026-12-07-18",
 "2026-12-08-7",
 "2026-12-08-18",
@@ -1821,92 +1820,8 @@
 "2026-12-15-7",
 "2026-12-15-18",
 "2026-12-16-7",
-"2026-12-16-18"
+"2026-12-16-18",
+"2026-12-17-7"
 ],
-"digest": [
-{
-"t": "2026-12-16T19:11:03.163502+02:00",
-"a": "GOLD",
-"net": -1,
-"h": "Fed rate hikes may not quickly bring down inflation — and could damage the economy instead",
-"pushed": true
-},
-{
-"t": "2026-12-16T19:11:03.163502+02:00",
-"a": "USDJPY",
-"net": 1,
-"h": "Fed rate hikes may not quickly bring down inflation — and could damage the economy instead",
-"pushed": false
-},
-{
-"t": "2026-12-16T19:11:03.163502+02:00",
-"a": "NASDAQ",
-"net": -1,
-"h": "Fed rate hikes may not quickly bring down inflation — and could damage the economy instead",
-"pushed": false
-},
-{
-"t": "2026-12-16T20:53:16.556632+02:00",
-"a": "GOLD",
-"net": 1,
-"h": "Bond-market warnings about an economic slowdown are growing louder by the day",
-"pushed": true
-},
-{
-"t": "2026-12-16T20:53:16.556632+02:00",
-"a": "USDJPY",
-"net": -1,
-"h": "Bond-market warnings about an economic slowdown are growing louder by the day",
-"pushed": false
-},
-{
-"t": "2026-12-16T20:53:16.556632+02:00",
-"a": "NASDAQ",
-"net": -1,
-"h": "Bond-market warnings about an economic slowdown are growing louder by the day",
-"pushed": false
-},
-{
-"t": "2026-12-16T23:09:44.066384+02:00",
-"a": "GOLD",
-"net": -2,
-"h": "Dollar jumps amid elevated Fed rate hike expectations, weighs on euro and sterling",
-"pushed": false
-},
-{
-"t": "2026-12-16T23:09:44.066384+02:00",
-"a": "USDJPY",
-"net": 2,
-"h": "Dollar jumps amid elevated Fed rate hike expectations, weighs on euro and sterling",
-"pushed": false
-},
-{
-"t": "2026-12-16T23:09:44.066384+02:00",
-"a": "NASDAQ",
-"net": -1,
-"h": "Dollar jumps amid elevated Fed rate hike expectations, weighs on euro and sterling",
-"pushed": false
-},
-{
-"t": "2026-12-17T03:58:44.603451+02:00",
-"a": "GOLD",
-"net": -1,
-"h": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
-"pushed": false
-},
-{
-"t": "2026-12-17T03:58:44.603451+02:00",
-"a": "USDJPY",
-"net": 1,
-"h": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
-"pushed": false
-},
-{
-"t": "2026-12-17T03:58:44.603451+02:00",
-"a": "NASDAQ",
-"net": -1,
-"h": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
-"pushed": false
-}
-]
+"digest": []
 }
