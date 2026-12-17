@@ -1822,10 +1822,17 @@
 "Peterson: The Fed's $5 trillion-a-day payment system has never been hacked. AI is raising new fears",
 "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
 "The two months that could shape Jensen Huang’s future at Nvidia. Here’s why Lutnick’s testimony matters.",
-"Senate passes bill banning Chinese automakers in U.S. until at least 2042"
+"Senate passes bill banning Chinese automakers in U.S. until at least 2042",
+"European Central Bank follows Fed with interest rate hike",
+"'Dunesday' pits Disney against Warner Bros. on Hollywood's highly anticipated opening weekend",
+"Why the E.U. just fined TikTok $2 billion for acting like a ‘slot machine’ — and ordered it to kill infinite scroll",
+"European Central Bank follows Fed with rate hike after surprise UK hold",
+"The soup aisle is getting a makeover thanks to America’s unyielding quest for protein",
+"Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
+"Lutnick defends his handling of Nvidia’s advanced chips at Senate hearing, touting his ‘much, much stronger’ rules"
 ],
 "last_push": {
-"GOLD|0": "2026-12-16T19:11:03.163502+02:00",
+"GOLD|0": "2026-12-17T15:29:31.952163+02:00",
 "GOLD|1": "2026-12-17T11:57:05.829095+02:00",
 "USDJPY|0": "2026-12-03T16:04:11.991544+02:00",
 "USDJPY|1": "2026-12-10T17:18:09.782128+02:00",
@@ -1887,6 +1894,55 @@
 "a": "GOLD",
 "net": 0,
 "h": "Peterson: The Fed's $5 trillion-a-day payment system has never been hacked. AI is raising new fears",
+"pushed": false
+},
+{
+"t": "2026-12-17T15:29:31.952163+02:00",
+"a": "GOLD",
+"net": -1,
+"h": "European Central Bank follows Fed with interest rate hike",
+"pushed": true
+},
+{
+"t": "2026-12-17T15:29:31.952163+02:00",
+"a": "USDJPY",
+"net": 1,
+"h": "European Central Bank follows Fed with interest rate hike",
+"pushed": false
+},
+{
+"t": "2026-12-17T15:29:31.952163+02:00",
+"a": "NASDAQ",
+"net": -1,
+"h": "European Central Bank follows Fed with interest rate hike",
+"pushed": false
+},
+{
+"t": "2026-12-17T15:44:33.138700+02:00",
+"a": "GOLD",
+"net": -1,
+"h": "European Central Bank follows Fed with rate hike after surprise UK hold",
+"pushed": false
+},
+{
+"t": "2026-12-17T15:44:33.138700+02:00",
+"a": "USDJPY",
+"net": 1,
+"h": "European Central Bank follows Fed with rate hike after surprise UK hold",
+"pushed": false
+},
+{
+"t": "2026-12-17T15:44:33.138700+02:00",
+"a": "NASDAQ",
+"net": -1,
+"h": "European Central Bank follows Fed with rate hike after surprise UK hold",
+"pushed": false
+},
+{
+"t": "2026-12-17T15:54:33.826679+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
 "pushed": false
 }
 ]
