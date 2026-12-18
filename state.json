@@ -1888,11 +1888,12 @@
 "GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts",
 "For the first time since the 1930s, more people left the U.S. than moved here. Here’s what it means for Social Security.",
 "Nike’s earnings test Wall Street’s patience with a turnaround that’s taking years to manifest",
-"Dollar rally halts amid surge in stocks; euro, pound rise after rate decisions",
-"Move over, Wegovy. Americans will have a new weight-loss shot to choose from.",
-"Chip stocks just entered a new bull market. Here’s what history says could happen next.",
+"For the first time since the 1930s, more people left the U.S. than moved here. Here’s what it means for Social Security.",
 "FDA approves Novo's next-generation obesity injection, Glemway",
-"Jim Cramer says Wall Street’s worst fears didn’t materialize — and stocks soared"
+"Jim Cramer says Wall Street’s worst fears didn’t materialize — and stocks soared",
+"Chip stocks just entered a new bull market. Here’s what history says could happen next.",
+"Move over, Wegovy. Americans will have a new weight-loss shot to choose from.",
+"Japan core inflation surges to highest in a year as markets brace for BOJ decision"
 ],
 "last_push": {
 "GOLD|0": "2026-12-17T15:29:31.952163+02:00",
@@ -1999,6 +2000,13 @@
 "a": "USDJPY",
 "net": 1,
 "h": "Dollar rally halts amid surge in stocks; euro, pound rise after rate decisions",
+"pushed": false
+},
+{
+"t": "2026-12-18T01:45:05.578966+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
 "pushed": false
 }
 ]
