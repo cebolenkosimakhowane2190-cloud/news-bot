@@ -1907,17 +1907,21 @@
 "The ‘leading indicator of leading indicators’ is flashing warning signs for profit growth next year",
 "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
 "Elizabeth Holmes asks to be freed from prison in new challenge to Theranos conviction",
-"Yen pares gains, dollar stable after fresh BOJ rate hike",
-"AI profits are ‘on steroids’ and it’s going to be bad news if there’s a decline in spending, says famed short seller",
 "Micron offers year-end reassurance on AI buildout. But skepticism remains",
-"This week’s sharp stock-market rally was right on schedule. Here’s why it might not last, according to these strategists.",
 "Airlines bet on the rich like never before to fuel profits for years to come",
-"What’s next for Nvidia after Lutnick’s grilling in Congress"
+"What’s next for Nvidia after Lutnick’s grilling in Congress",
+"This week’s sharp stock-market rally was right on schedule. Here’s why it might not last, according to these strategists.",
+"AI profits are ‘on steroids’ and it’s going to be bad news if there’s a decline in spending, says famed short seller",
+"Yen pares gains, dollar stable after fresh BOJ rate hike",
+"The S&P 500 just jumped 4.4% in two days. Merrill Lynch’s former head of technical analysis sees a 12% drop ahead.",
+"Micron's beat-and-raise wasn't enough. What's hitting the stock and where we stand",
+"Darden Restaurants’ sales rise 6% as Olive Garden bounces back",
+"The ‘leading indicator of leading indicators’ is flashing warning signs about profit growth next year"
 ],
 "last_push": {
 "GOLD|0": "2026-12-17T15:29:31.952163+02:00",
 "GOLD|1": "2026-12-18T09:00:36.997768+02:00",
-"USDJPY|0": "2026-12-18T13:38:11.411126+02:00",
+"USDJPY|0": "2026-12-18T14:13:28.692250+02:00",
 "USDJPY|1": "2026-12-10T17:18:09.782128+02:00",
 "NASDAQ|0": "2026-12-10T21:06:15.533047+02:00"
 },
@@ -1959,7 +1963,7 @@
 "pushed": true
 },
 {
-"t": "2026-12-18T13:38:11.411126+02:00",
+"t": "2026-12-18T14:13:28.692250+02:00",
 "a": "USDJPY",
 "net": -2,
 "h": "Yen pares gains, dollar stable after fresh BOJ rate hike",
