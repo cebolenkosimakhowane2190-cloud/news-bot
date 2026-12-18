@@ -1923,7 +1923,13 @@
 "Anthropic is set to join the Nasdaq-100. The shares should be in demand",
 "Private equity has eyed 401(k)s for years. A new Labor Department rule may help ease access",
 "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
-"Nvidia is making AI cloud providers police their customers’ customers, documents show"
+"Nvidia is making AI cloud providers police their customers’ customers, documents show",
+"Copper price forecast for 2027: Can the metals market's fading AI trade rally?",
+"Inside Wealth: Family offices butt heads as they try to boost headcount",
+"Micron’s days of blowout earnings forecasts may be in the past",
+"New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+"CNBC Sport: Inside the intensive training NFL players endure — for second careers in broadcasting",
+"An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry"
 ],
 "last_push": {
 "GOLD|0": "2026-12-17T15:29:31.952163+02:00",
@@ -1975,6 +1981,13 @@
 "net": -2,
 "h": "Yen pares gains, dollar stable after fresh BOJ rate hike",
 "pushed": true
+},
+{
+"t": "2026-12-18T16:40:21.470665+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+"pushed": false
 }
 ]
 }
