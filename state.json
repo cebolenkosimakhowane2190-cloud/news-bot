@@ -1934,7 +1934,10 @@
 "If I retire right before Christmas at age 75, do I have to take my RMD immediately?",
 "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
 "Family offices butt heads as they try to boost headcount",
-"Inside the intensive training NFL players endure — for second careers in broadcasting"
+"Inside the intensive training NFL players endure — for second careers in broadcasting",
+"Why Micron’s stock is sliding after earnings — and weighing down the broader AI trade",
+"Google launches Gemini Helium AI model that can cut coding costs",
+"This app gives strangers a veto over your impulse buys. More than 1 million users have signed up."
 ],
 "last_push": {
 "GOLD|0": "2026-12-17T15:29:31.952163+02:00",
@@ -1944,7 +1947,6 @@
 "NASDAQ|0": "2026-12-10T21:06:15.533047+02:00"
 },
 "sent_summaries": [
-"2026-12-08-18",
 "2026-12-09-7",
 "2026-12-09-18",
 "2026-12-10-7",
@@ -1963,43 +1965,8 @@
 "2026-12-16-18",
 "2026-12-17-7",
 "2026-12-17-18",
-"2026-12-18-7"
+"2026-12-18-7",
+"2026-12-18-18"
 ],
-"digest": [
-{
-"t": "2026-12-18T09:00:36.997768+02:00",
-"a": "GOLD",
-"net": 1,
-"h": "Asia FX: Yen extends rebound after BOJ hike as dollar retreats from 21-month high",
-"pushed": true
-},
-{
-"t": "2026-12-18T09:00:36.997768+02:00",
-"a": "USDJPY",
-"net": -3,
-"h": "Asia FX: Yen extends rebound after BOJ hike as dollar retreats from 21-month high",
-"pushed": true
-},
-{
-"t": "2026-12-18T14:13:28.692250+02:00",
-"a": "USDJPY",
-"net": -2,
-"h": "Yen pares gains, dollar stable after fresh BOJ rate hike",
-"pushed": true
-},
-{
-"t": "2026-12-18T16:40:21.470665+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-"pushed": false
-},
-{
-"t": "2026-12-18T17:07:25.397985+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-"pushed": false
-}
-]
+"digest": []
 }
