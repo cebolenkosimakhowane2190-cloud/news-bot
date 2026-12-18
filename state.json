@@ -1898,7 +1898,8 @@
 "Micron's beat-and-raise wasn't enough. What's hitting the stock and how we feel about it",
 "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
 "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
-"Asia FX: Yen holds gains after BOJ hike as dollar eyes eighth weekly advance"
+"Asia FX: Yen holds gains after BOJ hike as dollar eyes eighth weekly advance",
+"How managers can coach their teams as AI changes the job"
 ],
 "last_push": {
 "GOLD|0": "2026-12-17T15:29:31.952163+02:00",
@@ -1908,7 +1909,6 @@
 "NASDAQ|0": "2026-12-10T21:06:15.533047+02:00"
 },
 "sent_summaries": [
-"2026-12-08-7",
 "2026-12-08-18",
 "2026-12-09-7",
 "2026-12-09-18",
@@ -1927,120 +1927,8 @@
 "2026-12-16-7",
 "2026-12-16-18",
 "2026-12-17-7",
-"2026-12-17-18"
+"2026-12-17-18",
+"2026-12-18-7"
 ],
-"digest": [
-{
-"t": "2026-12-17T18:18:25.775969+02:00",
-"a": "GOLD",
-"net": 1,
-"h": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
-"pushed": true
-},
-{
-"t": "2026-12-17T18:18:25.775969+02:00",
-"a": "USDJPY",
-"net": -1,
-"h": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
-"pushed": false
-},
-{
-"t": "2026-12-17T18:18:25.775969+02:00",
-"a": "NASDAQ",
-"net": -1,
-"h": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
-"pushed": false
-},
-{
-"t": "2026-12-17T21:24:07.715055+02:00",
-"a": "GOLD",
-"net": 1,
-"h": "Oil prices surge nearly 4% as Iran escalates attacks on Middle East tankers",
-"pushed": true
-},
-{
-"t": "2026-12-17T21:24:07.715055+02:00",
-"a": "USDJPY",
-"net": -1,
-"h": "Oil prices surge nearly 4% as Iran escalates attacks on Middle East tankers",
-"pushed": false
-},
-{
-"t": "2026-12-17T21:24:07.715055+02:00",
-"a": "NASDAQ",
-"net": -1,
-"h": "Oil prices surge nearly 4% as Iran escalates attacks on Middle East tankers",
-"pushed": false
-},
-{
-"t": "2026-12-17T21:48:55.613621+02:00",
-"a": "GOLD",
-"net": 1,
-"h": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
-"pushed": false
-},
-{
-"t": "2026-12-17T21:48:55.613621+02:00",
-"a": "USDJPY",
-"net": -1,
-"h": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
-"pushed": false
-},
-{
-"t": "2026-12-17T21:48:55.613621+02:00",
-"a": "NASDAQ",
-"net": -1,
-"h": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
-"pushed": false
-},
-{
-"t": "2026-12-18T00:44:45.963710+02:00",
-"a": "GOLD",
-"net": -1,
-"h": "Dollar rally halts amid surge in stocks; euro, pound rise after rate decisions",
-"pushed": false
-},
-{
-"t": "2026-12-18T00:44:45.963710+02:00",
-"a": "USDJPY",
-"net": 1,
-"h": "Dollar rally halts amid surge in stocks; euro, pound rise after rate decisions",
-"pushed": false
-},
-{
-"t": "2026-12-18T02:15:23.296467+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
-"pushed": false
-},
-{
-"t": "2026-12-18T03:46:07.434460+02:00",
-"a": "GOLD",
-"net": -1,
-"h": "Dollar rally halts amid surge in stocks; euro, pound rise after rate decisions",
-"pushed": false
-},
-{
-"t": "2026-12-18T03:46:07.434460+02:00",
-"a": "USDJPY",
-"net": 1,
-"h": "Dollar rally halts amid surge in stocks; euro, pound rise after rate decisions",
-"pushed": false
-},
-{
-"t": "2026-12-18T05:10:18.994735+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
-"pushed": false
-},
-{
-"t": "2026-12-18T06:20:04.676835+02:00",
-"a": "USDJPY",
-"net": -1,
-"h": "Asia FX: Yen holds gains after BOJ hike as dollar eyes eighth weekly advance",
-"pushed": false
-}
-]
+"digest": []
 }
