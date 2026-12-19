@@ -1969,12 +1969,15 @@
 "Countries are racing to build small nuclear reactors. They disagree on who should pay",
 "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
 "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
-"Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
 "Democrats will soon take control of Congress. Here are 3 stocks that could benefit.",
 "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
 "The mail carrier earning $44K a year who wants to be a TikTok star: 'If I have a shot at creating a fulfilling life, then I want to give it my all'",
+"Why this bond-market indicator suggests the stock market’s selloff has further to go",
 "Wall Street’s new ‘chipdollar’ theory — that AI is fueling the dollar — has one fatal flaw",
-"Why this bond-market indicator suggests the stock market’s selloff has further to go"
+"Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
+"The economy is beset by high inflation and an AI backlash. Will the new year be better?",
+"Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
+"Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table"
 ],
 "last_push": {
 "GOLD|0": "2026-12-17T15:29:31.952163+02:00",
@@ -2005,5 +2008,13 @@
 "2026-12-18-18",
 "2026-12-19-7"
 ],
-"digest": []
+"digest": [
+{
+"t": "2026-12-19T16:06:27.519511+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "The economy is beset by high inflation and an AI backlash. Will the new year be better?",
+"pushed": false
+}
+]
 }
