@@ -1975,7 +1975,6 @@
 "NASDAQ|0": "2026-12-10T21:06:15.533047+02:00"
 },
 "sent_summaries": [
-"2026-12-09-7",
 "2026-12-09-18",
 "2026-12-10-7",
 "2026-12-10-18",
@@ -1994,36 +1993,8 @@
 "2026-12-17-7",
 "2026-12-17-18",
 "2026-12-18-7",
-"2026-12-18-18"
+"2026-12-18-18",
+"2026-12-19-7"
 ],
-"digest": [
-{
-"t": "2026-12-18T20:41:01.227492+02:00",
-"a": "NASDAQ",
-"net": 1,
-"h": "Here’s the setup for tech stocks to rally through the end of the year",
-"pushed": false
-},
-{
-"t": "2026-12-18T20:51:01.932702+02:00",
-"a": "GOLD",
-"net": 1,
-"h": "Bank stocks appear to be pricing in a recession, setting up a potentially lucrative trade",
-"pushed": true
-},
-{
-"t": "2026-12-18T20:51:01.932702+02:00",
-"a": "USDJPY",
-"net": -1,
-"h": "Bank stocks appear to be pricing in a recession, setting up a potentially lucrative trade",
-"pushed": false
-},
-{
-"t": "2026-12-18T20:51:01.932702+02:00",
-"a": "NASDAQ",
-"net": -1,
-"h": "Bank stocks appear to be pricing in a recession, setting up a potentially lucrative trade",
-"pushed": false
-}
-]
+"digest": []
 }
