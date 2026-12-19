@@ -1976,11 +1976,10 @@
 "Wall Street’s new ‘chipdollar’ theory — that AI is fueling the dollar — has one fatal flaw",
 "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table",
 "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
-"Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table",
 "Wired headphones and digital cameras are topping wish lists again. Why the retro tech comeback is just beginning.",
 "Buy-now-pay-later is a ‘slippery slope’ for teens learning to use money",
-"Wired headphones and digital cameras are topping wish lists again. Why the retro tech comeback is just beginning.",
 "You're not a bad person if you feel weird about a friend's big work win, says expert—here's how to handle it",
+"The economy is beset by high inflation and an AI backlash. Will the new year be better?",
 "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one."
 ],
 "last_push": {
@@ -2012,5 +2011,13 @@
 "2026-12-19-7",
 "2026-12-19-18"
 ],
-"digest": []
+"digest": [
+{
+"t": "2026-12-19T18:47:57.133239+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "The economy is beset by high inflation and an AI backlash. Will the new year be better?",
+"pushed": false
+}
+]
 }
