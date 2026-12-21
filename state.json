@@ -2030,10 +2030,16 @@
 "Citadel Securities dodged the AI stock slump. Now a sudden shift in how companies use the service has it turning bullish.",
 "How to take Warren Buffett’s advice — and provide a child with a gift to lower their financial stress, possibly for a lifetime",
 "Look past the Santa Claus rally. Here’s where two Wall Street strategists see buying opportunities for 2027.",
-"Citadel Securities dodged the AI-stock slump. Now a sudden shift in how companies use the service has it turning bullish."
+"Citadel Securities dodged the AI-stock slump. Now a sudden shift in how companies use the service has it turning bullish.",
+"How wealthy investors use stock-market volatility to save on taxes",
+"Anthropic is joining the Nasdaq-100. What it means for index fund investors",
+"OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
+"Treasury yields rise as holiday-shortened week begins",
+"Inside Wealth: How wealthy investors use stock-market volatility to save on taxes",
+"Duke signs jersey patch deal with AI startup Serval"
 ],
 "last_push": {
-"GOLD|0": "2026-12-21T12:33:54.169010+02:00",
+"GOLD|0": "2026-12-21T16:07:49.520134+02:00",
 "GOLD|1": "2026-12-21T09:28:36.742686+02:00",
 "USDJPY|0": "2026-12-18T14:13:28.692250+02:00",
 "USDJPY|1": "2026-12-10T17:18:09.782128+02:00",
@@ -2130,6 +2136,27 @@
 "a": "NASDAQ",
 "net": -1,
 "h": "Higher yields are only half the story. Why bond pros see more upside in 2027",
+"pushed": false
+},
+{
+"t": "2026-12-21T16:07:49.520134+02:00",
+"a": "GOLD",
+"net": -1,
+"h": "Treasury yields rise as holiday-shortened week begins",
+"pushed": true
+},
+{
+"t": "2026-12-21T16:07:49.520134+02:00",
+"a": "USDJPY",
+"net": 1,
+"h": "Treasury yields rise as holiday-shortened week begins",
+"pushed": false
+},
+{
+"t": "2026-12-21T16:07:49.520134+02:00",
+"a": "NASDAQ",
+"net": -1,
+"h": "Treasury yields rise as holiday-shortened week begins",
 "pushed": false
 }
 ]
