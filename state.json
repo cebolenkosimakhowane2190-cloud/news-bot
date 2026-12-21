@@ -2043,7 +2043,11 @@
 "Capital One to buy Cars.com for about $993 million",
 "The firm behind 2026’s viral AI doomsday report says oral health is a good bet for 2027. Here’s what it’s warning investors about.",
 "Forget the dot-com bubble. The AI boom looks eerily like 1969 — and a 35% S&P 500 drop could be next.",
-"Trader who made $300 million timing March low makes new bullish S&P 500 bet"
+"Trader who made $300 million timing March low makes new bullish S&P 500 bet",
+"Anthropic’s stock heads for worst day since IPO as Nasdaq-100 inclusion fails to provide a lift",
+"Is it fair to ask a family member for a loan right before Christmas?",
+"Here's why Jim Cramer sees a buying opportunity as Micron shares slide",
+"Washington’s on track to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce."
 ],
 "last_push": {
 "GOLD|0": "2026-12-21T16:07:49.520134+02:00",
@@ -2053,7 +2057,6 @@
 "NASDAQ|0": "2026-12-10T21:06:15.533047+02:00"
 },
 "sent_summaries": [
-"2026-12-11-18",
 "2026-12-12-7",
 "2026-12-12-18",
 "2026-12-13-7",
@@ -2072,113 +2075,8 @@
 "2026-12-19-18",
 "2026-12-20-7",
 "2026-12-20-18",
-"2026-12-21-7"
+"2026-12-21-7",
+"2026-12-21-18"
 ],
-"digest": [
-{
-"t": "2026-12-21T07:10:50.352403+02:00",
-"a": "GOLD",
-"net": 1,
-"h": "Asian currencies mixed as dollar retreats; Korean won remains under pressure",
-"pushed": true
-},
-{
-"t": "2026-12-21T07:10:50.352403+02:00",
-"a": "USDJPY",
-"net": -1,
-"h": "Asian currencies mixed as dollar retreats; Korean won remains under pressure",
-"pushed": false
-},
-{
-"t": "2026-12-21T09:28:36.742686+02:00",
-"a": "GOLD",
-"net": 1,
-"h": "War, upsets and upheaval: Defining geopolitical moments of 2026",
-"pushed": true
-},
-{
-"t": "2026-12-21T09:28:36.742686+02:00",
-"a": "USDJPY",
-"net": -1,
-"h": "War, upsets and upheaval: Defining geopolitical moments of 2026",
-"pushed": false
-},
-{
-"t": "2026-12-21T09:28:36.742686+02:00",
-"a": "NASDAQ",
-"net": -1,
-"h": "War, upsets and upheaval: Defining geopolitical moments of 2026",
-"pushed": false
-},
-{
-"t": "2026-12-21T10:27:50.601223+02:00",
-"a": "GOLD",
-"net": -1,
-"h": "Asian currencies mixed as won leads gains; dollar firms",
-"pushed": true
-},
-{
-"t": "2026-12-21T10:27:50.601223+02:00",
-"a": "USDJPY",
-"net": 1,
-"h": "Asian currencies mixed as won leads gains; dollar firms",
-"pushed": false
-},
-{
-"t": "2026-12-21T12:33:54.169010+02:00",
-"a": "GOLD",
-"net": -1,
-"h": "Higher yields are only half the story. Why bond pros see more upside in 2027",
-"pushed": true
-},
-{
-"t": "2026-12-21T12:33:54.169010+02:00",
-"a": "USDJPY",
-"net": 1,
-"h": "Higher yields are only half the story. Why bond pros see more upside in 2027",
-"pushed": false
-},
-{
-"t": "2026-12-21T12:33:54.169010+02:00",
-"a": "NASDAQ",
-"net": -1,
-"h": "Higher yields are only half the story. Why bond pros see more upside in 2027",
-"pushed": false
-},
-{
-"t": "2026-12-21T16:07:49.520134+02:00",
-"a": "GOLD",
-"net": -1,
-"h": "Treasury yields rise as holiday-shortened week begins",
-"pushed": true
-},
-{
-"t": "2026-12-21T16:07:49.520134+02:00",
-"a": "USDJPY",
-"net": 1,
-"h": "Treasury yields rise as holiday-shortened week begins",
-"pushed": false
-},
-{
-"t": "2026-12-21T16:07:49.520134+02:00",
-"a": "NASDAQ",
-"net": -1,
-"h": "Treasury yields rise as holiday-shortened week begins",
-"pushed": false
-},
-{
-"t": "2026-12-21T16:43:06.087882+02:00",
-"a": "GOLD",
-"net": 1,
-"h": "U.S. dollar weakens amid increased risk appetite, upcoming inflation data",
-"pushed": true
-},
-{
-"t": "2026-12-21T16:43:06.087882+02:00",
-"a": "USDJPY",
-"net": -1,
-"h": "U.S. dollar weakens amid increased risk appetite, upcoming inflation data",
-"pushed": false
-}
-]
+"digest": []
 }
