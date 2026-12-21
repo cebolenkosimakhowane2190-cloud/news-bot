@@ -2019,10 +2019,16 @@
 "Is Santa real? Goldman Sachs says market forces could drive a stock-market rally into the end of the year.",
 "Is Santa real? Goldman Sachs says these forces could drive a stock-market rally into the end of the year.",
 "TV host Andy Cohen buys a $3.1 million condo in a historic West Village building he already lives in",
-"Nicolas Cage’s beachfront Malibu home is boarded up, still threatened by huge sinkhole"
+"Nicolas Cage’s beachfront Malibu home is boarded up, still threatened by huge sinkhole",
+"The three hurdles holding back stocks are gone, says Morgan Stanley. Here’s where to put your money next.",
+"‘I almost blew a gasket’: I put $5,000 in a 529 for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+"Higher yields are only half the story. Why bond pros see more upside in 2027",
+"Sterling today: Pound edges up as dollar eases into holiday week",
+"Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
+"Is the AI slump over? Citadel Securities just turned bullish for the first time since summer."
 ],
 "last_push": {
-"GOLD|0": "2026-12-21T10:27:50.601223+02:00",
+"GOLD|0": "2026-12-21T12:33:54.169010+02:00",
 "GOLD|1": "2026-12-21T09:28:36.742686+02:00",
 "USDJPY|0": "2026-12-18T14:13:28.692250+02:00",
 "USDJPY|1": "2026-12-10T17:18:09.782128+02:00",
@@ -2098,6 +2104,27 @@
 "a": "USDJPY",
 "net": 1,
 "h": "Asian currencies mixed as won leads gains; dollar firms",
+"pushed": false
+},
+{
+"t": "2026-12-21T12:33:54.169010+02:00",
+"a": "GOLD",
+"net": -1,
+"h": "Higher yields are only half the story. Why bond pros see more upside in 2027",
+"pushed": true
+},
+{
+"t": "2026-12-21T12:33:54.169010+02:00",
+"a": "USDJPY",
+"net": 1,
+"h": "Higher yields are only half the story. Why bond pros see more upside in 2027",
+"pushed": false
+},
+{
+"t": "2026-12-21T12:33:54.169010+02:00",
+"a": "NASDAQ",
+"net": -1,
+"h": "Higher yields are only half the story. Why bond pros see more upside in 2027",
 "pushed": false
 }
 ]
