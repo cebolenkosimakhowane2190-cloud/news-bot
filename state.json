@@ -2075,7 +2075,11 @@
 "The market looks to make it four in a row — plus, Amazon lets an outside AI agent in",
 "Loonie kicks off the week on a positive note amid dip in the U.S. dollar",
 "Anthropic and OpenAI announce new models as safety debate intensifies",
-"Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees"
+"Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
+"Dollar pauses relentless rally after longest weekly win streak since November 2024",
+"Congress passes bill to ban prediction market event contracts on terrorism, death, war & military operations",
+"House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+"Anthropic falls below the $2 trillion market-cap mark just one session after hitting the milestone"
 ],
 "last_push": {
 "GOLD|0": "2026-12-21T16:07:49.520134+02:00",
@@ -2106,5 +2110,20 @@
 "2026-12-21-7",
 "2026-12-21-18"
 ],
-"digest": []
+"digest": [
+{
+"t": "2026-12-21T23:07:30.120183+02:00",
+"a": "GOLD",
+"net": -1,
+"h": "Dollar pauses relentless rally after longest weekly win streak since November 2024",
+"pushed": false
+},
+{
+"t": "2026-12-21T23:07:30.120183+02:00",
+"a": "USDJPY",
+"net": 1,
+"h": "Dollar pauses relentless rally after longest weekly win streak since November 2024",
+"pushed": false
+}
+]
 }
