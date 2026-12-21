@@ -2012,10 +2012,13 @@
 "Asian currencies mixed as dollar retreats; Korean won remains under pressure",
 "Investors are betting on a bond bounce in 2027. Here's why",
 "Annual defense bill fails for first time in over six decades",
-"War, upsets and upheaval: Defining geopolitical moments of 2026"
+"War, upsets and upheaval: Defining geopolitical moments of 2026",
+"Treasury yields hold steady as holiday-shortened week begins",
+"OpenAI agents hold a virtual wedding and train a ‘daughter’ model — raising alarms about human control",
+"Asian currencies mixed as won leads gains; dollar firms"
 ],
 "last_push": {
-"GOLD|0": "2026-12-17T15:29:31.952163+02:00",
+"GOLD|0": "2026-12-21T10:27:50.601223+02:00",
 "GOLD|1": "2026-12-21T09:28:36.742686+02:00",
 "USDJPY|0": "2026-12-18T14:13:28.692250+02:00",
 "USDJPY|1": "2026-12-10T17:18:09.782128+02:00",
@@ -2077,6 +2080,20 @@
 "a": "NASDAQ",
 "net": -1,
 "h": "War, upsets and upheaval: Defining geopolitical moments of 2026",
+"pushed": false
+},
+{
+"t": "2026-12-21T10:27:50.601223+02:00",
+"a": "GOLD",
+"net": -1,
+"h": "Asian currencies mixed as won leads gains; dollar firms",
+"pushed": true
+},
+{
+"t": "2026-12-21T10:27:50.601223+02:00",
+"a": "USDJPY",
+"net": 1,
+"h": "Asian currencies mixed as won leads gains; dollar firms",
 "pushed": false
 }
 ]
