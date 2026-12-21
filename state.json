@@ -2036,11 +2036,18 @@
 "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
 "Treasury yields rise as holiday-shortened week begins",
 "Inside Wealth: How wealthy investors use stock-market volatility to save on taxes",
-"Duke signs jersey patch deal with AI startup Serval"
+"Duke signs jersey patch deal with AI startup Serval",
+"Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+"U.S. dollar weakens amid increased risk appetite, upcoming inflation data",
+"Job seekers are tired of hearing your bad advice: It’s ‘oblivious to the realities of the current market’",
+"Capital One to buy Cars.com for about $993 million",
+"The firm behind 2026’s viral AI doomsday report says oral health is a good bet for 2027. Here’s what it’s warning investors about.",
+"Forget the dot-com bubble. The AI boom looks eerily like 1969 — and a 35% S&P 500 drop could be next.",
+"Trader who made $300 million timing March low makes new bullish S&P 500 bet"
 ],
 "last_push": {
 "GOLD|0": "2026-12-21T16:07:49.520134+02:00",
-"GOLD|1": "2026-12-21T09:28:36.742686+02:00",
+"GOLD|1": "2026-12-21T16:43:06.087882+02:00",
 "USDJPY|0": "2026-12-18T14:13:28.692250+02:00",
 "USDJPY|1": "2026-12-10T17:18:09.782128+02:00",
 "NASDAQ|0": "2026-12-10T21:06:15.533047+02:00"
@@ -2157,6 +2164,20 @@
 "a": "NASDAQ",
 "net": -1,
 "h": "Treasury yields rise as holiday-shortened week begins",
+"pushed": false
+},
+{
+"t": "2026-12-21T16:43:06.087882+02:00",
+"a": "GOLD",
+"net": 1,
+"h": "U.S. dollar weakens amid increased risk appetite, upcoming inflation data",
+"pushed": true
+},
+{
+"t": "2026-12-21T16:43:06.087882+02:00",
+"a": "USDJPY",
+"net": -1,
+"h": "U.S. dollar weakens amid increased risk appetite, upcoming inflation data",
 "pushed": false
 }
 ]
