@@ -2091,10 +2091,15 @@
 "Kevin Durant 'shocked and saddened' after Nike terminates lifetime deal",
 "China's record-low bond yields are stoking worries of a Japan-style stagnation",
 "Asian currencies mixed as dollar holds near 21-month high; won reverses gains",
-"Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice"
+"Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice",
+"U.S. export curbs could exacerbate chip shortages, boost China’s push to build its own machines, ASML warns",
+"SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
+"ASML shares fall around 3% after House passes bill tightening AI export controls",
+"Asian FX steadies as dollar awaits U.S. inflation data, won pares rally",
+"ASML shares fall 3% after House passes bill tightening AI export controls"
 ],
 "last_push": {
-"GOLD|0": "2026-12-21T16:07:49.520134+02:00",
+"GOLD|0": "2026-12-22T10:16:20.838921+02:00",
 "GOLD|1": "2026-12-21T16:43:06.087882+02:00",
 "USDJPY|0": "2026-12-18T14:13:28.692250+02:00",
 "USDJPY|1": "2026-12-10T17:18:09.782128+02:00",
@@ -2122,5 +2127,55 @@
 "2026-12-21-18",
 "2026-12-22-7"
 ],
-"digest": []
+"digest": [
+{
+"t": "2026-12-22T10:16:20.838921+02:00",
+"a": "GOLD",
+"net": -1,
+"h": "ASML shares fall around 3% after House passes bill tightening AI export controls",
+"pushed": true
+},
+{
+"t": "2026-12-22T10:16:20.838921+02:00",
+"a": "USDJPY",
+"net": 1,
+"h": "ASML shares fall around 3% after House passes bill tightening AI export controls",
+"pushed": false
+},
+{
+"t": "2026-12-22T10:16:20.838921+02:00",
+"a": "NASDAQ",
+"net": -1,
+"h": "ASML shares fall around 3% after House passes bill tightening AI export controls",
+"pushed": false
+},
+{
+"t": "2026-12-22T10:16:21.211681+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "Asian FX steadies as dollar awaits U.S. inflation data, won pares rally",
+"pushed": false
+},
+{
+"t": "2026-12-22T10:41:22.172090+02:00",
+"a": "GOLD",
+"net": -1,
+"h": "ASML shares fall 3% after House passes bill tightening AI export controls",
+"pushed": false
+},
+{
+"t": "2026-12-22T10:41:22.172090+02:00",
+"a": "USDJPY",
+"net": 1,
+"h": "ASML shares fall 3% after House passes bill tightening AI export controls",
+"pushed": false
+},
+{
+"t": "2026-12-22T10:41:22.172090+02:00",
+"a": "NASDAQ",
+"net": -1,
+"h": "ASML shares fall 3% after House passes bill tightening AI export controls",
+"pushed": false
+}
+]
 }
