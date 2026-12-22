@@ -2089,7 +2089,8 @@
 "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
 "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
 "Kevin Durant 'shocked and saddened' after Nike terminates lifetime deal",
-"China's record-low bond yields are stoking worries of a Japan-style stagnation"
+"China's record-low bond yields are stoking worries of a Japan-style stagnation",
+"Asian currencies mixed as dollar holds near 21-month high; won reverses gains"
 ],
 "last_push": {
 "GOLD|0": "2026-12-21T16:07:49.520134+02:00",
@@ -2099,7 +2100,6 @@
 "NASDAQ|0": "2026-12-10T21:06:15.533047+02:00"
 },
 "sent_summaries": [
-"2026-12-12-7",
 "2026-12-12-18",
 "2026-12-13-7",
 "2026-12-13-18",
@@ -2118,22 +2118,8 @@
 "2026-12-20-7",
 "2026-12-20-18",
 "2026-12-21-7",
-"2026-12-21-18"
+"2026-12-21-18",
+"2026-12-22-7"
 ],
-"digest": [
-{
-"t": "2026-12-21T23:07:30.120183+02:00",
-"a": "GOLD",
-"net": -1,
-"h": "Dollar pauses relentless rally after longest weekly win streak since November 2024",
-"pushed": false
-},
-{
-"t": "2026-12-21T23:07:30.120183+02:00",
-"a": "USDJPY",
-"net": 1,
-"h": "Dollar pauses relentless rally after longest weekly win streak since November 2024",
-"pushed": false
-}
-]
+"digest": []
 }
