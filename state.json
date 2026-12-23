@@ -2210,7 +2210,11 @@
 "This healthcare stock crushed Micron and every other S&P 500 stock this year with a 700% gain",
 "U.S. dollar firms after hotter-than-expected inflation data",
 "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
-"Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way"
+"Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
+"This consumer stock just went through a dramatic momentum shift. How to trade it from here",
+"How Citi sees the U.S. dollar trading next",
+"Latin American currencies mixed as inflation pressures persist",
+"US new home sales drop to more than four-year low in November"
 ],
 "last_push": {
 "GOLD|0": "2026-12-23T16:50:55.457561+02:00",
@@ -2220,7 +2224,6 @@
 "NASDAQ|0": "2026-12-23T15:49:44.216841+02:00"
 },
 "sent_summaries": [
-"2026-12-13-18",
 "2026-12-14-7",
 "2026-12-14-18",
 "2026-12-15-7",
@@ -2239,126 +2242,15 @@
 "2026-12-21-18",
 "2026-12-22-7",
 "2026-12-22-18",
-"2026-12-23-7"
+"2026-12-23-7",
+"2026-12-23-18"
 ],
 "digest": [
 {
-"t": "2026-12-23T11:09:47.235407+02:00",
-"a": "GOLD",
-"net": -1,
-"h": "Asian currencies retreat as dollar firms ahead of U.S. inflation data",
-"pushed": true
-},
-{
-"t": "2026-12-23T11:09:47.235407+02:00",
-"a": "USDJPY",
-"net": 1,
-"h": "Asian currencies retreat as dollar firms ahead of U.S. inflation data",
-"pushed": false
-},
-{
-"t": "2026-12-23T12:05:18.174567+02:00",
+"t": "2026-12-23T18:12:32.911445+02:00",
 "a": "GOLD",
 "net": 0,
-"h": "The S&P 500 would be trading at 3,290 — if you take out all Fed decision days",
-"pushed": false
-},
-{
-"t": "2026-12-23T12:10:18.592286+02:00",
-"a": "GOLD",
-"net": -1,
-"h": "Sterling today: Pound slips as dollar firms before U.S. inflation data",
-"pushed": true
-},
-{
-"t": "2026-12-23T12:10:18.592286+02:00",
-"a": "USDJPY",
-"net": 1,
-"h": "Sterling today: Pound slips as dollar firms before U.S. inflation data",
-"pushed": false
-},
-{
-"t": "2026-12-23T12:20:19.377816+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "Treasury yields are little changed ahead of PCE inflation data",
-"pushed": false
-},
-{
-"t": "2026-12-23T13:23:38.319838+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "Without Fed decision days, the S&P 500 would be 55% lower — and that’s just one of Goldman Sachs’s wildest market stats",
-"pushed": false
-},
-{
-"t": "2026-12-23T13:51:25.592926+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "Excluding Fed decision days, the S&P 500 would be 55% lower — and that’s just one of Goldman Sachs’s wildest market stats",
-"pushed": false
-},
-{
-"t": "2026-12-23T15:49:44.214819+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "Fed's preferred inflation gauge was 3.8% in November, higher than expected, adding to pressure on Fed",
-"pushed": false
-},
-{
-"t": "2026-12-23T15:49:44.216841+02:00",
-"a": "GOLD",
-"net": -2,
-"h": "10-year Treasury yield rises above 5.02% as inflation remains elevated",
-"pushed": true
-},
-{
-"t": "2026-12-23T15:49:44.216841+02:00",
-"a": "USDJPY",
-"net": 2,
-"h": "10-year Treasury yield rises above 5.02% as inflation remains elevated",
-"pushed": true
-},
-{
-"t": "2026-12-23T15:49:44.216841+02:00",
-"a": "NASDAQ",
-"net": -2,
-"h": "10-year Treasury yield rises above 5.02% as inflation remains elevated",
-"pushed": true
-},
-{
-"t": "2026-12-23T15:49:44.502008+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "Cheaper gas took the edge off inflation in November, but price pressures still bedevil the economy",
-"pushed": false
-},
-{
-"t": "2026-12-23T15:54:44.710008+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
-"pushed": false
-},
-{
-"t": "2026-12-23T16:50:55.457561+02:00",
-"a": "GOLD",
-"net": -2,
-"h": "U.S. dollar firms after hotter-than-expected inflation data",
-"pushed": true
-},
-{
-"t": "2026-12-23T16:50:55.457561+02:00",
-"a": "USDJPY",
-"net": 2,
-"h": "U.S. dollar firms after hotter-than-expected inflation data",
-"pushed": true
-},
-{
-"t": "2026-12-23T16:50:55.457561+02:00",
-"a": "NASDAQ",
-"net": -1,
-"h": "U.S. dollar firms after hotter-than-expected inflation data",
+"h": "Latin American currencies mixed as inflation pressures persist",
 "pushed": false
 }
 ]
