@@ -2185,7 +2185,11 @@
 "Trump reportedly warns AI chip export curbs risk ‘large scale trade war’",
 "Sterling today: Pound slips as dollar firms before U.S. inflation data",
 "Treasury yields are little changed ahead of PCE inflation data",
-"‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?"
+"‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+"Bitcoin rallies after Anthropic research appears to temper quantum jitters",
+"Trump warns a unanimous chip-export bill could spark a ‘large-scale trade war.’ Here’s how he could still derail it.",
+"SoftBank’s $200 billion OpenAI bet: Why Masayoshi Son isn’t worried about a dot-com repeat",
+"Without Fed decision days, the S&P 500 would be 55% lower — and that’s just one of Goldman Sachs’s wildest market stats"
 ],
 "last_push": {
 "GOLD|0": "2026-12-23T12:10:18.592286+02:00",
@@ -2257,6 +2261,13 @@
 "a": "GOLD",
 "net": 0,
 "h": "Treasury yields are little changed ahead of PCE inflation data",
+"pushed": false
+},
+{
+"t": "2026-12-23T13:23:38.319838+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "Without Fed decision days, the S&P 500 would be 55% lower — and that’s just one of Goldman Sachs’s wildest market stats",
 "pushed": false
 }
 ]
