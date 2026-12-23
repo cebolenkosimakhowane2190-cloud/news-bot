@@ -2222,10 +2222,18 @@
 "Looking to 'cash-maxx' in the new year? Here's when financial planners say a higher rate is worth switching banks",
 "Rare-earth stocks surge as China weighs banning critical-mineral exports, threatening new U.S. trade war",
 "AI is hungry for energy and debt — and individual investors could help feed it in 2027",
-"Software engineers are having an identity crisis: ‘No one here is writing code anymore’"
+"Software engineers are having an identity crisis: ‘No one here is writing code anymore’",
+"Trump set to sign farm bill into law, shoring up ag safety net and delaying SNAP cuts",
+"Why history gives the stock market a 74.1% chance of rising again in 2027",
+"We're scooping up more of this unloved consumer staples stock",
+"How AI helped us plan our 55th anniversary trip to Italy",
+"Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+"SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
+"As Trump signs farm bill into law, there’s a boost in it for grocery stocks",
+"Anthropic’s stock jumps 10% as analysts chart a path to more gains in 2027"
 ],
 "last_push": {
-"GOLD|0": "2026-12-23T16:50:55.457561+02:00",
+"GOLD|0": "2026-12-23T20:01:04.294119+02:00",
 "GOLD|1": "2026-12-21T16:43:06.087882+02:00",
 "USDJPY|0": "2026-12-18T14:13:28.692250+02:00",
 "USDJPY|1": "2026-12-23T16:50:55.457561+02:00",
@@ -2259,6 +2267,27 @@
 "a": "GOLD",
 "net": 0,
 "h": "Latin American currencies mixed as inflation pressures persist",
+"pushed": false
+},
+{
+"t": "2026-12-23T20:01:04.294119+02:00",
+"a": "GOLD",
+"net": -1,
+"h": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+"pushed": true
+},
+{
+"t": "2026-12-23T20:01:04.294119+02:00",
+"a": "USDJPY",
+"net": 1,
+"h": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+"pushed": false
+},
+{
+"t": "2026-12-23T20:01:04.294119+02:00",
+"a": "NASDAQ",
+"net": -1,
+"h": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
 "pushed": false
 }
 ]
