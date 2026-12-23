@@ -2199,14 +2199,20 @@
 "Xerox and Kodak shares are suddenly hot as cyberattacks fuel interest in paper and microfilm",
 "These two professors say the unlikely solutions to America’s affordability crisis may come from the world’s poorest countries",
 "Republicans are losing faith in the economy under Trump, surveys show",
-"States launch home energy rebates after hiatus — some consumers can get $14,000 or more"
+"States launch home energy rebates after hiatus — some consumers can get $14,000 or more",
+"Fed's preferred inflation gauge was 3.8% in November, higher than expected, adding to pressure on Fed",
+"10-year Treasury yield rises above 5.02% as inflation remains elevated",
+"Cheaper gas took the edge off inflation in November, but price pressures still bedevil the economy",
+"Retailers are patenting tech that could use your data to set in-store prices — and takes it further online",
+"Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+"Here’s something to talk about around the table this holiday: Your will and final wishes"
 ],
 "last_push": {
-"GOLD|0": "2026-12-23T12:10:18.592286+02:00",
+"GOLD|0": "2026-12-23T15:49:44.216841+02:00",
 "GOLD|1": "2026-12-21T16:43:06.087882+02:00",
 "USDJPY|0": "2026-12-18T14:13:28.692250+02:00",
-"USDJPY|1": "2026-12-10T17:18:09.782128+02:00",
-"NASDAQ|0": "2026-12-10T21:06:15.533047+02:00"
+"USDJPY|1": "2026-12-23T15:49:44.216841+02:00",
+"NASDAQ|0": "2026-12-23T15:49:44.216841+02:00"
 },
 "sent_summaries": [
 "2026-12-13-18",
@@ -2285,6 +2291,48 @@
 "a": "GOLD",
 "net": 0,
 "h": "Excluding Fed decision days, the S&P 500 would be 55% lower — and that’s just one of Goldman Sachs’s wildest market stats",
+"pushed": false
+},
+{
+"t": "2026-12-23T15:49:44.214819+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "Fed's preferred inflation gauge was 3.8% in November, higher than expected, adding to pressure on Fed",
+"pushed": false
+},
+{
+"t": "2026-12-23T15:49:44.216841+02:00",
+"a": "GOLD",
+"net": -2,
+"h": "10-year Treasury yield rises above 5.02% as inflation remains elevated",
+"pushed": true
+},
+{
+"t": "2026-12-23T15:49:44.216841+02:00",
+"a": "USDJPY",
+"net": 2,
+"h": "10-year Treasury yield rises above 5.02% as inflation remains elevated",
+"pushed": true
+},
+{
+"t": "2026-12-23T15:49:44.216841+02:00",
+"a": "NASDAQ",
+"net": -2,
+"h": "10-year Treasury yield rises above 5.02% as inflation remains elevated",
+"pushed": true
+},
+{
+"t": "2026-12-23T15:49:44.502008+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "Cheaper gas took the edge off inflation in November, but price pressures still bedevil the economy",
+"pushed": false
+},
+{
+"t": "2026-12-23T15:54:44.710008+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
 "pushed": false
 }
 ]
