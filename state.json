@@ -2240,7 +2240,9 @@
 "I don’t want to exchange holiday gifts with my friends anymore. How can I get out of it?",
 "It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack",
 "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-"Does the stock market close early tomorrow for Christmas Eve? What’s open on Christmas Day?"
+"Does the stock market close early tomorrow for Christmas Eve? What’s open on Christmas Day?",
+"Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
+"U.S. and China extend trade truce by six months as tensions mount over chip-export bill"
 ],
 "last_push": {
 "GOLD|0": "2026-12-23T20:01:04.294119+02:00",
@@ -2298,6 +2300,27 @@
 "a": "NASDAQ",
 "net": -1,
 "h": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+"pushed": false
+},
+{
+"t": "2026-12-24T00:08:55.673097+02:00",
+"a": "GOLD",
+"net": 1,
+"h": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
+"pushed": false
+},
+{
+"t": "2026-12-24T00:08:55.673097+02:00",
+"a": "USDJPY",
+"net": -1,
+"h": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
+"pushed": false
+},
+{
+"t": "2026-12-24T00:08:55.673097+02:00",
+"a": "NASDAQ",
+"net": -1,
+"h": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
 "pushed": false
 }
 ]
