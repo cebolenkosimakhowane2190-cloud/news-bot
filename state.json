@@ -2189,7 +2189,12 @@
 "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
 "Trump warns a unanimous chip-export bill could spark a ‘large-scale trade war.’ Here’s how he could still derail it.",
 "SoftBank’s $200 billion OpenAI bet: Why Masayoshi Son isn’t worried about a dot-com repeat",
-"Without Fed decision days, the S&P 500 would be 55% lower — and that’s just one of Goldman Sachs’s wildest market stats"
+"Without Fed decision days, the S&P 500 would be 55% lower — and that’s just one of Goldman Sachs’s wildest market stats",
+"Excluding Fed decision days, the S&P 500 would be 55% lower — and that’s just one of Goldman Sachs’s wildest market stats",
+"Largest U.S. grid operator misses power target again as AI demand outpaces new supply 2-to-1",
+"A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
+"AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
+"The S&P 500 winning streak was snapped. Here’s why 309 stocks tell a different story."
 ],
 "last_push": {
 "GOLD|0": "2026-12-23T12:10:18.592286+02:00",
@@ -2268,6 +2273,13 @@
 "a": "GOLD",
 "net": 0,
 "h": "Without Fed decision days, the S&P 500 would be 55% lower — and that’s just one of Goldman Sachs’s wildest market stats",
+"pushed": false
+},
+{
+"t": "2026-12-23T13:51:25.592926+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "Excluding Fed decision days, the S&P 500 would be 55% lower — and that’s just one of Goldman Sachs’s wildest market stats",
 "pushed": false
 }
 ]
