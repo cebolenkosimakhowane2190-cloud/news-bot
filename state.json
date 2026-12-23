@@ -2177,10 +2177,11 @@
 "Japan’s megabanks are betting billions on India’s credit boom",
 "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
 "Australia’s Perpetual faces KKR court action over scrapped A$2.18 billion deal",
-"America's relationships and global order will be tested in 2027's electoral supercycle"
+"America's relationships and global order will be tested in 2027's electoral supercycle",
+"Asian currencies retreat as dollar firms ahead of U.S. inflation data"
 ],
 "last_push": {
-"GOLD|0": "2026-12-22T11:30:32.464330+02:00",
+"GOLD|0": "2026-12-23T11:09:47.235407+02:00",
 "GOLD|1": "2026-12-21T16:43:06.087882+02:00",
 "USDJPY|0": "2026-12-18T14:13:28.692250+02:00",
 "USDJPY|1": "2026-12-10T17:18:09.782128+02:00",
@@ -2208,5 +2209,20 @@
 "2026-12-22-18",
 "2026-12-23-7"
 ],
-"digest": []
+"digest": [
+{
+"t": "2026-12-23T11:09:47.235407+02:00",
+"a": "GOLD",
+"net": -1,
+"h": "Asian currencies retreat as dollar firms ahead of U.S. inflation data",
+"pushed": true
+},
+{
+"t": "2026-12-23T11:09:47.235407+02:00",
+"a": "USDJPY",
+"net": 1,
+"h": "Asian currencies retreat as dollar firms ahead of U.S. inflation data",
+"pushed": false
+}
+]
 }
