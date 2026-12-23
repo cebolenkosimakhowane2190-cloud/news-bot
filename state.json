@@ -2205,13 +2205,18 @@
 "Cheaper gas took the edge off inflation in November, but price pressures still bedevil the economy",
 "Retailers are patenting tech that could use your data to set in-store prices — and takes it further online",
 "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
-"Here’s something to talk about around the table this holiday: Your will and final wishes"
+"Here’s something to talk about around the table this holiday: Your will and final wishes",
+"OpenAI’s poetry-writing agents just proved that bots aren’t superior to us in this small way",
+"This healthcare stock crushed Micron and every other S&P 500 stock this year with a 700% gain",
+"U.S. dollar firms after hotter-than-expected inflation data",
+"UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
+"Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way"
 ],
 "last_push": {
-"GOLD|0": "2026-12-23T15:49:44.216841+02:00",
+"GOLD|0": "2026-12-23T16:50:55.457561+02:00",
 "GOLD|1": "2026-12-21T16:43:06.087882+02:00",
 "USDJPY|0": "2026-12-18T14:13:28.692250+02:00",
-"USDJPY|1": "2026-12-23T15:49:44.216841+02:00",
+"USDJPY|1": "2026-12-23T16:50:55.457561+02:00",
 "NASDAQ|0": "2026-12-23T15:49:44.216841+02:00"
 },
 "sent_summaries": [
@@ -2333,6 +2338,27 @@
 "a": "GOLD",
 "net": 0,
 "h": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+"pushed": false
+},
+{
+"t": "2026-12-23T16:50:55.457561+02:00",
+"a": "GOLD",
+"net": -2,
+"h": "U.S. dollar firms after hotter-than-expected inflation data",
+"pushed": true
+},
+{
+"t": "2026-12-23T16:50:55.457561+02:00",
+"a": "USDJPY",
+"net": 2,
+"h": "U.S. dollar firms after hotter-than-expected inflation data",
+"pushed": true
+},
+{
+"t": "2026-12-23T16:50:55.457561+02:00",
+"a": "NASDAQ",
+"net": -1,
+"h": "U.S. dollar firms after hotter-than-expected inflation data",
 "pushed": false
 }
 ]
