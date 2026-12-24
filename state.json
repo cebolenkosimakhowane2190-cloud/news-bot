@@ -2245,17 +2245,17 @@
 "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
 "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
 "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
-"AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails"
+"AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails",
+"Asian currencies gain as dollar retreats after U.S. inflation data; won, yuan lead"
 ],
 "last_push": {
 "GOLD|0": "2026-12-23T20:01:04.294119+02:00",
-"GOLD|1": "2026-12-21T16:43:06.087882+02:00",
+"GOLD|1": "2026-12-24T07:12:21.283693+02:00",
 "USDJPY|0": "2026-12-18T14:13:28.692250+02:00",
 "USDJPY|1": "2026-12-23T16:50:55.457561+02:00",
 "NASDAQ|0": "2026-12-23T15:49:44.216841+02:00"
 },
 "sent_summaries": [
-"2026-12-14-7",
 "2026-12-14-18",
 "2026-12-15-7",
 "2026-12-15-18",
@@ -2274,56 +2274,22 @@
 "2026-12-22-7",
 "2026-12-22-18",
 "2026-12-23-7",
-"2026-12-23-18"
+"2026-12-23-18",
+"2026-12-24-7"
 ],
 "digest": [
 {
-"t": "2026-12-23T18:12:32.911445+02:00",
+"t": "2026-12-24T07:12:21.283693+02:00",
 "a": "GOLD",
-"net": 0,
-"h": "Latin American currencies mixed as inflation pressures persist",
-"pushed": false
-},
-{
-"t": "2026-12-23T20:01:04.294119+02:00",
-"a": "GOLD",
-"net": -1,
-"h": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+"net": 1,
+"h": "Asian currencies gain as dollar retreats after U.S. inflation data; won, yuan lead",
 "pushed": true
 },
 {
-"t": "2026-12-23T20:01:04.294119+02:00",
-"a": "USDJPY",
-"net": 1,
-"h": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
-"pushed": false
-},
-{
-"t": "2026-12-23T20:01:04.294119+02:00",
-"a": "NASDAQ",
-"net": -1,
-"h": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
-"pushed": false
-},
-{
-"t": "2026-12-24T00:08:55.673097+02:00",
-"a": "GOLD",
-"net": 1,
-"h": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
-"pushed": false
-},
-{
-"t": "2026-12-24T00:08:55.673097+02:00",
+"t": "2026-12-24T07:12:21.283693+02:00",
 "a": "USDJPY",
 "net": -1,
-"h": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
-"pushed": false
-},
-{
-"t": "2026-12-24T00:08:55.673097+02:00",
-"a": "NASDAQ",
-"net": -1,
-"h": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
+"h": "Asian currencies gain as dollar retreats after U.S. inflation data; won, yuan lead",
 "pushed": false
 }
 ]
