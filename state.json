@@ -2261,17 +2261,29 @@
 "Davidoff maker warms to fifth offer from Marlboro owner and partner. Here’s what changed their minds.",
 "A record $64 billion flowed into derivative-income ETFs this year. Now investors are getting a reality check.",
 "The Santa Claus rally starts today. Can it snap a historic S&P 500 holiday losing streak?",
-"Does the stock market close early today for Christmas Eve? What’s open on Christmas Day?"
+"Does the stock market close early today for Christmas Eve? What’s open on Christmas Day?",
+"Business is booming in the year-round Christmas town",
+"Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+"From ‘Home Alone’ to ‘The Santa Clause,’ what Christmas movies reveal about an insurance gap",
+"Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
+"How Nvidia tumbled from its perch as the world’s most valuable company — in one chart",
+"An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
+"Diesel drops below $5 a gallon for the first time since the summer, easing inflation fears",
+"Mortgage rates inch higher above 7%, offering no help for home buyers limping into 2027",
+"Cyberattacks are driving the next big AI trade",
+"Loonie steady as growth worries and firm US dollar restrain gains on Christmas Eve",
+"RBI sells net $23.8B in forex market in October",
+"U.S. yields hover above 5% after hitting two-week highs on sticky inflation fears",
+"Sound smart at your holiday table with these conversation starters around AI, wealth and more"
 ],
 "last_push": {
-"GOLD|0": "2026-12-24T12:06:31.456770+02:00",
+"GOLD|0": "2026-12-24T20:12:23.243650+02:00",
 "GOLD|1": "2026-12-24T07:12:21.283693+02:00",
 "USDJPY|0": "2026-12-18T14:13:28.692250+02:00",
 "USDJPY|1": "2026-12-24T12:06:31.456770+02:00",
 "NASDAQ|0": "2026-12-23T15:49:44.216841+02:00"
 },
 "sent_summaries": [
-"2026-12-14-18",
 "2026-12-15-7",
 "2026-12-15-18",
 "2026-12-16-7",
@@ -2290,43 +2302,8 @@
 "2026-12-22-18",
 "2026-12-23-7",
 "2026-12-23-18",
-"2026-12-24-7"
+"2026-12-24-7",
+"2026-12-24-18"
 ],
-"digest": [
-{
-"t": "2026-12-24T07:12:21.283693+02:00",
-"a": "GOLD",
-"net": 1,
-"h": "Asian currencies gain as dollar retreats after U.S. inflation data; won, yuan lead",
-"pushed": true
-},
-{
-"t": "2026-12-24T07:12:21.283693+02:00",
-"a": "USDJPY",
-"net": -1,
-"h": "Asian currencies gain as dollar retreats after U.S. inflation data; won, yuan lead",
-"pushed": false
-},
-{
-"t": "2026-12-24T12:06:31.456770+02:00",
-"a": "GOLD",
-"net": -2,
-"h": "Yuan leads gains as trade truce lifts mood; dollar holds firm on sticky inflation",
-"pushed": true
-},
-{
-"t": "2026-12-24T12:06:31.456770+02:00",
-"a": "USDJPY",
-"net": 2,
-"h": "Yuan leads gains as trade truce lifts mood; dollar holds firm on sticky inflation",
-"pushed": true
-},
-{
-"t": "2026-12-24T12:06:31.456770+02:00",
-"a": "NASDAQ",
-"net": -1,
-"h": "Yuan leads gains as trade truce lifts mood; dollar holds firm on sticky inflation",
-"pushed": false
-}
-]
+"digest": []
 }
