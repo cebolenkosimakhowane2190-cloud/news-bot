@@ -2250,13 +2250,16 @@
 "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
 "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
 "The controversial Rosebank oil field in Britain highlights a global energy tension",
-"Asian currencies mixed as yuan, ringgit gain; dollar holds near 21-month high"
+"Asian currencies mixed as yuan, ringgit gain; dollar holds near 21-month high",
+"Hockey star Artemi Panarin sells $6.8 million mansion in Connecticut",
+"Kourtney Kardashian and Travis Barker’s $43 million property portfolio",
+"Yuan leads gains as trade truce lifts mood; dollar holds firm on sticky inflation"
 ],
 "last_push": {
-"GOLD|0": "2026-12-23T20:01:04.294119+02:00",
+"GOLD|0": "2026-12-24T12:06:31.456770+02:00",
 "GOLD|1": "2026-12-24T07:12:21.283693+02:00",
 "USDJPY|0": "2026-12-18T14:13:28.692250+02:00",
-"USDJPY|1": "2026-12-23T16:50:55.457561+02:00",
+"USDJPY|1": "2026-12-24T12:06:31.456770+02:00",
 "NASDAQ|0": "2026-12-23T15:49:44.216841+02:00"
 },
 "sent_summaries": [
@@ -2294,6 +2297,27 @@
 "a": "USDJPY",
 "net": -1,
 "h": "Asian currencies gain as dollar retreats after U.S. inflation data; won, yuan lead",
+"pushed": false
+},
+{
+"t": "2026-12-24T12:06:31.456770+02:00",
+"a": "GOLD",
+"net": -2,
+"h": "Yuan leads gains as trade truce lifts mood; dollar holds firm on sticky inflation",
+"pushed": true
+},
+{
+"t": "2026-12-24T12:06:31.456770+02:00",
+"a": "USDJPY",
+"net": 2,
+"h": "Yuan leads gains as trade truce lifts mood; dollar holds firm on sticky inflation",
+"pushed": true
+},
+{
+"t": "2026-12-24T12:06:31.456770+02:00",
+"a": "NASDAQ",
+"net": -1,
+"h": "Yuan leads gains as trade truce lifts mood; dollar holds firm on sticky inflation",
 "pushed": false
 }
 ]
