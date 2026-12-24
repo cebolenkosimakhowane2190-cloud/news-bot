@@ -2274,7 +2274,13 @@
 "Loonie steady as growth worries and firm US dollar restrain gains on Christmas Eve",
 "RBI sells net $23.8B in forex market in October",
 "U.S. yields hover above 5% after hitting two-week highs on sticky inflation fears",
-"Sound smart at your holiday table with these conversation starters around AI, wealth and more"
+"Sound smart at your holiday table with these conversation starters around AI, wealth and more",
+"UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+"I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
+"Is the stock market open on Christmas? Will the post office deliver mail?",
+"SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit",
+"This new $2,000 charitable tax deduction is another great reason to donate before Dec. 31",
+"Dollar eases as China trade truce lifts yuan, inflation limits losses"
 ],
 "last_push": {
 "GOLD|0": "2026-12-24T20:12:23.243650+02:00",
@@ -2305,5 +2311,13 @@
 "2026-12-24-7",
 "2026-12-24-18"
 ],
-"digest": []
+"digest": [
+{
+"t": "2026-12-25T01:09:44.594594+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "Dollar eases as China trade truce lifts yuan, inflation limits losses",
+"pushed": false
+}
+]
 }
