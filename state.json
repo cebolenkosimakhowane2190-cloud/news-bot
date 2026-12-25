@@ -2281,7 +2281,9 @@
 "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit",
 "This new $2,000 charitable tax deduction is another great reason to donate before Dec. 31",
 "Dollar eases as China trade truce lifts yuan, inflation limits losses",
-"Copper faces a $332 billion mining investment gap even as prices slide"
+"Copper faces a $332 billion mining investment gap even as prices slide",
+"Johnny Depp’s property portfolio: From L.A. and the Bahamas to a French estate",
+"Chinese yuan weakens as U.S. chip restrictions spur trade war fears"
 ],
 "last_push": {
 "GOLD|0": "2026-12-24T20:12:23.243650+02:00",
@@ -2291,7 +2293,6 @@
 "NASDAQ|0": "2026-12-23T15:49:44.216841+02:00"
 },
 "sent_summaries": [
-"2026-12-15-7",
 "2026-12-15-18",
 "2026-12-16-7",
 "2026-12-16-18",
@@ -2310,15 +2311,8 @@
 "2026-12-23-7",
 "2026-12-23-18",
 "2026-12-24-7",
-"2026-12-24-18"
+"2026-12-24-18",
+"2026-12-25-7"
 ],
-"digest": [
-{
-"t": "2026-12-25T01:09:44.594594+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "Dollar eases as China trade truce lifts yuan, inflation limits losses",
-"pushed": false
-}
-]
+"digest": []
 }
