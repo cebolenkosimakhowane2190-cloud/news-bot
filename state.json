@@ -2337,17 +2337,28 @@
 "Sound smart this holiday season with these conversation starters around AI, wealth and more",
 "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
 "Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears",
-"Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers"
+"Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers",
+"Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+"Treasury yields rise as investors await Fed Minutes",
+"From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
+"Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test",
+"Taylor Swift’s former Beverly Hills estate, where she wrote ‘1989,’ sells for $6.9 million",
+"Singer Børns sells charming L.A. bungalow for $1.3 million, just 2 years after buying it",
+"Dollar pauses after rally as investors take Cuba strike in stride",
+"Euro yields edge higher Toward 1-month peaks as Cuba risks fades",
+"Asia FX: Yen holds near five-month low as dollar firms amid geopolitical tensions",
+"Dollar holds firm as Cuba strike and chip dispute rattle markets",
+"Euro yields edge higher toward 1-month peaks as Cuba risks fades",
+"Sterling today: Pound inches up as Fed outlook and global tensions cap gains"
 ],
 "last_push": {
-"GOLD|0": "2026-12-28T21:41:09.938332+02:00",
-"GOLD|1": "2026-12-24T07:12:21.283693+02:00",
+"GOLD|0": "2026-12-29T12:21:17.350527+02:00",
+"GOLD|1": "2026-12-29T12:46:19.034139+02:00",
 "USDJPY|0": "2026-12-18T14:13:28.692250+02:00",
 "USDJPY|1": "2026-12-24T12:06:31.456770+02:00",
 "NASDAQ|0": "2026-12-23T15:49:44.216841+02:00"
 },
 "sent_summaries": [
-"2026-12-19-7",
 "2026-12-19-18",
 "2026-12-20-7",
 "2026-12-20-18",
@@ -2366,49 +2377,64 @@
 "2026-12-27-7",
 "2026-12-27-18",
 "2026-12-28-7",
-"2026-12-28-18"
+"2026-12-28-18",
+"2026-12-29-7"
 ],
 "digest": [
 {
-"t": "2026-12-29T04:43:46.653952+02:00",
+"t": "2026-12-29T12:31:18.307201+02:00",
 "a": "GOLD",
 "net": -1,
-"h": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
+"h": "Dollar holds firm as Cuba strike and chip dispute rattle markets",
 "pushed": false
 },
 {
-"t": "2026-12-29T04:43:46.653952+02:00",
+"t": "2026-12-29T12:31:18.307201+02:00",
 "a": "USDJPY",
 "net": 1,
-"h": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
+"h": "Dollar holds firm as Cuba strike and chip dispute rattle markets",
 "pushed": false
 },
 {
-"t": "2026-12-29T04:43:46.653952+02:00",
-"a": "NASDAQ",
-"net": -1,
-"h": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
-"pushed": false
-},
-{
-"t": "2026-12-29T04:43:46.836452+02:00",
+"t": "2026-12-29T12:31:18.307416+02:00",
 "a": "GOLD",
-"net": 0,
-"h": "Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers",
+"net": -1,
+"h": "Euro yields edge higher toward 1-month peaks as Cuba risks fades",
 "pushed": false
 },
 {
-"t": "2026-12-29T04:43:46.836452+02:00",
+"t": "2026-12-29T12:31:18.307416+02:00",
 "a": "USDJPY",
-"net": 0,
-"h": "Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers",
+"net": 1,
+"h": "Euro yields edge higher toward 1-month peaks as Cuba risks fades",
 "pushed": false
 },
 {
-"t": "2026-12-29T04:43:46.836452+02:00",
+"t": "2026-12-29T12:31:18.307416+02:00",
 "a": "NASDAQ",
 "net": -1,
-"h": "Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers",
+"h": "Euro yields edge higher toward 1-month peaks as Cuba risks fades",
+"pushed": false
+},
+{
+"t": "2026-12-29T12:46:19.034139+02:00",
+"a": "GOLD",
+"net": 1,
+"h": "Sterling today: Pound inches up as Fed outlook and global tensions cap gains",
+"pushed": true
+},
+{
+"t": "2026-12-29T12:46:19.034139+02:00",
+"a": "USDJPY",
+"net": -1,
+"h": "Sterling today: Pound inches up as Fed outlook and global tensions cap gains",
+"pushed": false
+},
+{
+"t": "2026-12-29T12:46:19.034139+02:00",
+"a": "NASDAQ",
+"net": -1,
+"h": "Sterling today: Pound inches up as Fed outlook and global tensions cap gains",
 "pushed": false
 }
 ]
