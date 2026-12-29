@@ -2329,7 +2329,15 @@
 "Markets face two new threats as a wild year draws to a close",
 "Dollar rises as chip curbs and US strike on Cuba hit risk appetite",
 "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
-"Stocks are hit with a double-whammy — plus, our Anthropic investment case"
+"Stocks are hit with a double-whammy — plus, our Anthropic investment case",
+"American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
+"The Iran war tested crypto. Here's how Dubai and bitcoin fared",
+"We fear our 401(k) will run out — so why do we treat our paychecks as infinite?",
+"The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+"Sound smart this holiday season with these conversation starters around AI, wealth and more",
+"Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
+"Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears",
+"Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers"
 ],
 "last_push": {
 "GOLD|0": "2026-12-28T21:41:09.938332+02:00",
@@ -2360,5 +2368,48 @@
 "2026-12-28-7",
 "2026-12-28-18"
 ],
-"digest": []
+"digest": [
+{
+"t": "2026-12-29T04:43:46.653952+02:00",
+"a": "GOLD",
+"net": -1,
+"h": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
+"pushed": false
+},
+{
+"t": "2026-12-29T04:43:46.653952+02:00",
+"a": "USDJPY",
+"net": 1,
+"h": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
+"pushed": false
+},
+{
+"t": "2026-12-29T04:43:46.653952+02:00",
+"a": "NASDAQ",
+"net": -1,
+"h": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
+"pushed": false
+},
+{
+"t": "2026-12-29T04:43:46.836452+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers",
+"pushed": false
+},
+{
+"t": "2026-12-29T04:43:46.836452+02:00",
+"a": "USDJPY",
+"net": 0,
+"h": "Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers",
+"pushed": false
+},
+{
+"t": "2026-12-29T04:43:46.836452+02:00",
+"a": "NASDAQ",
+"net": -1,
+"h": "Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers",
+"pushed": false
+}
+]
 }
