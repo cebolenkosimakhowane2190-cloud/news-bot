@@ -2368,7 +2368,15 @@
 "Dollar slips in thin trading as Fed minutes loom",
 "Treasury yields jump to multi-week highs as haven demand fades, inflation worries",
 "The Saver’s Match starts in 2027. Here's who can get up to $1,000 for retirement",
-"Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled."
+"Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
+"What Trump’s Cuba strike could mean for China’s Taiwan plans",
+"What new memory price forecasts mean for Micron — plus, Starbucks experiments",
+"My late brother left 70% of his estate to his favorite charities. How can I undo this?",
+"AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
+"Dow and S&P 500 see their first ‘death crosses’ since April 2025",
+"Dollar reaches 22-month high as Fed minutes loom",
+"China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+"My brother kindly took in our father — but now he’s evicting my sisters from our family home. What can I do?"
 ],
 "last_push": {
 "GOLD|0": "2026-12-29T20:12:00.290198+02:00",
@@ -2399,5 +2407,13 @@
 "2026-12-29-7",
 "2026-12-29-18"
 ],
-"digest": []
+"digest": [
+{
+"t": "2026-12-30T01:50:07.121893+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "Dollar reaches 22-month high as Fed minutes loom",
+"pushed": false
+}
+]
 }
