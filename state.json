@@ -2380,13 +2380,31 @@
 "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
 "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
 "Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027",
-"Asian FX: Yen nears intervention levels as dollar heads for decade-best year"
+"Asian FX: Yen nears intervention levels as dollar heads for decade-best year",
+"Trump's Cuba strikes raise stakes for Rubio in 2028",
+"The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000",
+"Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+"Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+"From diamonds to wine, luxury investments are in a downturn — but 'emotional dividends' are paying out",
+"After years of waiting, some rare disease patients got first treatments this year",
+"Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
+"Anthropic ends Claude data collection test from desktops after privacy backlash",
+"Wall Street faces two ‘death crosses.’ Can Santa Claus still deliver a rally?",
+"The SpaceX ‘safety net’ is gone. Now Tesla has to turn hype into reality.",
+"The Fed may be finished hiking sooner than markets think. Why this strategist sees a dovish pivot coming.",
+"‘I found him researching a trip to Japan’: My husband, 62, wants to retire. Is it selfish to ask him to wait?",
+"How NFL star Rob Gronkowski built this $13 million real estate portfolio after frugal lifestyle in his rookie years",
+"Dollar hovers near 22-month high before minutes, on track for decade-best year",
+"Sterling today: Pound hits 52-week low as dollar rallies on Fed hike bets",
+"Euro yields hover near 1-month highs, capping inflation-scarred 2026",
+"6 stocks that look attractive because they are beaten down by tax-loss selling",
+"The Fed may be finished hiking rates sooner than markets think. Why this strategist sees a dovish pivot coming."
 ],
 "last_push": {
-"GOLD|0": "2026-12-29T20:12:00.290198+02:00",
-"GOLD|1": "2026-12-29T20:12:00.100299+02:00",
+"GOLD|0": "2026-12-30T14:29:55.198784+02:00",
+"GOLD|1": "2026-12-30T14:29:55.476531+02:00",
 "USDJPY|0": "2026-12-18T14:13:28.692250+02:00",
-"USDJPY|1": "2026-12-24T12:06:31.456770+02:00",
+"USDJPY|1": "2026-12-30T14:29:55.706655+02:00",
 "NASDAQ|0": "2026-12-23T15:49:44.216841+02:00"
 },
 "sent_summaries": [
@@ -2411,5 +2429,97 @@
 "2026-12-29-18",
 "2026-12-30-7"
 ],
-"digest": []
+"digest": [
+{
+"t": "2026-12-30T14:29:55.198784+02:00",
+"a": "GOLD",
+"net": -1,
+"h": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+"pushed": true
+},
+{
+"t": "2026-12-30T14:29:55.198784+02:00",
+"a": "USDJPY",
+"net": 1,
+"h": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+"pushed": false
+},
+{
+"t": "2026-12-30T14:29:55.198784+02:00",
+"a": "NASDAQ",
+"net": -1,
+"h": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+"pushed": false
+},
+{
+"t": "2026-12-30T14:29:55.476531+02:00",
+"a": "GOLD",
+"net": 1,
+"h": "The Fed may be finished hiking sooner than markets think. Why this strategist sees a dovish pivot coming.",
+"pushed": true
+},
+{
+"t": "2026-12-30T14:29:55.476531+02:00",
+"a": "USDJPY",
+"net": -1,
+"h": "The Fed may be finished hiking sooner than markets think. Why this strategist sees a dovish pivot coming.",
+"pushed": false
+},
+{
+"t": "2026-12-30T14:29:55.476531+02:00",
+"a": "NASDAQ",
+"net": 1,
+"h": "The Fed may be finished hiking sooner than markets think. Why this strategist sees a dovish pivot coming.",
+"pushed": false
+},
+{
+"t": "2026-12-30T14:29:55.706655+02:00",
+"a": "GOLD",
+"net": -2,
+"h": "Sterling today: Pound hits 52-week low as dollar rallies on Fed hike bets",
+"pushed": false
+},
+{
+"t": "2026-12-30T14:29:55.706655+02:00",
+"a": "USDJPY",
+"net": 2,
+"h": "Sterling today: Pound hits 52-week low as dollar rallies on Fed hike bets",
+"pushed": true
+},
+{
+"t": "2026-12-30T14:29:55.706655+02:00",
+"a": "NASDAQ",
+"net": -1,
+"h": "Sterling today: Pound hits 52-week low as dollar rallies on Fed hike bets",
+"pushed": false
+},
+{
+"t": "2026-12-30T14:29:55.836808+02:00",
+"a": "GOLD",
+"net": 0,
+"h": "Euro yields hover near 1-month highs, capping inflation-scarred 2026",
+"pushed": false
+},
+{
+"t": "2026-12-30T14:54:57.803038+02:00",
+"a": "GOLD",
+"net": 1,
+"h": "The Fed may be finished hiking rates sooner than markets think. Why this strategist sees a dovish pivot coming.",
+"pushed": false
+},
+{
+"t": "2026-12-30T14:54:57.803038+02:00",
+"a": "USDJPY",
+"net": -1,
+"h": "The Fed may be finished hiking rates sooner than markets think. Why this strategist sees a dovish pivot coming.",
+"pushed": false
+},
+{
+"t": "2026-12-30T14:54:57.803038+02:00",
+"a": "NASDAQ",
+"net": 1,
+"h": "The Fed may be finished hiking rates sooner than markets think. Why this strategist sees a dovish pivot coming.",
+"pushed": false
+}
+]
 }
