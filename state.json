@@ -2376,7 +2376,11 @@
 "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
 "Dollar reaches 22-month high as Fed minutes loom",
 "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
-"My brother kindly took in our father — but now he’s evicting my sisters from our family home. What can I do?"
+"My brother kindly took in our father — but now he’s evicting my sisters from our family home. What can I do?",
+"Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
+"Claude Desktop privacy backlash tests Anthropic’s safety pitch",
+"Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027",
+"Asian FX: Yen nears intervention levels as dollar heads for decade-best year"
 ],
 "last_push": {
 "GOLD|0": "2026-12-29T20:12:00.290198+02:00",
@@ -2386,7 +2390,6 @@
 "NASDAQ|0": "2026-12-23T15:49:44.216841+02:00"
 },
 "sent_summaries": [
-"2026-12-20-7",
 "2026-12-20-18",
 "2026-12-21-7",
 "2026-12-21-18",
@@ -2405,15 +2408,8 @@
 "2026-12-28-7",
 "2026-12-28-18",
 "2026-12-29-7",
-"2026-12-29-18"
+"2026-12-29-18",
+"2026-12-30-7"
 ],
-"digest": [
-{
-"t": "2026-12-30T01:50:07.121893+02:00",
-"a": "GOLD",
-"net": 0,
-"h": "Dollar reaches 22-month high as Fed minutes loom",
-"pushed": false
-}
-]
+"digest": []
 }
