@@ -2420,7 +2420,12 @@
 "Short-term Treasury yields inch lower as investors assess Fed minutes",
 "Palantir deepens U.S. defense ties, with Pentagon AI revenue set to double in 2027, analyst says",
 "‘I have no financial safety net’: I’m 66, rely on Social Security and have just $500 in savings. What hope do I have?",
-"Stocks got cheaper in 2026 without falling. But don’t get too excited yet."
+"Stocks got cheaper in 2026 without falling. But don’t get too excited yet.",
+"This tiny Asian country is set to be the first to fly tourists in air taxis",
+"Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk",
+"Kering CEO’s remarks about ‘crazy’ consumers show the luxury industry is losing its way",
+"Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’",
+"Loonie weakens slightly amid climb in the U.S. dollar after hawkish Fed minutes"
 ],
 "last_push": {
 "GOLD|0": "2026-12-30T21:50:50.407879+02:00",
@@ -2513,6 +2518,27 @@
 "a": "NASDAQ",
 "net": 1,
 "h": "Short-term Treasury yields inch lower as investors assess Fed minutes",
+"pushed": false
+},
+{
+"t": "2026-12-31T02:50:02.049099+02:00",
+"a": "GOLD",
+"net": -1,
+"h": "Loonie weakens slightly amid climb in the U.S. dollar after hawkish Fed minutes",
+"pushed": false
+},
+{
+"t": "2026-12-31T02:50:02.049099+02:00",
+"a": "USDJPY",
+"net": 1,
+"h": "Loonie weakens slightly amid climb in the U.S. dollar after hawkish Fed minutes",
+"pushed": false
+},
+{
+"t": "2026-12-31T02:50:02.049099+02:00",
+"a": "NASDAQ",
+"net": -1,
+"h": "Loonie weakens slightly amid climb in the U.S. dollar after hawkish Fed minutes",
 "pushed": false
 }
 ]
