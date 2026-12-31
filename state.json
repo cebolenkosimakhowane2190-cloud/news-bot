@@ -2453,7 +2453,23 @@
 "Dollar closes out best year since 2015 as Fed hike bets swamp euro, pound",
 "Sterling today: Pound heads for worst year since 2022 as dollar dominates",
 "Stocks drop on final day of 2026 — plus, how our portfolio may change in 2027",
-"Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says"
+"Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+"Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+"Copper prices jump the most since July 2025 after Trump’s 15% tariff",
+"New Medicaid work requirements are about to go into effect. Many states are not ready",
+"Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
+"Our top and bottom 3 stocks this year — and what the laggards need to get back on track",
+"Social Security’s future, Dolly Parton’s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026",
+"Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
+"My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
+"Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
+"The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
+"How the stock market has been transformed heading into 2027",
+"Internet access is an ‘essential tool for life’ — but the cost is keeping older people offline and putting them at risk",
+"Dollar closes out best year since 2014 as Fed hike bets swamp euro, pound",
+"FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+"Trump taps EPA boss Lee Zeldin for acting UN ambassador",
+"Trump hikes Canada auto tariffs to 35%"
 ],
 "last_push": {
 "GOLD|0": "2026-12-31T17:55:52.579376+02:00",
@@ -2484,5 +2500,27 @@
 "2026-12-31-7",
 "2026-12-31-18"
 ],
-"digest": []
+"digest": [
+{
+"t": "2026-12-31T23:41:48.363660+02:00",
+"a": "GOLD",
+"net": -1,
+"h": "Dollar closes out best year since 2014 as Fed hike bets swamp euro, pound",
+"pushed": false
+},
+{
+"t": "2026-12-31T23:41:48.363660+02:00",
+"a": "USDJPY",
+"net": 1,
+"h": "Dollar closes out best year since 2014 as Fed hike bets swamp euro, pound",
+"pushed": false
+},
+{
+"t": "2026-12-31T23:41:48.363660+02:00",
+"a": "NASDAQ",
+"net": -1,
+"h": "Dollar closes out best year since 2014 as Fed hike bets swamp euro, pound",
+"pushed": false
+}
+]
 }
