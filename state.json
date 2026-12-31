@@ -2425,7 +2425,17 @@
 "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk",
 "Kering CEO’s remarks about ‘crazy’ consumers show the luxury industry is losing its way",
 "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’",
-"Loonie weakens slightly amid climb in the U.S. dollar after hawkish Fed minutes"
+"Loonie weakens slightly amid climb in the U.S. dollar after hawkish Fed minutes",
+"China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+"Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
+"Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
+"China's factory activity contracts for a third straight month",
+"Is the stock market open on New Year’s Eve and New Year’s Day?",
+"My brother took in our father — but now he’s evicting my two sisters from our family home. What can I do?",
+"My husband, 62, wants to retire and visit Japan. Is it selfish to ask him to wait?",
+"Trump imposes 15% import duty on refined copper from January 1",
+"Reaction to US imposing import tariffs on refined copper",
+"Asian currencies mixed as dollar eyes best year since 2015; yen nears intervention"
 ],
 "last_push": {
 "GOLD|0": "2026-12-30T21:50:50.407879+02:00",
@@ -2435,7 +2445,6 @@
 "NASDAQ|0": "2026-12-23T15:49:44.216841+02:00"
 },
 "sent_summaries": [
-"2026-12-21-7",
 "2026-12-21-18",
 "2026-12-22-7",
 "2026-12-22-18",
@@ -2454,92 +2463,8 @@
 "2026-12-29-7",
 "2026-12-29-18",
 "2026-12-30-7",
-"2026-12-30-18"
+"2026-12-30-18",
+"2026-12-31-7"
 ],
-"digest": [
-{
-"t": "2026-12-30T22:00:51.755177+02:00",
-"a": "GOLD",
-"net": -1,
-"h": "Fed officials backed more aggressive rate hikes after inflation fight ‘stalled,’ minutes show",
-"pushed": false
-},
-{
-"t": "2026-12-30T22:00:51.755177+02:00",
-"a": "USDJPY",
-"net": 1,
-"h": "Fed officials backed more aggressive rate hikes after inflation fight ‘stalled,’ minutes show",
-"pushed": false
-},
-{
-"t": "2026-12-30T22:00:51.755177+02:00",
-"a": "NASDAQ",
-"net": -1,
-"h": "Fed officials backed more aggressive rate hikes after inflation fight ‘stalled,’ minutes show",
-"pushed": false
-},
-{
-"t": "2026-12-30T22:05:52.338070+02:00",
-"a": "GOLD",
-"net": -1,
-"h": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’",
-"pushed": false
-},
-{
-"t": "2026-12-30T22:05:52.338070+02:00",
-"a": "USDJPY",
-"net": 1,
-"h": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’",
-"pushed": false
-},
-{
-"t": "2026-12-30T22:05:52.338070+02:00",
-"a": "NASDAQ",
-"net": -1,
-"h": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’",
-"pushed": false
-},
-{
-"t": "2026-12-30T22:15:53.091361+02:00",
-"a": "GOLD",
-"net": 1,
-"h": "Short-term Treasury yields inch lower as investors assess Fed minutes",
-"pushed": false
-},
-{
-"t": "2026-12-30T22:15:53.091361+02:00",
-"a": "USDJPY",
-"net": -1,
-"h": "Short-term Treasury yields inch lower as investors assess Fed minutes",
-"pushed": false
-},
-{
-"t": "2026-12-30T22:15:53.091361+02:00",
-"a": "NASDAQ",
-"net": 1,
-"h": "Short-term Treasury yields inch lower as investors assess Fed minutes",
-"pushed": false
-},
-{
-"t": "2026-12-31T02:50:02.049099+02:00",
-"a": "GOLD",
-"net": -1,
-"h": "Loonie weakens slightly amid climb in the U.S. dollar after hawkish Fed minutes",
-"pushed": false
-},
-{
-"t": "2026-12-31T02:50:02.049099+02:00",
-"a": "USDJPY",
-"net": 1,
-"h": "Loonie weakens slightly amid climb in the U.S. dollar after hawkish Fed minutes",
-"pushed": false
-},
-{
-"t": "2026-12-31T02:50:02.049099+02:00",
-"a": "NASDAQ",
-"net": -1,
-"h": "Loonie weakens slightly amid climb in the U.S. dollar after hawkish Fed minutes",
-"pushed": false
-}
-]
+"digest": []
 }
