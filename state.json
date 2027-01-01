@@ -2471,7 +2471,9 @@
 "Trump taps EPA boss Lee Zeldin for acting UN ambassador",
 "Trump hikes Canada auto tariffs to 35%",
 "Energy investing outlook for 2027: Four themes to watch",
-"Loonie ends 2026 on a sour note, drops about 5% for the year"
+"Loonie ends 2026 on a sour note, drops about 5% for the year",
+"The strongest El Niño in decades is set to push up shipping and food prices in 2027",
+"Will the Iran war end in 2027? Why experts see a prolonged standoff"
 ],
 "last_push": {
 "GOLD|0": "2026-12-31T17:55:52.579376+02:00",
@@ -2481,7 +2483,6 @@
 "NASDAQ|0": "2026-12-23T15:49:44.216841+02:00"
 },
 "sent_summaries": [
-"2026-12-22-7",
 "2026-12-22-18",
 "2026-12-23-7",
 "2026-12-23-18",
@@ -2500,29 +2501,8 @@
 "2026-12-30-7",
 "2026-12-30-18",
 "2026-12-31-7",
-"2026-12-31-18"
+"2026-12-31-18",
+"2027-01-01-7"
 ],
-"digest": [
-{
-"t": "2026-12-31T23:41:48.363660+02:00",
-"a": "GOLD",
-"net": -1,
-"h": "Dollar closes out best year since 2014 as Fed hike bets swamp euro, pound",
-"pushed": false
-},
-{
-"t": "2026-12-31T23:41:48.363660+02:00",
-"a": "USDJPY",
-"net": 1,
-"h": "Dollar closes out best year since 2014 as Fed hike bets swamp euro, pound",
-"pushed": false
-},
-{
-"t": "2026-12-31T23:41:48.363660+02:00",
-"a": "NASDAQ",
-"net": -1,
-"h": "Dollar closes out best year since 2014 as Fed hike bets swamp euro, pound",
-"pushed": false
-}
-]
+"digest": []
 }
